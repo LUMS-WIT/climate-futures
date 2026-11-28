@@ -1,18 +1,4 @@
-# Module 1: Climate Science Foundations
-
-**Weeks 1–3**
-
-This module establishes the physical basis of the greenhouse effect and the history of its discovery and confirmation. By the end of Week 3, students should be able to interpret an observational temperature record and identify the forcing responsible for the observed trend.
-
-## Learning Objectives
-
-- Explain Earth's energy balance and the carbon cycle.
-- Trace the development of climate science from Fourier's 1824 hypothesis through Hansen's 1988 congressional testimony to CMIP7.
-- Interpret observational climate data and distinguish forcing, feedback, and noise.
-
-## Guiding Question
-
-What evidence distinguishes anthropogenic warming from natural climate variability?
+# Climate Science
 
 ## Lectures
 
@@ -21,7 +7,7 @@ What evidence distinguishes anthropogenic warming from natural climate variabili
 
 Course framing, using the World Economic Forum's Global Risk Perception Survey to place climate change among the top long-term risks to humanity.
 
-Permalink: [/content/module-1/#lec1](https://lums-wit.github.io/climate-futures/content/module-1/#lec1)
+Permalink: [/content/climate-science/#lec1](https://lums-wit.github.io/climate-futures/content/climate-science/#lec1)
 
 <iframe src="/climate-futures/content/slides/lecture-01-introduction.pdf" width="100%" height="600px" style="border: 1px solid #e0e0e0;"></iframe>
 
@@ -32,7 +18,7 @@ Permalink: [/content/module-1/#lec1](https://lums-wit.github.io/climate-futures/
 
 Earth's energy, water, and carbon budgets represented as a box-and-arrow system, and the radiative role of greenhouse gases within it.
 
-Permalink: [/content/module-1/#lec2](https://lums-wit.github.io/climate-futures/content/module-1/#lec2)
+Permalink: [/content/climate-science/#lec2](https://lums-wit.github.io/climate-futures/content/climate-science/#lec2)
 
 <iframe src="/climate-futures/content/slides/lecture-02-radiations-and-greenhouse-gases.pdf" width="100%" height="600px" style="border: 1px solid #e0e0e0;"></iframe>
 
@@ -45,7 +31,7 @@ In-class activity: [Energy Balance with N Atmospheric Layers (PDF)](/activities/
 
 A radiative-forcing recap followed by the observational temperature and greenhouse-gas records used to detect and attribute climate change.
 
-Permalink: [/content/module-1/#lec3](https://lums-wit.github.io/climate-futures/content/module-1/#lec3)
+Permalink: [/content/climate-science/#lec3](https://lums-wit.github.io/climate-futures/content/climate-science/#lec3)
 
 <iframe src="/climate-futures/content/slides/lecture-03-observations.pdf" width="100%" height="600px" style="border: 1px solid #e0e0e0;"></iframe>
 
@@ -58,7 +44,7 @@ In-class activity: [Evaluating Climate Skeptic Arguments (PDF)](/activities/lect
 
 The IPCC definition of radiative forcing, its sign convention, and the feedback mechanisms that amplify or dampen an initial forcing.
 
-Permalink: [/content/module-1/#lec4](https://lums-wit.github.io/climate-futures/content/module-1/#lec4)
+Permalink: [/content/climate-science/#lec4](https://lums-wit.github.io/climate-futures/content/climate-science/#lec4)
 
 <iframe src="/climate-futures/content/slides/lecture-04-radiative-forcing-and-feedbacks.pdf" width="100%" height="600px" style="border: 1px solid #e0e0e0;"></iframe>
 
@@ -69,7 +55,7 @@ Permalink: [/content/module-1/#lec4](https://lums-wit.github.io/climate-futures/
 
 What a climate model is, and how General Circulation Models and Earth System Models represent the climate system from physical, chemical, and biological first principles.
 
-Permalink: [/content/module-1/#lec5](https://lums-wit.github.io/climate-futures/content/module-1/#lec5)
+Permalink: [/content/climate-science/#lec5](https://lums-wit.github.io/climate-futures/content/climate-science/#lec5)
 
 <iframe src="/climate-futures/content/slides/lecture-05-global-circulation-and-earth-system-models.pdf" width="100%" height="600px" style="border: 1px solid #e0e0e0;"></iframe>
 

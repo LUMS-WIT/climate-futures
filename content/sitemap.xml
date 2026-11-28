@@ -5,16 +5,22 @@
     <loc>http://pre.render</loc>
   </url>
   <url>
-    <loc>http://pre.render/module-1</loc>
+    <loc>http://pre.render/climate-science</loc>
   </url>
   <url>
-    <loc>http://pre.render/module-2</loc>
+    <loc>http://pre.render/climate-scenarios</loc>
   </url>
   <url>
-    <loc>http://pre.render/module-3</loc>
+    <loc>http://pre.render/integrated-assessment</loc>
   </url>
   <url>
-    <loc>http://pre.render/module-4</loc>
+    <loc>http://pre.render/energy-systems</loc>
+  </url>
+  <url>
+    <loc>http://pre.render/adaptation</loc>
+  </url>
+  <url>
+    <loc>http://pre.render/agriculture-and-land</loc>
   </url>
   <url>
     <loc>http://pre.render/week-14</loc>
