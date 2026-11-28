@@ -6,10 +6,12 @@ project:
   github: https://github.com/lums-wit/climate-futures
   toc:
     - file: index.md
-    - file: modules/module-1.md
-    - file: modules/module-2.md
-    - file: modules/module-3.md
-    - file: modules/module-4.md
+    - file: topics/climate-science.md
+    - file: topics/climate-scenarios.md
+    - file: topics/integrated-assessment.md
+    - file: topics/energy-systems.md
+    - file: topics/adaptation.md
+    - file: topics/agriculture-and-land.md
     - file: weeks/week-14.md
 site:
   template: book-theme
