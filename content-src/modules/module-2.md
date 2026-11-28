@@ -90,6 +90,28 @@ Permalink: [/content/module-2/#lec11](https://lums-wit.github.io/climate-futures
 
 In-class activity: [Adding Gas and an Emission Cap: Solving a Power System by Hand (PDF)](/activities/lecture-11-activity-adding-gas-emission-cap.pdf)
 
+(lec12)=
+### Lecture 12: Pathways and Development Goals
+
+How mitigation pathways interact with the Sustainable Development Goals, and how well integrated assessment models represent those goals. The lecture examines the side effects of stringent mitigation on food security, where land competition and higher food prices can raise the number of people at risk of hunger, and the complementary food policies that remove this effect at low cost. It then covers air-quality co-benefits using the GAINS model, health and employment effects of a coal phase-out, and the links between water, energy, and land, including cooling-water demand, the MESSAGEix-GLOBIOM nexus module, solar-powered tubewells, and projections of peak groundwater use.
+
+Permalink: [/content/module-2/#lec12](https://lums-wit.github.io/climate-futures/content/module-2/#lec12)
+
+<iframe src="/climate-futures/content/slides/lecture-12-iam-and-development.pdf" width="100%" height="600px" style="border: 1px solid #e0e0e0;"></iframe>
+
+[Download slides (PDF)](/slides/lecture-12-iam-and-development.pdf)
+
+(lec13)=
+### Lecture 13: Adaptation in Scenarios
+
+The definition of adaptation within the risk framework of hazard, exposure, and vulnerability, together with related concepts such as adaptive capacity, limits to adaptation, maladaptation, residual risk, and loss and damage. The lecture reviews adaptation governance at the international, national, and local scales and the adaptation finance gap, then explains why adaptation is difficult to represent in models and presents a typology that ranges from no adaptation to adaptive capacity as an explicit constraint. It closes with questions of equity and justice and a worked example on Pakistani districts that combines heatwave and water projections, income growth, and access to basic services such as cooling.
+
+Permalink: [/content/module-2/#lec13](https://lums-wit.github.io/climate-futures/content/module-2/#lec13)
+
+<iframe src="/climate-futures/content/slides/lecture-13-adaptation-in-scenarios.pdf" width="100%" height="600px" style="border: 1px solid #e0e0e0;"></iframe>
+
+[Download slides (PDF)](/slides/lecture-13-adaptation-in-scenarios.pdf)
+
 More lecture slides for this module will be posted here as it is taught.
 
 ## Assignments
