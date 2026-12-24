@@ -1,0 +1,4 @@
+site,hours,temp_C,dew_C,rh_pct,abs_hum_g_m3,hum_ratio_g_kg,pressure_kPa,sun_kWh_m2_day,pct_hours_above_35C,pct_hours_below_40RH
+Gwadar,43848,26.43,20.24,71.43,18.2,16.07,100.73,5.7,0.05,5.02
+Thar,43848,27.45,13.97,50.33,13.4,11.9,100.35,5.42,15.35,41.2
+Soon Valley,43848,23.44,11.6,52.81,11.32,10.37,96.16,5.01,11.83,31.75
