@@ -1,0 +1,73 @@
+site,hour,water_pct,solar_pct
+Gwadar,0,4.63,0.0
+Gwadar,1,4.62,0.0
+Gwadar,2,4.58,0.0
+Gwadar,3,4.53,0.0
+Gwadar,4,4.48,0.0
+Gwadar,5,4.42,0.11
+Gwadar,6,4.31,1.12
+Gwadar,7,4.13,4.22
+Gwadar,8,3.94,7.96
+Gwadar,9,3.75,11.16
+Gwadar,10,3.59,13.34
+Gwadar,11,3.51,14.32
+Gwadar,12,3.49,14.12
+Gwadar,13,3.53,12.9
+Gwadar,14,3.61,10.32
+Gwadar,15,3.72,6.8
+Gwadar,16,3.89,2.97
+Gwadar,17,4.11,0.65
+Gwadar,18,4.32,0.03
+Gwadar,19,4.46,0.0
+Gwadar,20,4.54,0.0
+Gwadar,21,4.59,0.0
+Gwadar,22,4.62,0.0
+Gwadar,23,4.64,0.0
+Thar,0,5.61,0.0
+Thar,1,6.02,0.0
+Thar,2,6.34,0.0
+Thar,3,6.57,0.0
+Thar,4,6.76,0.0
+Thar,5,6.88,0.0
+Thar,6,6.77,0.39
+Thar,7,6.23,2.44
+Thar,8,5.18,6.29
+Thar,9,3.85,9.89
+Thar,10,2.77,12.6
+Thar,11,2.22,14.17
+Thar,12,1.91,14.14
+Thar,13,1.73,13.37
+Thar,14,1.67,11.53
+Thar,15,1.7,8.53
+Thar,16,1.85,4.89
+Thar,17,2.29,1.54
+Thar,18,2.82,0.2
+Thar,19,3.26,0.0
+Thar,20,3.66,0.0
+Thar,21,4.12,0.0
+Thar,22,4.64,0.0
+Thar,23,5.15,0.0
+Soon Valley,0,5.51,0.0
+Soon Valley,1,5.6,0.0
+Soon Valley,2,5.66,0.0
+Soon Valley,3,5.7,0.0
+Soon Valley,4,5.72,0.0
+Soon Valley,5,5.73,0.06
+Soon Valley,6,5.44,0.66
+Soon Valley,7,4.89,3.14
+Soon Valley,8,3.94,7.14
+Soon Valley,9,3.13,10.6
+Soon Valley,10,2.56,13.06
+Soon Valley,11,2.24,14.25
+Soon Valley,12,2.04,13.94
+Soon Valley,13,1.93,13.01
+Soon Valley,14,1.9,10.88
+Soon Valley,15,1.96,7.81
+Soon Valley,16,2.45,4.1
+Soon Valley,17,3.26,1.17
+Soon Valley,18,4.35,0.19
+Soon Valley,19,4.97,0.0
+Soon Valley,20,5.1,0.0
+Soon Valley,21,5.23,0.0
+Soon Valley,22,5.3,0.0
+Soon Valley,23,5.4,0.0
