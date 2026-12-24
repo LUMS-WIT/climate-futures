@@ -1,0 +1,10 @@
+measure,name,cost_bn,low_bn,high_bn,horizon,confidence
+M1,Watercourse and canal lining,29.6,26.9,29.6,one-off (10-yr programme),medium
+M2,High-efficiency irrigation (drip / sprinkler),42.8,37.5,48.2,one-off,medium
+M3,"Solar pump safeguards (metering, grid buy-back of surplus power, subsidy tied to water limits)",16.9,8.5,25.4,one-off (meters only; grid connection for buy-back not included),"low (Indian analogue, approximate FX)"
+M4,Crop shift (15% of rice and sugarcane area to maize),2.5,1.2,2.5,10 years of incentives,low-medium
+M5,Groundwater regulation (pumping cap under Punjab Water Act 2019),2.5,1.3,5.0,5-year programme (high = 10 years),low (Indian analogue)
+M6,Managed aquifer recharge / flood-water harvesting,0.72,0.48,1.2,one-off,low-medium
+M7,"Close the wheat yield gap (certified seed, timely sowing, extension)",1.2,1.2,31.3,"5-year programme (high = 10 years of Rs 5,000/acre support)","medium (central), the high case is a different policy design"
+M8,Heat-tolerant wheat varieties and adjusted sowing dates,3.4,3.0,4.1,one full seed replacement (farmer cost),medium (no premium for heat-tolerant varieties found)
+M9,"Cut post-harvest losses (storage, handling)",3.6,2.6,4.8,one-off (bags reusable 2-3 seasons),medium

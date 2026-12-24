@@ -1,0 +1,11 @@
+# Basic needs per person / household. Base values and sensitivity ranges.
+# Verify every value against its source before use.
+
+domestic_water_l_per_person_day: 50      # WHO, Howard et al. (2020); 20 = basic access, 50 = intermediate
+food_kcal_per_adult_equivalent_day: 2350 # Pakistan poverty-line calorie norm (Planning Commission)
+household_electricity_kwh_per_year: 365  # World Bank/ESMAP Multi-Tier Framework, Tier 3 (Tier 4 = 1250)
+
+sensitivity:
+  domestic_water_l_per_person_day: [20, 100]
+  food_kcal_per_adult_equivalent_day: [2100, 2550]
+  household_electricity_kwh_per_year: [365, 1250]

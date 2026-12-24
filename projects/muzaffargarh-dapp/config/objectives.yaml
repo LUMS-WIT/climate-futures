@@ -1,0 +1,29 @@
+# Objectives that define an adaptation tipping point (DAPP, Haasnoot et al. 2013).
+# A measure "tips" in the first year (after it is in force) that any objective is no longer met.
+#
+# These are POLICY CHOICES. In DAPP they come from decision-makers / stakeholders. Each has a stated
+# basis below, and scripts/objectives_sensitivity.py shows how results move when it changes
+# (outputs/tables/objectives_sensitivity.csv). Set any objective to null to switch it off.
+
+window_years: 5                  # ratios and decline rate use a trailing mean over this many years
+
+# Normative. Local production covers at least 80% of the basic food-energy need (2,350 kcal per adult
+# equivalent per day). The district is ~104% today; 0.8 tolerates relying on outside supply for one-fifth
+# of basic calories. MOST INFLUENTIAL choice: current-policy failure ranges from 2026 (1.0) to 2050 (0.6).
+food_sr_min: 0.80
+
+# Normative. Renewable water covers at least 90% of need. Barely affects results unless set to 1.0.
+water_sr_min: 0.90
+
+# Full coverage of the basic need (ESMAP Multi-Tier Framework Tier 3); never binding.
+energy_sr_min: 1.00
+
+# Physical / cost limit: beyond ~10 m, centrifugal (suction) pumps stop working and farmers must deepen bores
+# and switch to submersible pumps, a large cost step (Punjab field studies, e.g. minpaku.repo.nii.ac.jp
+# record 7545; suction lift is physically limited to <10.3 m). Pathway sell-by years unchanged for 10-20 m.
+gw_depth_max_m: 10.0
+
+# Sustainability signal: 0.25 m/yr is mid-range of observed Punjab declines (0.16-0.55 m/yr, IWASRI via WEF;
+# worst districts Pakpattan/Okara/Sahiwal 0.46-0.55 m/yr, Punjab Irrigation Dept piezometers via Dawn
+# 1973613) and ~4x the 2007-19 Muzaffargarh trend (0.06). Result holds for any threshold up to 0.35.
+gw_decline_max_m_per_year: 0.25

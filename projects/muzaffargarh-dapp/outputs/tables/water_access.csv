@@ -1,0 +1,12 @@
+indicator,households,share,source
+households: improved source,796027.0,0.9895,"Census 2023, Table 23"
+households: inside dwelling,756248.0,0.9401,"Census 2023, Table 23"
+households: tap water,365204.0,0.454,"Census 2023, Table 23"
+households: motor pump,416067.0,0.5172,"Census 2023, Table 23"
+households: filtration plant,11622.0,0.0144,"Census 2023, Table 23"
+households: bottled,315.0,0.0004,"Census 2023, Table 23"
+"Arsenic > 10 ug/L (WHO), Pakistan, 45,920 sources pooled 1999-2021",,0.13,"PCRWR (2023) National Threat of Arsenic in Groundwater, p.10"
+"Arsenic > 50 ug/L (Pakistan standard), same",,0.03,"PCRWR (2023), p.10"
+"Arsenic > 10 ug/L, Punjab 2001 national survey (lab-validated subsample)",,0.36,"PCRWR (2023), Table 3, p.24 (field tests: 12.2%)"
+"Hand pumps above WHO TDS (salinity) limit, schools in Muzaffargarh, DG Khan, Rajanpur",,0.35,"Sarfraz et al. (2019), Rev. Int. Contam. Ambient."
+"Deep wells > 50 ug/L arsenic, Muzaffargarh (7 of 7 sampled)",,1.0,"Nickson et al. (2005), Applied Geochemistry"

@@ -1,0 +1,26 @@
+climate,pathway,step,next_measure,fails_on,fail_year,decide_by,signpost,trigger_value
+SSP2-4.5,M3 -> M7,1,"M7 Close the wheat yield gap (certified seed, timely sowing, extension)",gw_decline_m_per_year,2035,2030.0,"water table decline, m/yr (3-yr mean of post-monsoon depth)",0.22
+SSP2-4.5,M3 -> M7,2,(end of pathway: new measure needed),gw_decline_m_per_year,2035,,"water table decline, m/yr (3-yr mean of post-monsoon depth)",
+SSP2-4.5,M5 -> M7,1,"M7 Close the wheat yield gap (certified seed, timely sowing, extension)",food_sr,2035,2030.0,"local food-energy production, kcal per person per day",1850.15
+SSP2-4.5,M5 -> M7,2,(end of pathway: new measure needed),gw_decline_m_per_year,2038,,"water table decline, m/yr (3-yr mean of post-monsoon depth)",
+SSP2-4.5,M1 -> M3 -> M7,1,"M3 Solar pump safeguards (metering, grid buy-back of surplus power, subsidy tied to water limits)",gw_decline_m_per_year,2033,2028.0,"water table decline, m/yr (3-yr mean of post-monsoon depth)",0.41
+SSP2-4.5,M1 -> M3 -> M7,2,"M7 Close the wheat yield gap (certified seed, timely sowing, extension)",food_sr,2035,2030.0,"local food-energy production, kcal per person per day",1850.15
+SSP2-4.5,M1 -> M3 -> M7,3,(end of pathway: new measure needed),food_sr,2044,,"local food-energy production, kcal per person per day",
+SSP2-4.5,M5 -> M9 -> M7,1,"M9 Cut post-harvest losses (storage, handling)",food_sr,2035,2028.0,"local food-energy production, kcal per person per day",1940.52
+SSP2-4.5,M5 -> M9 -> M7,2,(end of pathway: new measure needed),food_sr,2035,,"local food-energy production, kcal per person per day",
+SSP2-4.5,M8 -> M5 -> M7,1,M5 Groundwater regulation (pumping cap under Punjab Water Act 2019),gw_decline_m_per_year,2029,2023.0,"water table decline, m/yr (3-yr mean of post-monsoon depth)",0.37
+SSP2-4.5,M8 -> M5 -> M7,2,"M7 Close the wheat yield gap (certified seed, timely sowing, extension)",food_sr,2036,2031.0,"local food-energy production, kcal per person per day",1815.33
+SSP2-4.5,M8 -> M5 -> M7,3,(end of pathway: new measure needed),gw_decline_m_per_year,2037,,"water table decline, m/yr (3-yr mean of post-monsoon depth)",
+SSP5-8.5,M3 -> M7,1,"M7 Close the wheat yield gap (certified seed, timely sowing, extension)",food_sr,2036,2031.0,"local food-energy production, kcal per person per day",1790.49
+SSP5-8.5,M3 -> M7,2,(end of pathway: new measure needed),gw_decline_m_per_year,2042,,"water table decline, m/yr (3-yr mean of post-monsoon depth)",
+SSP5-8.5,M5 -> M7,1,"M7 Close the wheat yield gap (certified seed, timely sowing, extension)",food_sr,2034,2029.0,"local food-energy production, kcal per person per day",1881.13
+SSP5-8.5,M5 -> M7,2,(end of pathway: new measure needed),food_sr,2043,,"local food-energy production, kcal per person per day",
+SSP5-8.5,M1 -> M3 -> M7,1,"M3 Solar pump safeguards (metering, grid buy-back of surplus power, subsidy tied to water limits)",gw_decline_m_per_year,2033,2028.0,"water table decline, m/yr (3-yr mean of post-monsoon depth)",0.39
+SSP5-8.5,M1 -> M3 -> M7,2,"M7 Close the wheat yield gap (certified seed, timely sowing, extension)",food_sr,2034,2029.0,"local food-energy production, kcal per person per day",1881.13
+SSP5-8.5,M1 -> M3 -> M7,3,(end of pathway: new measure needed),food_sr,2043,,"local food-energy production, kcal per person per day",
+SSP5-8.5,M5 -> M9 -> M7,1,"M9 Cut post-harvest losses (storage, handling)",food_sr,2034,2027.0,"local food-energy production, kcal per person per day",1979.13
+SSP5-8.5,M5 -> M9 -> M7,2,"M7 Close the wheat yield gap (certified seed, timely sowing, extension)",food_sr,2035,2030.0,"local food-energy production, kcal per person per day",1834.93
+SSP5-8.5,M5 -> M9 -> M7,3,(end of pathway: new measure needed),food_sr,2044,,"local food-energy production, kcal per person per day",
+SSP5-8.5,M8 -> M5 -> M7,1,M5 Groundwater regulation (pumping cap under Punjab Water Act 2019),gw_decline_m_per_year,2029,2023.0,"water table decline, m/yr (3-yr mean of post-monsoon depth)",0.37
+SSP5-8.5,M8 -> M5 -> M7,2,"M7 Close the wheat yield gap (certified seed, timely sowing, extension)",food_sr,2035,2030.0,"local food-energy production, kcal per person per day",1846.51
+SSP5-8.5,M8 -> M5 -> M7,3,(end of pathway: new measure needed),food_sr,2044,,"local food-energy production, kcal per person per day",
