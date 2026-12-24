@@ -1,0 +1,7 @@
+numpy
+pandas<3   # pandas 3.x DLLs were blocked by Windows Application Control on this machine
+earthengine-api
+pyyaml
+matplotlib
+pytest
+openpyxl

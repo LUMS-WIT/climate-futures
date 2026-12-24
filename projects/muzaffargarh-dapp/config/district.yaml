@@ -1,0 +1,92 @@
+# District description. Swap this file to apply the model to another district.
+#
+# Tags on each value (full citations in data/raw/SOURCES.md):
+#   SOURCED     - taken from a source (still re-check before citing)
+#   ESTIMATE    - derived by us from sourced numbers; method in SOURCES.md
+#   CALIBRATED  - set so the base year matches an observed trend (scripts/calibrate_groundwater.py)
+#   ASSUMPTION  - no source found after searching; a reasoned value, varied in Monte Carlo where it matters
+
+name: Greater Muzaffargarh (pre-2022 Muzaffargarh District = Muzaffargarh + Kot Addu)
+base_year: 2023
+end_year: 2070
+area_km2: 8249                  # SOURCED - Punjab Development Statistics 2023 (4,778 + 3,471)
+
+# Spatial settings used by the data scripts (change these to apply the scripts to another district)
+spatial:
+  country: Pakistan
+  gaul_level1: Punjab                 # FAO GAUL 2015 level-1 name (province), for regional checks (GRACE)
+  gaul_level2: Muzaffargarh District  # FAO GAUL 2015 level-2 name; 2015 = pre-2022 boundary
+  utm_crs: EPSG:32642                 # metric projection for area statistics (UTM 42N)
+  climate_box: {lat: [29.0, 30.8], lon: [70.6, 71.6]}   # CCKP grid cells averaged (fetch_cckp_climate.py)
+  wells_box: {lat: [29.4, 30.8], lon: [70.85, 71.30]}   # BGS wells summarised (summarise_bgs_wells.py)
+  city: [30.07, 71.19]                # lat, lon of the district headquarters (nearest-point check)
+
+population:
+  base: 5015325                 # SOURCED - Census 2023, sum of 5 tehsils (PBS Table 5 gives 5,012,124)
+  household_size: 6.23          # ESTIMATE - 5,015,325 / 804,438 households (Census 2023)
+  adult_equivalent_factor: 0.90 # ESTIMATE - 51.5% under 18 (Census 2023 Table 5) x 0.8 weight (Pakistan poverty methodology) + 48.5% x 1.0
+  growth_base: 0.0247           # ESTIMATE - 4,328,549 (2017) -> 5,015,325 (2023), compound annual rate
+
+# Main crops: area and yield = 3-year mean 2019-20 to 2021-22, Punjab Development Statistics 2023
+# (old district), except maize (MNFSR 2023-24). "Cleaned" rice = milled (MNFSR conversion rice/0.666 = paddy).
+# edible_fraction (FAO Technical Conversion Factors, Pakistan): wheat -> flour 0.97; cane -> sugar 0.0975
+#   (Punjab recovery 2020-24, PSMA 2024); maize = 0.89 flour x 0.10 human-food share (USDA GAIN PK2025-0003).
+# kcal_per_kg (FAO Food Balance Sheets Handbook, Annex I): wheat flour 3640, milled rice 3600, sugar 3870, maize flour 3630.
+# net_irrigation_mm (ESTIMATE) = consumptive use (PARC 1982 via PCRWR 2003) minus effective rain.
+# heat_sensitivity_per_degC (SOURCED): Zhao et al. 2017 PNAS (wheat 6.0, maize 7.4, rice 3.2 %/degC global),
+#   Punjab DSSAT/APSIM studies (rice ~5-6.5, cotton ~8.5-10 %/degC); sugarcane ~1.5-2.3 (Sci. Rep. 2024).
+# ky (SOURCED): FAO-33 seasonal yield response factor (FAO-66 Table 1); rice not tabulated -> 1.05 ASSUMPTION.
+crops:
+  wheat:     {area_ha: 253000, yield_t_ha: 3.11, food: true,  edible_fraction: 0.97,   kcal_per_kg: 3640, net_irrigation_mm: 360,  heat_sensitivity_per_degC: 0.06, ky: 1.05}
+  rice:      {area_ha: 43300,  yield_t_ha: 1.92, food: true,  edible_fraction: 1.00,   kcal_per_kg: 3600, net_irrigation_mm: 1000, heat_sensitivity_per_degC: 0.05, ky: 1.05}
+  sugarcane: {area_ha: 47700,  yield_t_ha: 72.6, food: true,  edible_fraction: 0.0975, kcal_per_kg: 3870, net_irrigation_mm: 1300, heat_sensitivity_per_degC: 0.03, ky: 1.2}
+  maize:     {area_ha: 7400,   yield_t_ha: 7.2,  food: true,  edible_fraction: 0.089,  kcal_per_kg: 3630, net_irrigation_mm: 500,  heat_sensitivity_per_degC: 0.07, ky: 1.25}
+  cotton:    {area_ha: 115300, yield_t_ha: 0.45, food: false, edible_fraction: 0.0,    kcal_per_kg: 0,    net_irrigation_mm: 480,  heat_sensitivity_per_degC: 0.08, ky: 0.85}
+  # Minor crops, district areas from Crop Reporting Service Punjab, Final Rabi / Kharif Estimates 2021-22 (SOURCED).
+  # Non-food in the model (fodder feeds livestock; orchards/oilseeds mostly sold) -> food slightly understated.
+  # Fodder water: berseem CWR 1,050 mm, sorghum 370-537 mm (PCRWR 2003) -> net 750 / 450 mm (ESTIMATE).
+  fodder_rabi:   {area_ha: 69500,  yield_t_ha: 0.0, food: false, edible_fraction: 0.0, kcal_per_kg: 0, net_irrigation_mm: 750, heat_sensitivity_per_degC: 0.04, ky: 1.1}   # berseem 61.8k
+  fodder_kharif: {area_ha: 117000, yield_t_ha: 0.0, food: false, edible_fraction: 0.0, kcal_per_kg: 0, net_irrigation_mm: 450, heat_sensitivity_per_degC: 0.04, ky: 0.9}   # jowar 84k, bajra 12k
+  orchards:      {area_ha: 26000,  yield_t_ha: 0.0, food: false, edible_fraction: 0.0, kcal_per_kg: 0, net_irrigation_mm: 900, heat_sensitivity_per_degC: 0.04, ky: 1.0}   # mango 24.1k; water ASSUMPTION
+  other:         {area_ha: 39000,  yield_t_ha: 0.0, food: false, edible_fraction: 0.0, kcal_per_kg: 0, net_irrigation_mm: 350, heat_sensitivity_per_degC: 0.04, ky: 1.0}   # oilseeds 21k (sesame 12.9k), pulses 6.4k, millets 6.9k, vegetables ~4k; water ASSUMPTION
+
+food:
+  post_harvest_loss: 0.05       # SOURCED-range - PARC farm losses ~1.7% + farm storage 2-6.6% (FAO INPhO wheat compendium, Baloch)
+  seed_feed_fraction: 0.035     # SOURCED - wheat seed 107 kg/ha (FAO TCF, Pakistan) / 3.11 t/ha
+  yield_response_to_water_deficit: 1.0   # default Ky when a crop has none
+
+livestock:
+  heads: 5081448                # SOURCED - Agricultural Census 2024, Table 7.1 (cattle 1,923,757, buffalo 1,046,628, sheep 555,675, goats 1,555,388)
+  water_l_per_head_day: 28      # ESTIMATE - cattle 35 (FAO Pallas 1986: 27 L at 27 C), buffalo 60 (UC Davis rule), sheep/goats 5 (FAO), weighted by 2024 herd
+
+water:
+  canal_diversion_m3: 4.15e+9   # ESTIMATE - Muzaffargarh Canal 2.80 MAF/yr mean 1976-98 (Basharat 2016, Table 3) = 3.45 km3, + Rangpur Canal share 0.565 MAF (ADB TA 49048 Table 11-8) = 0.70 km3
+  conveyance_loss: 0.60         # SOURCED - Punjab canal eff. 0.74 x watercourse eff. 0.54 (World Bank 2013, Table 5.1)
+  field_efficiency: 0.87        # SOURCED - Punjab field eff. (World Bank 2013, Table 5.1)
+  demand_multiplier: 1.0        # changed by measure M2
+  rainfall_mm: 200              # SOURCED - Muzaffargarh canal command historic mean 192 mm (Basharat 2016, Table 1)
+  rain_recharge_fraction: 0.075 # ESTIMATE - 10-20% in less arid Indus areas, lower below rainfall thresholds (World Bank 2021, ch. 3) -> 0.05-0.10
+  seepage_recharge_fraction: 0.85     # SOURCED-unverified - 90% main canal, 80% watercourse (Raheem et al. 2024; full text blocked); H2Open 2023 Rechna: 60% of watercourse seepage
+  field_loss_recharge_fraction: 0.90  # SOURCED - 90% of deep percolation reaches the aquifer (H2Open 6(3):449, Rechna Doab water budget; abstract)
+  lateral_inflow_m3: 0.20e+9    # CALIBRATED (net inflow, e.g. from the Indus/Chenab) - matches observed trend; pumping then ~41,000 m3/tubewell (IWMI WP64 Punjab: 60-80k) - net lateral/river exchange that matches the observed water table trend
+  managed_recharge_m3: 0.0      # changed by measure M6
+  et_sensitivity_per_degC: 0.035  # SOURCED-range - crop ET +3 to +4.75 %/degC, arid Rajasthan (Rao & Poonia 2011)
+  # Solar pumps: 76,471 of 101,331 tubewells are solar (Agricultural Census 2024, Table 8.11); solar farms pump
+  # ~23% more than diesel farms (Jamil et al. 2025, abstract). Current rebound = 0.75 x 0.20 = 0.15 (ESTIMATE).
+  pumping_rebound: 0.15         # extra pumping as share of irrigation need, applies from the base year (M3 safeguards reduce it)
+  rebound_during_observed_trend: 0.0   # the 2007-19 trend used for calibration predates the solar boom
+  pumping_cap_fraction_of_recharge: null  # null = no cap; set by M5 regulation
+  pumping_cap_compliance: 1.0   # share of pumping above the cap that is actually cut (set by M5)
+
+groundwater:
+  depth_base_m: 3.5             # ESTIMATE - measured median 2.2-2.9 m in 2006-09 (BGS wells, 120-185 wells; scripts/summarise_bgs_wells.py) + 14 yr x 0.06 m/yr; sub-basin medians 4.2-4.7 m (ADB)
+  specific_yield: 0.15          # Rounded down: Muzaffargarh canal command 0.16, Rangpur 0.17 (ADB TA 49048, Tables 1 and 5); see SOURCES.md
+  drawdown_m: 5.0               # SOURCED - median maximum drawdown 4.9 m (IQR 4.0-6.4), Punjab pump tests (USGS Water-Supply Paper 1608-G, Table 2)
+  observed_trend_m_per_year: 0.06  # ESTIMATE - area-weighted: Muzaffargarh canal -0.09, Rangpur +0.05 m/yr (ADB TA 49048); positive = deepening
+
+energy:
+  grid_supply_gwh: 1200         # ESTIMATE - MEPCO residential share; cross-check: 804k households x 1,509 kWh/consumer (MEPCO PMS 2021-22) = 1,213 GWh
+  grid_growth: 0.04             # SOURCED-range - IGCEP 2025-35 demand growth 2.6-4.4%; MEPCO PMS sales CAGR 4.8-5.8%
+  solar_supply_gwh: 0.0         # changed by M3 / rooftop solar
+  electric_tubewell_share: 0.04 # SOURCED - 4,086 grid-electric of 101,331 tubewells (Agricultural Census 2024, Table 8.11; solar 76,471, diesel 23,756)
+  pump_efficiency: 0.35         # SOURCED-range - pump eff. 35-55% before audit, Multan region (Abdullah et al. 2023); motor losses lower it

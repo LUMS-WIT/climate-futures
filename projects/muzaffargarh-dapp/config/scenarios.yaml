@@ -1,0 +1,100 @@
+# Climate scenarios (CMIP6), World Bank CCKP 0.25-degree ensemble files (S3), accessed 21 Nov 2026.
+# DISTRICT BOX: cos-lat weighted mean of 32 grid cells, 29.0-30.75 N, 70.75-71.5 E (approximates
+# pre-2022 Muzaffargarh; not an official CCKP polygon value). Anomalies vs 1995-2014, median [p10-p90]:
+#   tas SSP2-4.5: 2020-39 0.74, 2040-59 1.53, 2060-79 2.15 [1.56-3.09]
+#   tas SSP5-8.5: 2020-39 0.92, 2040-59 2.14, 2060-79 3.40 [2.75-4.50]
+#   pr  baseline 258 mm; 2060-79 change +32 mm (SSP2-4.5), +59 mm (SSP5-8.5), p10 negative
+#   days > 40 C: baseline 79/yr; 2060-79 +38 (SSP2-4.5), +59 (SSP5-8.5)
+# warming_per_decade_degC (ESTIMATE) = (2070 anomaly - 2023 anomaly interpolated from 2020-39) / 4.7 decades:
+#   SSP2-4.5 (2.15 - 0.52) / 4.7 = 0.35 ; SSP5-8.5 (3.40 - 0.66) / 4.7 = 0.58
+# rainfall_change_by_end (ESTIMATE): change from ~2023 to 2070 relative to 258 mm baseline.
+# canal_change_by_end (ESTIMATE): Lutz et al. (2014) upper Indus runoff +7 to +12% (RCP4.5), +2 to +8% (RCP8.5)
+#   by 2041-50; Lutz et al. (2016) 2071-2100: total supply -15% to +60%, ensemble DEcrease under RCP4.5
+#   (glacier melt falls after peak water ~2050) and INcrease under RCP8.5 (more precipitation).
+#   2070 values interpolated: SSP2-4.5 -5%, SSP5-8.5 +5%; Monte Carlo varies -15% to +20%.
+climate:
+  SSP2-4.5:
+    warming_per_decade_degC: 0.35
+    canal_change_by_end: -0.05
+    rainfall_change_by_end: 0.05
+  SSP5-8.5:
+    warming_per_decade_degC: 0.58
+    canal_change_by_end: 0.05
+    rainfall_change_by_end: 0.14
+
+# Population growth: district rate in the base year converges linearly to the
+# rate below by end_year. UN WPP 2024, Pakistan (LocID 586), WPP2024_TotalPopulationBySex.csv.gz.
+population:
+  medium: {growth_end: 0.0074}           # SOURCED - 2069-71 mean growth, medium variant (451.3 M in 2070)
+  high:   {growth_end: 0.0125}           # SOURCED - 2069-71 mean growth, high variant (532.0 M in 2070)
+
+# Stress tests (scripts/stress_tests.py): single bad years on top of the smooth scenario trends.
+# Each shock = {dotted.param: multiplier}, applied in the listed years only.
+stress_tests:
+  drought_1999_2002_analogue:
+    note: "Muzaffargarh Canal diversions -15% (drought mean 2.38 vs 2.80 MAF) and command-area rainfall 165 vs 192 mm (Basharat 2016, ICID WIF2, Tables 1 and 3), for 4 years"
+    years: [2030, 2031, 2032, 2033]
+    shock: {water.canal_diversion_m3: 0.85, water.rainfall_mm: 0.86}
+  flood_2022_analogue:
+    note: "2022-23 district crop areas vs 2019-22 mean: rice 28.3 vs 43.3k ha, maize 2.5 vs 7.4k ha, wheat 234 vs 253k ha (MNFSR Crops Area & Production 2023-24; PDS 2023)"
+    years: [2030]
+    shock: {crops.rice.area_ha: 0.65, crops.maize.area_ha: 0.34, crops.wheat.area_ha: 0.93}
+  flood_2022_satellite:
+    note: "AlphaEarth 2021-22 embedding change on WorldCover cropland: 4.7% of cropland changed (similarity < district p5 = 0.895); written by scripts/alphaearth_flood_exposure.py"
+    years: [2030]
+    shock: {crops.wheat.area_ha: 0.953, crops.rice.area_ha: 0.953, crops.maize.area_ha: 0.953, crops.sugarcane.area_ha: 0.953}
+  drought_then_flood:
+    note: "Both analogues in sequence"
+    years: [2030, 2031, 2032, 2033]
+    shock: {water.canal_diversion_m3: 0.85, water.rainfall_mm: 0.86}
+    extra: {2034: {crops.rice.area_ha: 0.65, crops.maize.area_ha: 0.34, crops.wheat.area_ha: 0.93}}
+  # Heatwaves. Mean warming already lowers yields through heat_sensitivity_per_degC (Zhao et al. 2017
+  # ensembles include extreme-heat effects), so these add only the extra loss of an anomalous heatwave year.
+  heatwave_2022_analogue:
+    note: "March-April 2022 heatwave: district wheat yield 2021-22 3.04 vs 3.15 t/ha in 2019-21 (-3.5%; PDS 2023 Tables 1.48, 1.52); Pakistan output -3.9% (Dawn 1685020)"
+    years: [2030]
+    shock: {crops.wheat.yield_t_ha: 0.965}
+  heatwave_severe:
+    note: "Severe case: ~10% below target (SUPARCO crop bulletin, April 2022)"
+    years: [2030]
+    shock: {crops.wheat.yield_t_ha: 0.90}
+  heatwave_recurring:
+    note: "2022-type heatwave every 3rd year from 2030. Frequency is a stress assumption, motivated by days > 40 C rising from 79/yr to 117-138/yr by 2060-79 (CCKP district box)"
+    years: [2030, 2033, 2036, 2039, 2042, 2045, 2048, 2051, 2054, 2057, 2060, 2063, 2066, 2069]
+    shock: {crops.wheat.yield_t_ha: 0.965}
+
+# Crop-area sensitivity: Agricultural Census 2024 areas (IAC Punjab Report, Table 1.0; acres x 0.404686)
+# instead of Crop Reporting Service areas. Satellite cross-check (scripts/satellite_checks.py) favours CRS.
+census_2024_crop_areas:
+  crops.wheat.area_ha: 442800
+  crops.rice.area_ha: 79700
+  crops.cotton.area_ha: 89600
+  crops.sugarcane.area_ha: 82300
+  crops.fodder_kharif.area_ha: 107000    # census fodder 174,400 ha split rabi/kharif in the CRS proportion
+  crops.fodder_rabi.area_ha: 67400
+  crops.orchards.area_ha: 53900
+
+# Monte Carlo ranges [min, max], sampled uniformly (Latin hypercube).
+# Keys are dotted paths into the merged config.
+uncertainty:
+  groundwater.specific_yield: [0.09, 0.19]        # Punjab range (ADB TA 49048)
+  water.canal_diversion_m3: [3.35e+9, 4.9e+9]     # Muzaffargarh Canal min 2.15 / max 3.39 MAF (1976-98) + Rangpur 0.70 km3
+  water.seepage_recharge_fraction: [0.6, 0.9]
+  water.field_loss_recharge_fraction: [0.6, 1.0]  # H2Open 2023: 0.9
+  water.pumping_rebound: [0.075, 0.225]           # 75% solar x 10-30% extra pumping
+  groundwater.depth_base_m: [2.5, 4.7]            # BGS 2006-09 medians to ADB sub-basin medians
+  water.rain_recharge_fraction: [0.05, 0.10]      # World Bank 2021: 10-20% in less arid areas, lower in arid
+  groundwater.observed_trend_m_per_year: [0.0, 0.12]  # lateral inflow is re-calibrated to this in every run
+  water.conveyance_loss: [0.50, 0.65]
+  water.et_sensitivity_per_degC: [0.02, 0.05]     # 2-5 %/degC
+  climate.canal_change_by_end: [-0.15, 0.20]      # Lutz et al. 2016 range (overrides the scenario value in MC runs)
+  energy.pump_efficiency: [0.25, 0.45]
+  energy.grid_growth: [0.026, 0.058]              # IGCEP low to MEPCO PMS high
+  population.growth_base: [0.0165, 0.0285]        # Kot Addu and Muzaffargarh 2017-23 rates
+  population.adult_equivalent_factor: [0.89, 0.91]
+  crops.wheat.heat_sensitivity_per_degC: [0.03, 0.09]   # Zhao et al. 2017: 6.0 +/- 2.9
+  crops.rice.heat_sensitivity_per_degC: [0.03, 0.07]
+  crops.fodder_rabi.net_irrigation_mm: [600, 950]
+  crops.fodder_kharif.net_irrigation_mm: [350, 550]
+  crops.orchards.net_irrigation_mm: [700, 1200]   # assumption range
+  climate_multiplier: [0.7, 1.4]                  # p10/median 0.73-0.81, p90/median 1.32-1.44 (district box, 2060-79)

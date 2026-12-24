@@ -1,0 +1,68 @@
+# Food access / affordability snapshot (instructor feedback: production vs affordability vs access).
+# The model tests PRODUCTION-based sufficiency; this file supports a separate access check.
+# Sources: data/raw/SOURCES.md, section "Affordability".
+
+atta_kcal_per_kg: 3640                 # FAO Food Balance Sheets Handbook, wheat flour
+kcal_per_adult_equivalent_day: 2350    # Planning Commission poverty-line norm
+
+atta_price_rs_per_kg:                  # PBS Sensitive Price Indicator (SPI), 20 kg bag / 20
+  "Multan, 13 Jul 2023": 138.7
+  "Multan, 14 Dec 2023": 139.1
+  "Multan, 25 Jul 2024": 88.9
+  "Multan, 24 Apr 2025": 74.7
+  "Multan, 6 Nov 2025": 96.7
+  "Multan, Nov 2026 (monthly avg)": 125.4
+  "National, FY2024-25 average": 87.1
+
+poverty_line_rs_per_adult_eq_month:
+  "2018-19 (Planning Commission CBN)": 3757
+  "2024-25 (MoPDSI preliminary)": 8484
+
+punjab_minimum_wage_rs_month:
+  "FY2024-25": 37000
+  "FY2025-26": 40000
+
+rural_unskilled_wage_rs_day:
+  "Multan, Nov 2026": 1000
+
+household:
+  size: 5.77                           # Punjab, HIES 2024-25 Table 3.2.C
+  adult_equivalent_factor: 0.90        # district, Census 2023 (see district.yaml)
+  rural_consumption_rs_month: 67894    # HIES 2024-25 Table 3.6.A (Pakistan rural)
+  rural_income_rs_month: 72157         # HIES 2024-25 Table 3.5.A (Pakistan rural)
+  food_share_of_spending: 0.3605       # HIES 2024-25 (national)
+
+# Household energy access (Census 2023, Table 22, source of lighting, Muzaffargarh incl. Kot Addu).
+# The district energy ratio (supply / need) hides households with no electricity at all.
+energy_access:
+  households: 804438
+  electricity_grid: 732759
+  solar_panel: 16639
+  other_or_none: 55040            # kerosene, gas lamp, other
+  rural_grid_share: 0.896
+  district_household_size: 6.23   # Census 2023: 5,015,325 people / 804,438 households
+
+# Household drinking water (Census 2023, Table 23, source of drinking water; "MUZAFFARGARH DISTRICT", incl. Kot Addu).
+# Column labels checked against the original PBS table (7 Dec 2026); the table has no separate hand-pump column.
+# The 50 L/person/day QUANTITY need is tiny next to supply; the basic-need risk is QUALITY.
+water_access:
+  households: 804438
+  improved_source: 796027
+  inside_dwelling: 756248
+  outside_dwelling: 48190
+  tap_water: 365204
+  motor_pump: 416067
+  dug_well: 1202
+  filtration_plant: 11622
+  bottled: 315
+  other: 10028
+  quality_evidence:                # share of sampled sources failing a guideline (not district census figures)
+    - {what: "Arsenic > 10 ug/L (WHO), Pakistan, 45,920 sources pooled 1999-2021", share: 0.13, source: "PCRWR (2023) National Threat of Arsenic in Groundwater, p.10"}
+    - {what: "Arsenic > 50 ug/L (Pakistan standard), same", share: 0.03, source: "PCRWR (2023), p.10"}
+    - {what: "Arsenic > 10 ug/L, Punjab 2001 national survey (lab-validated subsample)", share: 0.36, source: "PCRWR (2023), Table 3, p.24 (field tests: 12.2%)"}
+    - {what: "Hand pumps above WHO TDS (salinity) limit, schools in Muzaffargarh, DG Khan, Rajanpur", share: 0.35, source: "Sarfraz et al. (2019), Rev. Int. Contam. Ambient."}
+    - {what: "Deep wells > 50 ug/L arsenic, Muzaffargarh (7 of 7 sampled)", share: 1.0, source: "Nickson et al. (2005), Applied Geochemistry"}
+
+multidimensional_poverty:              # MPI Pakistan reports (Planning Commission / OPHI)
+  Muzaffargarh: {"2004-05": 0.794, "2014-15": 0.648, "2019-20": 0.479}
+  Multan: {"2019-20": 0.236}

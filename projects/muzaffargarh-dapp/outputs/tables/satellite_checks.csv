@@ -1,0 +1,16 @@
+check,value,unit
+"WorldCover 2021 cropland (net area), GAUL polygon",467609.0,ha
+... scaled to official district area (8249 vs GAUL 7697 km2),501163.0,ha
+Agricultural Census 2024 cultivated area (net),610474.0,ha
+Crop Reporting Service total cropped area 2021-22 (gross),728000.0,ha
+Agricultural Census 2024 cropped area (gross),1044191.0,ha
+"Model crop areas (gross, config/district.yaml)",718200.0,ha
+Implied cropping intensity: CRS gross / satellite net,1.45,-
+Implied cropping intensity: census gross / satellite net,2.08,-
+Census's own intensity (gross / net),1.71,-
+"GRACE Punjab province-mean storage trend, GRACE 2002-2017 (163 months)",-0.48,cm water / yr
+"GRACE Punjab province-mean storage trend, GRACE-FO 2018-2024 (74 months)",-0.54,cm water / yr
+"GRACE Punjab province-mean storage trend, Full record 2002-2024 (238 months)",-1.16,cm water / yr
+"GRACE Punjab province-mean storage trend, 2007-2019 (period of the ADB district trend) (126 months)",-1.18,cm water / yr
+"District storage change implied by observed trend (0.06 m/yr x Sy), 2007-19",-0.9,cm water / yr
+District storage change implied by model 2023+ decline (~0.37 m/yr x Sy),-5.55,cm water / yr

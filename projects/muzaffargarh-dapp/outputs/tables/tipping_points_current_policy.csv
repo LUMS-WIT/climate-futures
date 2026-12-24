@@ -1,0 +1,5 @@
+scenario,food_sr,water_sr,energy_sr,gw_depth_m,gw_decline_m_per_year,first,first_indicator,start_year
+SSP2-4.5 / pop medium,2036,2070.0,,2038,2023,2023,gw_decline_m_per_year,2023
+SSP2-4.5 / pop high,2036,2068.0,,2038,2023,2023,gw_decline_m_per_year,2023
+SSP5-8.5 / pop medium,2036,,,2039,2023,2023,gw_decline_m_per_year,2023
+SSP5-8.5 / pop high,2036,,,2039,2023,2023,gw_decline_m_per_year,2023

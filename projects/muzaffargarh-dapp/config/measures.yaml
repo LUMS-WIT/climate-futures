@@ -1,0 +1,98 @@
+# Adaptation measures. Each effect edits one config value from the year the
+# measure takes effect (decision year + lead_time_years) onward.
+#   op: mul -> value * x ; add -> value + x ; set -> x
+# Effects apply as one step; in reality most phase in over years.
+# Sources and derivations: data/raw/SOURCES.md, section "Measures". Costs are indicative, not modelled.
+
+M0:
+  name: Current policy
+  owner: "-"
+  lead_time_years: 0
+  effects: []
+
+M1:
+  name: Watercourse and canal lining
+  owner: Punjab Irrigation Dept; Agriculture Dept (On-Farm Water Management)
+  lead_time_years: 10        # WAPDA Muzaffargarh Canal lining: started 2013, due 2023, still incomplete 2024 (Dawn)
+  cost_note: "Watercourse lining ~Rs 2,226/m (2015; govt 72% / farmers 28%); Muzaffargarh Canal 63 km + drains Rs 8.66 bn (2013)"
+  effects:
+    - {param: water.conveyance_loss, op: mul, value: 0.75}   # OFWM: improved watercourses cut losses 33-39% (PIPIP PC-1); range 0.6-0.85
+
+M2:
+  name: High-efficiency irrigation (drip / sprinkler)
+  owner: Agriculture Dept (On-Farm Water Management)
+  lead_time_years: 7         # PIPIP: 90,000 acres across Punjab in ~10 yr (World Bank ICR 2022); Muzaffargarh only 337 acres (Agricultural Census 2024)
+  cost_note: "~Rs 100k/acre drip; subsidy 60-75% (PIPIP / OFWM)"
+  effects:
+    # ESTIMATE: 10% district adoption (ambitious vs 0.02% today) x realised net saving 20.7% per adopting acre
+    # (35% saving x 1.22 area expansion, World Bank PIPIP ICR 2022, para 24 / Table 3) = 2.1%
+    - {param: water.demand_multiplier, op: mul, value: 0.979}
+
+M3:
+  # Solarization already happened (75% of tubewells solar, Agricultural Census 2024), so its rebound is in
+  # current policy (water.pumping_rebound = 0.15). This measure adds safeguards to the solar pumps.
+  name: Solar pump safeguards (metering, grid buy-back of surplus power, subsidy tied to water limits)
+  owner: Punjab Energy Dept; Agriculture Dept; MEPCO; Punjab Water Resources Authority
+  lead_time_years: 5         # ASSUMPTION
+  cost_note: "Not costed; grid-connection and metering costs"
+  effects:
+    - {param: water.pumping_rebound, op: set, value: 0.05}   # ASSUMPTION - removes about two-thirds of the rebound
+
+M4:
+  name: Crop shift (15% of rice and sugarcane area to maize)
+  owner: Agriculture Dept; agricultural research institutes
+  lead_time_years: 10        # no rice/cane caps in Muzaffargarh; south Punjab rice area is growing (Dawn 2024)
+  cost_note: "Not costed"
+  effects:
+    - {param: crops.rice.area_ha, op: mul, value: 0.85}
+    - {param: crops.sugarcane.area_ha, op: mul, value: 0.85}
+    - {param: crops.maize.area_ha, op: add, value: 13650}   # = 0.15 x (43,300 + 47,700) ha
+
+M5:
+  name: Groundwater regulation (pumping cap under Punjab Water Act 2019)
+  owner: Punjab Water Resources Commission / Authority; Irrigation Dept; district administrations
+  lead_time_years: 10        # Act 2019; no evidence of licensing by April 2025 (Dawn 2020, Daily Times 2025); range 7-15
+  cost_note: "Administrative; monitoring network (DLR) needed"
+  effects:
+    - {param: water.pumping_cap_fraction_of_recharge, op: set, value: 1.0}
+    - {param: water.pumping_cap_compliance, op: set, value: 0.5}   # ~50% of Quetta tubewells unlicensed (VOA; Dawn 1133847); range 0.3-0.6
+
+M6:
+  name: Managed aquifer recharge / flood-water harvesting
+  owner: Punjab Irrigation Dept; PDMA Punjab; WASA
+  lead_time_years: 5
+  cost_note: "No per-well cost found"
+  effects:
+    # ESTIMATE: Sukh-Beas 765 km channel ~0.18 km3/season (Basharat & Basharat 2019); recharge wells ~2,700 m3/monsoon each;
+    # shallow water table in Muzaffargarh limits storage -> 0.03 km3 (range 0.01-0.05)
+    - {param: water.managed_recharge_m3, op: add, value: 0.03e+9}
+
+# --- Food-side measures
+
+M7:
+  name: Close the wheat yield gap (certified seed, timely sowing, extension)
+  owner: Punjab Agriculture Dept (Extension); Ayub Agricultural Research Institute
+  lead_time_years: 5         # seed replacement only ~26-30%; full effect 10-15 yr
+  cost_note: "Not costed"
+  effects:
+    # Punjab wheat 2.8 vs potential 6.8 t/ha (ZTBL 2020 / Khan et al. 2021); cotton-wheat zone 43% below potential
+    # (Hussain et al. 2014). +25% closes ~20% of the gap. Range 1.15-1.40.
+    - {param: crops.wheat.yield_t_ha, op: mul, value: 1.25}
+    - {param: crops.rice.yield_t_ha, op: mul, value: 1.10}   # range 1.05-1.20
+
+M8:
+  name: Heat-tolerant wheat varieties and adjusted sowing dates
+  owner: Ayub Agricultural Research Institute; PARC; Agriculture Dept
+  lead_time_years: 6         # Akbar-2019 / Dilkash-2020 dominant within ~5 yr (USDA GAIN 2025)
+  cost_note: "Not costed"
+  effects:
+    - {param: crops.wheat.heat_sensitivity_per_degC, op: mul, value: 0.6}   # range 0.4-0.8 (Punjab sowing-date / variety modelling)
+    - {param: crops.maize.heat_sensitivity_per_degC, op: mul, value: 0.7}   # ASSUMPTION
+
+M9:
+  name: Cut post-harvest losses (storage, handling)
+  owner: Punjab Food Dept; PASSCO; private storage
+  lead_time_years: 7
+  cost_note: "Hermetic bags USD 1.1-2 each (GAIN 2025)"
+  effects:
+    - {param: food.post_harvest_loss, op: set, value: 0.03}   # metal bins cut storage loss ~70% (6.6 -> 2.0%, Baloch); range 0.025-0.035

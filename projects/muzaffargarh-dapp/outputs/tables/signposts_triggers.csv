@@ -1,0 +1,17 @@
+climate,objective,tipping_year_current_policy,measure,measure_name,lead_time_years,decide_by,already_late,signpost,trigger_value,value_in_2023
+SSP2-4.5,gw_decline_m_per_year,2023,M3,"Solar pump safeguards (metering, grid buy-back of surplus power, subsidy tied to water limits)",5,2018,True,"water table decline, m/yr (3-yr mean of post-monsoon depth)",0.37,0.37
+SSP2-4.5,gw_decline_m_per_year,2023,M5,Groundwater regulation (pumping cap under Punjab Water Act 2019),10,2013,True,"water table decline, m/yr (3-yr mean of post-monsoon depth)",0.37,0.37
+SSP2-4.5,gw_depth_m,2038,M5,Groundwater regulation (pumping cap under Punjab Water Act 2019),10,2028,False,"post-monsoon depth to water table, m",5.46,3.5
+SSP2-4.5,gw_depth_m,2038,M1,Watercourse and canal lining,10,2028,False,"post-monsoon depth to water table, m",5.46,3.5
+SSP2-4.5,food_sr,2036,M7,"Close the wheat yield gap (certified seed, timely sowing, extension)",5,2031,False,"local food-energy production, kcal per person per day",1807.51,2199.95
+SSP2-4.5,food_sr,2036,M9,"Cut post-harvest losses (storage, handling)",7,2029,False,"local food-energy production, kcal per person per day",1894.46,2199.95
+SSP2-4.5,food_sr,2036,M8,Heat-tolerant wheat varieties and adjusted sowing dates,6,2030,False,"local food-energy production, kcal per person per day",1850.15,2199.95
+SSP2-4.5,water_sr,2070,M1,Watercourse and canal lining,10,2060,False,renewable water / need,0.91,0.99
+SSP2-4.5,water_sr,2070,M5,Groundwater regulation (pumping cap under Punjab Water Act 2019),10,2060,False,renewable water / need,0.91,0.99
+SSP5-8.5,gw_decline_m_per_year,2023,M3,"Solar pump safeguards (metering, grid buy-back of surplus power, subsidy tied to water limits)",5,2018,True,"water table decline, m/yr (3-yr mean of post-monsoon depth)",0.37,0.37
+SSP5-8.5,gw_decline_m_per_year,2023,M5,Groundwater regulation (pumping cap under Punjab Water Act 2019),10,2013,True,"water table decline, m/yr (3-yr mean of post-monsoon depth)",0.37,0.37
+SSP5-8.5,gw_depth_m,2039,M5,Groundwater regulation (pumping cap under Punjab Water Act 2019),10,2029,False,"post-monsoon depth to water table, m",5.82,3.5
+SSP5-8.5,gw_depth_m,2039,M1,Watercourse and canal lining,10,2029,False,"post-monsoon depth to water table, m",5.82,3.5
+SSP5-8.5,food_sr,2036,M7,"Close the wheat yield gap (certified seed, timely sowing, extension)",5,2031,False,"local food-energy production, kcal per person per day",1790.49,2199.95
+SSP5-8.5,food_sr,2036,M9,"Cut post-harvest losses (storage, handling)",7,2029,False,"local food-energy production, kcal per person per day",1881.13,2199.95
+SSP5-8.5,food_sr,2036,M8,Heat-tolerant wheat varieties and adjusted sowing dates,6,2030,False,"local food-energy production, kcal per person per day",1834.93,2199.95

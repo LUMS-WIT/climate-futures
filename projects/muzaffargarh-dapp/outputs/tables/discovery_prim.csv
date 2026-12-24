@@ -1,0 +1,4 @@
+outcome,label,early_failure_share,box_density,box_coverage,box_support,conditions
+M0_food_tips,Current policy: year food objective fails,0.232,0.969,0.534,0.128,0.647 ≤ water.seepage_recharge_fraction ≤ 0.867; population.growth_base ≥ 0.0255; population.adult_equivalent_factor ≥ 0.892
+M0_depth_tips,Current policy: year water table passes depth limit,0.712,0.973,0.5,0.366,groundwater.specific_yield ≤ 0.163; water.pumping_rebound ≥ 0.124; climate.canal_change_by_end ≤ 0.143
+pathway_sell_by,Pathway M3 → M7: sell-by year,0.51,0.957,0.522,0.278,groundwater.specific_yield ≤ 0.175; groundwater.observed_trend_m_per_year ≥ 0.0287; climate.canal_change_by_end ≤ 0.0261

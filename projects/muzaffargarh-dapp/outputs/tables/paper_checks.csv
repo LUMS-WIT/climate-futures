@@ -1,0 +1,21 @@
+check,climate,case,food_sr,gw_depth_m,gw_decline_m_per_year,first,decline_2023_m_per_year
+census crop areas,SSP2-4.5,M0,,2034.0,2023.0,2023,0.564
+census crop areas,SSP2-4.5,M5 -> M7,,,,2033,
+census crop areas,SSP2-4.5,M3 -> M7,,,,2028,
+census crop areas,SSP2-4.5,M3 -> M5,,,,2044,
+first decision year,SSP2-4.5,M5 -> M7 from 2023,2044.0,2043.0,2038.0,2038,
+first decision year,SSP2-4.5,M5 -> M7 from 2026,2044.0,2040.0,2037.0,2037,
+solar rebound,SSP2-4.5,"M0, rebound 0.0%",2036.0,2056.0,2046.0,2036,0.061
+solar rebound,SSP2-4.5,"M0, rebound 7.5%",2036.0,2044.0,2029.0,2029,0.216
+solar rebound,SSP2-4.5,"M0, rebound 15.0%",2036.0,2038.0,2023.0,2023,0.372
+solar rebound,SSP2-4.5,"M0, rebound 22.5%",2036.0,2035.0,2023.0,2023,0.527
+census crop areas,SSP5-8.5,M0,2067.0,2034.0,2023.0,2023,0.564
+census crop areas,SSP5-8.5,M5 -> M7,,,,2033,
+census crop areas,SSP5-8.5,M3 -> M7,,,,2028,
+census crop areas,SSP5-8.5,M3 -> M5,,,,2046,
+first decision year,SSP5-8.5,M5 -> M7 from 2023,2043.0,2045.0,2048.0,2043,
+first decision year,SSP5-8.5,M5 -> M7 from 2026,2043.0,2042.0,2048.0,2042,
+solar rebound,SSP5-8.5,"M0, rebound 0.0%",2036.0,2064.0,2064.0,2036,0.061
+solar rebound,SSP5-8.5,"M0, rebound 7.5%",2036.0,2047.0,2032.0,2032,0.216
+solar rebound,SSP5-8.5,"M0, rebound 15.0%",2036.0,2039.0,2023.0,2023,0.372
+solar rebound,SSP5-8.5,"M0, rebound 22.5%",2036.0,2035.0,2023.0,2023,0.527
