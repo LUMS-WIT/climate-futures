@@ -1,44 +1,28 @@
-# Climate Change Governance: Science, Data & Models
+# Indus river dolphin and snow leopard models
 
-**ENGG562/ENV462**, LUMS, Fall 2025–26. An interdisciplinary course on climate, water, energy, and food policy through data-driven systems thinking — blending physical climate science, governance frameworks, and hands-on scenario modeling.
+Illustrative Monte Carlo models behind the ENGG 562 / ENV 462 term paper on climate change and Pakistan's endangered wildlife. They are not calibrated forecasts; every parameter is an assumption drawn from a stated range.
 
-Live site: https://lums-wit.github.io/climate-futures/
-Repo: [lums-wit/climate-futures](https://github.com/lums-wit/climate-futures)
+## Run
 
-## Course Objectives
+    pip install numpy pandas scipy matplotlib
+    python3 indus_wildlife_models.py
 
-By the end of the course, students will be able to:
+The script takes about a few seconds and writes, in the folder where it is run:
 
-1. Explain the physical drivers of climate change and key metrics (radiative forcing, carbon budgets, etc.).
-2. Critically assess climate policy and reporting frameworks (NDCs, carbon pricing, mitigation/adaptation).
-3. Apply computational modeling and data visualization tools to develop pathways for energy, water, and agriculture systems.
-4. Interpret and communicate complex scenario results to technical and non-technical audiences.
+- `adaptation_scenarios.csv`: 2075 medians and 10–90% ranges for each scenario
+- `sensitivity_ranking.csv`: snow leopard one-at-a-time sensitivity
+- `dolphin_sensitivity_oat.csv`: dolphin one-at-a-time sensitivity
+- `snow_leopard_rcp_scenarios.png`, `dolphin_scenarios.png`: plain versions of the scenario figures
 
-The course runs 14 weeks across 4 modules — climate science foundations, the policy landscape, scenarios & integrated assessment, and an energy–water–agriculture nexus module — culminating in capstone presentations grounded in Indus Basin case studies. Full breakdown, grading, and policies in [course-info.html](course-info.html).
+## Reproducibility
 
-## Instructor
+- Random seed 42, 500 runs, one generator. Snow leopard parameters are drawn first, then the warming paths, then the dolphin parameters.
+- Running the script reproduces the numbers reported in the paper: snow leopard 2075 medians 162.4 (control), 134.4 and 137.5 (RCP4.5), 105.6 and 111.0 (RCP8.5); dolphin 742.5 (no action) and 956.3 (minimum flows), a difference of 213.7.
 
-**Muhammad Awais**
-Assistant Research Professor, 
-Centre for Water Informatics & Technology (WIT), LUMS
-Research Scholar, Energy, Climate and Environment Program, IIASA
-Email: awais.m@lums.edu.pk
-Office Hours: Wednesdays, 2:00–4:00 PM
-Office: Room No. 9-201A Maxwell Wing. 2nd Floor. SSE Bldg.
+## Sources of the assumptions
 
-## Structure
+- Warming ranges: IPCC AR6 very likely ranges for 2081–2100 (RCP4.5 ~ SSP2-4.5; RCP8.5 ~ SSP5-8.5), minus an assumed 1.4 °C observed warming in 2025.
+- Snow leopard starting count 155–167: national survey count. Other parameters are assumed.
+- Dolphin starting population 2,100: interview figure (WWF-Pakistan). Other parameters are assumed.
 
-```
-/
-├── index.html          Home, incl. course description
-├── course-info.html      14-week / 4-module schedule, CLOs, prerequisites, grading breakdown, rubrics, AI-use policy, course policies, and the capstone project (brief, milestones, previous-projects examples)
-├── resources.html        Textbooks, discussion papers, tools & datasets
-├── discussions.html      Links out to GitHub Discussions
-├── css/
-│   └── style.css         All site styles
-└── README.md
-```
-
-## License
-
-Site code (HTML/CSS, scripts, MyST config) is MIT-licensed — see [LICENSE](LICENSE). Course content (lecture notes, slides, module pages under `content-src/`/`content/`) is licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — see [LICENSE-CONTENT](LICENSE-CONTENT).
+The figures in the paper were drawn with the analysis notebook's figure-style helpers. The PNG files here show the same data with plain styling.
