@@ -1,0 +1,58 @@
+reading NEST-Pakistan/NEST_IRB/reports/LTS_nexus_v2/results_nodes.csv
+
+=== Punjab nodes 12,14,15,16 (MCM/yr, GWa, TWh) ===
+ indicator          Withdrawal: River  Withdrawal: Renewable groundwater  Withdrawal: Fossil groundwater  Groundwater share of irrigation (%)  Electricity for Irrigation supply  Electricity for irrigation (TWh)  Irrigation demand unmet
+scenario     year                                                                                                                                                                                                                         
+LTS_nexus_v2 2025           61321.12                           33813.92                            0.00                                36.18                               2.42                             21.17                      0.0
+             2050           62105.39                           34463.54                            0.00                                36.87                               2.40                             20.99                      0.0
+             2070           30487.97                           59968.25                         7415.03                                72.09                               3.26                             28.57                      0.0
+
+=== accounting only: if X% of irrigation-supply electricity were off-grid solar ===
+  solar_share_assumed  year  baseline_grid_GWa  grid_after_GWa  grid_saved_TWh
+                0.25  2025              2.417           1.813            5.29
+                0.25  2050              2.396           1.797            5.25
+                0.25  2070              3.262           2.446            7.14
+                0.50  2025              2.417           1.209           10.59
+                0.50  2050              2.396           1.198           10.49
+                0.50  2070              3.262           1.631           14.29
+                0.75  2025              2.417           0.604           15.88
+                0.75  2050              2.396           0.599           15.74
+                0.75  2070              3.262           0.815           21.43
+
+=== historical canal vs tubewell split in input data (Punjab nodes) ===
+ tec          irrigation_gw_diversion  irrigation_sw_diversion  tubewell_share_%
+node                                                                           
+12|PAKISTAN                   274.74                   259.58             51.42
+14|PAKISTAN                   105.74                   144.18             42.31
+15|PAKISTAN                    76.22                   281.80             21.29
+16|PAKISTAN                   346.47                   635.35             35.29
+
+=== groundwater pumping energy in input file (compare with physical minimum) ===
+ BCU_key  table_depth_m  kWh_per_m3  physical_min_kWh_per_m3
+ 14|PAK        22.0492     51.0715                   0.0601
+ 16|PAK         0.3582      0.8297                   0.0010
+ 17|PAK         9.4771     21.9512                   0.0258
+ 20|PAK         0.9976      2.3108                   0.0027
+ 21|PAK         0.9188      2.1283                   0.0025
+ 22|PAK         0.4316      0.9997                   0.0012
+ 23|PAK         6.1993     14.3592                   0.0169
+ 24|PAK         6.1057     14.1423                   0.0166
+ 25|PAK        21.5433     49.8997                   0.0587
+ 26|PAK        14.3133     33.1531                   0.0390
+ 27|PAK        20.6977     47.9411                   0.0564
+ 28|PAK        35.8397     83.0136                   0.0977
+ 29|PAK        31.7748     73.5983                   0.0866
+ 30|PAK        38.9934     90.3185                   0.1063
+
+Saved to /Users/rameenmuhammadiqbal/projects/nest-clones/project_outputs
+  Electricity_for_Irrigation_supply.png
+  Groundwater_share_of_irrigation_.png
+  Withdrawal_Fossil_groundwater.png
+  analysis.py
+  baseline_sources.png
+  gw_pumping_energy_check.csv
+  historical_canal_vs_tubewell.csv
+  punjab_summary.csv
+  punjab_timeseries.csv
+  run_log.txt
+  solar_accounting_scenarios.csv

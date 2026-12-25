@@ -1,0 +1,12 @@
+,Diesel,Grid,Solar,Cheapest,Break-even vs diesel,Break-even vs grid
+Base case,25.8,12.17,7.91,Solar,7351,12136
+Diesel Rs281,21.63,12.17,7.91,Solar,8921,12136
+Diesel Rs520,38.25,12.17,7.91,Solar,4821,12136
+Tariff Rs25.30,25.8,11.28,7.91,Solar,7351,13862
+Tariff +20%,25.8,13.6,7.91,Solar,7351,10113
+Solar Rs0.95m,25.8,12.17,5.56,Solar,4387,2320
+Solar Rs2.0m,25.8,12.17,11.71,Solar,12169,28086
+Interest 12%,25.65,11.63,6.77,Solar,6104,9611
+Interest 20%,26.07,13.11,9.91,Solar,9552,16614
+Solar-favourable,33.22,13.06,4.76,Solar,2703,1009
+Solar-unfavourable,21.79,11.84,10.11,Solar,12058,21731

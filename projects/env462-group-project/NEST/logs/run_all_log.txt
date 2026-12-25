@@ -1,0 +1,2240 @@
+2026-12-07 19:31:00,785  INFO at.ac.iiasa.ixmp.Platform:165 - Welcome to the IX modeling platform!
+2026-12-07 19:31:00,787  INFO at.ac.iiasa.ixmp.Platform:166 -  connected to database 'jdbc:hsqldb:file:/Users/rameenmuhammadiqbal/.local/share/ixmp/localdb/default' (user: ixmp)...
+mean coefficient before/after (changed rows):
+                                 before     after
+tech                                             
+extract_groundwater            0.000045  0.000036
+extract_gw_fossil              0.000223  0.000182
+irrigation_gw_diversion        0.000044  0.000036
+smart_irrigation_gw_diversion  0.000044  0.000036
+--- Warning: The GAMS version [54.7.0] differs from the API version [24.8.3].
+--- Job MESSAGE_run.gms Start 12/07/26 19:31:20 54.7.0 8b4e16d1 DAX-DAC arm 64bit/macOS
+--- Applying:
+    /Library/Frameworks/GAMS.framework/Versions/54/Resources/gmsprmun.txt
+    /Library/Frameworks/GAMS.framework/Versions/54/Resources/gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    LP HIGHS
+    MIP SCIP
+    RMIP HIGHS
+    NLP IPOPT
+    MCP MILES
+    MPEC NLPEC
+    RMPEC NLPEC
+    CNS IPOPT
+    DNLP IPOPT
+    RMINLP IPOPT
+    MINLP SHOT
+    QCP IPOPT
+    MIQCP SHOT
+    RMIQCP IPOPT
+    EMP RESHOP
+    Input /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/MESSAGE_run.gms
+    ScrDir /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/225a/
+    SysDir /Library/Frameworks/GAMS.framework/Versions/54/Resources/
+    LogOption 4
+    LogFile /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/MESSAGE_run.log
+    AppendLog 1
+    --in /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_25__v1.gdx
+    --out /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/output/MsgOutput_MESSAGEix-Pakistan_1__OFF_25__v1.gdx
+    --iter /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/output/MsgIterationReport_MESSAGEix-Pakistan_1__OFF_25__v1.gdx
+    --SLACK_RELATION_BOUND_LO ""
+Licensee: Rameen Muhammad Iqbal                          G261201+0003Cc-GEN
+          28100289@lums.edu.pk                                    FLP005424
+          225a/gamslice.dat
+          4f7f6e92-2c7c-463e
+          node:27196205 mem:8 cores:8 ipport:50762 v:2                     
+          Time-limited free personal license
+          The time-limited license stops working on : Dec 26, 2027
+System information: 8 physical cores and 8 Gb physical memory detected
+GAMS 54.7.0   Copyright (C) 1987-2026 GAMS Development. All rights reserved
+--- Starting compilation
+--- MESSAGE_run.gms(3) 2 Mb
+--- > copyright.gms(29) 2 Mb
+--- MESSAGE_run.gms(30) 2 Mb
+--- > model_setup.gms(66) 2 Mb
+--- >> auxiliary_settings.gms(37) 2 Mb
+--- > model_setup.gms(69) 2 Mb
+--- >> version.gms(23) 2 Mb
+--- > model_setup.gms(70) 2 Mb
+--- >> version_check.gms(7) 2 Mb
+--- GDXin=/Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_25__v1.gdx
+--- GDX File ($gdxIn) /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_25__v1.gdx
+--- >> version_check.gms(24) 3 Mb
+--- > model_setup.gms(73) 3 Mb
+--- >> sets_maps_def.gms(511) 3 Mb
+--- > model_setup.gms(74) 3 Mb
+--- >> parameter_def.gms(907) 3 Mb
+--- > model_setup.gms(77) 3 Mb
+--- >> data_load.gms(9) 3 Mb
+--- GDXin=/Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_25__v1.gdx
+--- GDX File ($gdxIn) /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_25__v1.gdx
+--- >> data_load.gms(126) 17 Mb
+--- >>> period_parameter_assignment.gms(118) 17 Mb
+--- >> data_load.gms(269) 17 Mb
+--- > model_setup.gms(80) 17 Mb
+--- >> scaling_investment_costs.gms(182) 17 Mb
+--- > model_setup.gms(86) 17 Mb
+--- >> model_core.gms(2339) 17 Mb
+--- > model_setup.gms(86) 17 Mb
+--- MESSAGE_run.gms(36) 17 Mb
+--- > model_solve.gms(109) 17 Mb
+--- >> aux_computation_time.gms(14) 17 Mb
+--- > model_solve.gms(175) 17 Mb
+--- MESSAGE_run.gms(43) 17 Mb
+--- > reporting.gms(26) 17 Mb
+--- MESSAGE_run.gms(52) 17 Mb
+--- Starting execution: elapsed 0:00:00.063
+--- MESSAGE_run.gms(1644) 17 Mb
+    +++ Importing data from '/Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_25__v1.gdx'... +++
+--- MESSAGE_run.gms(1669) 17 Mb
+--- GDXin=/Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_25__v1.gdx
+--- MESSAGE_run.gms(1669) 140 Mb
+--- GDX File (execute_load) /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_25__v1.gdx
+--- MESSAGE_run.gms(4570) 199 Mb
+    +++ Solve the perfect-foresight version of MESSAGEix +++
+--- Generating LP model MESSAGE_LP
+--- MESSAGE_run.gms(4588) 442 Mb
+---   673,125 rows  666,861 columns  1,833,498 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 1.326E-05, 2.504E+05] - Zero values observed as well
+--- Bound     [min, max] : [        NA,        NA] - Zero values observed as well
+--- Matrix    [min, max] : [ 1.893E-07, 1.000E+06]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:56.341
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           DAC arm 64bit/macOS    
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Apple Accelerate 
+ERROR:   Options file not found
+Options file /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/highs.opt could not be opened for reading
+Options set:
+  time_limit           = 1e+06
+  simplex_iteration_limit = 100000000
+  log_to_console       = false
+  mip_rel_gap          = 0
+  mip_abs_gap          = 0
+  ipm_iteration_limit  = 100000000
+  pdlp_iteration_limit = 100000000
+  pdlp_cupdlpc_restart_method = 0
+
+LP has 673106 rows; 666860 cols; 1833191 nonzeros
+Coefficient ranges:
+  Matrix  [2e-07, 1e+06]
+  Cost    [3e-02, 1e-01]
+  Bound   [0e+00, 0e+00]
+  RHS     [1e-05, 3e+05]
+WARNING: Problem has some excessively small row bounds
+Presolving model
+126294 rows, 153184 cols, 851557 nonzeros 0s
+107381 rows, 124872 cols, 709643 nonzeros 0s
+Dependent equations search running on 2514 equations with time limit of 1000.00s
+Dependent equations search removed 0 rows and 0 nonzeros in 0.00s (limit = 1000.00s)
+104152 rows, 119109 cols, 604492 nonzeros 1s
+Presolve reductions: rows 104152(-568954); columns 119109(-547751); nonzeros 604492(-1228699) 
+Solving the presolved LP
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0    -3.4707940434e+01 Ph1: 236(46918.5); Du: 170(34.7079) 1.3s
+      18783     2.2494120153e+04 Pr: 1635(84372.5); Du: 0(4.42467e-06) 6.4s
+      36199     4.2582023503e+08 Pr: 0(0); Du: 30(9.05549e-06) 9.5s
+      36199     4.2582023503e+08 Pr: 0(0); Du: 30(9.05549e-06) 9.5s
+Using primal simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+      36199     4.2582023503e+08 Pr: 0(0); Du: 36(1.42754e-05) 9.6s
+      36199     4.2582023503e+08 Pr: 0(0); Du: 36(1.42754e-05) 9.6s
+
+Performed postsolve
+Solving the original LP from the solution after postsolve
+Using primal simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+      36199     4.2582023503e+08 Pr: 0(0); Du: 3(2.29477e-06) 10.0s
+      36199     4.2582023503e+08 Pr: 0(0); Du: 3(2.29477e-06) 10.0s
+Using primal simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+      36199     4.2582023503e+08 Pr: 0(0); Du: 25(5.8866e-06) 10.2s
+      36199     4.2582023503e+08 Pr: 0(0); Du: 25(5.8866e-06) 10.2s
+
+Model status        : Optimal
+Simplex   iterations: 36199
+Objective value     :  4.2582023503e+08
+P-D objective error :  5.2491027729e-15
+HiGHS run time      :         10.25
+--- Reading solution for model MESSAGE_LP
+--- Executing after solve: elapsed 0:01:08.944
+--- MESSAGE_run.gms(4786) 442 Mb
+--- GDX File (execute_unload) /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/output/MsgOutput_MESSAGEix-Pakistan_1__OFF_25__v1.gdx
+--- MESSAGE_run.gms(4788) 442 Mb
+    +++ End of MESSAGEix (stand-alone) run - have a nice day! +++
+*** Status: Normal completion
+--- Job MESSAGE_run.gms Stop 12/07/26 19:32:30 elapsed 0:01:10.071
+--- Warning: The GAMS version [54.7.0] differs from the API version [24.8.3].
+--- Warning: The GAMS version [54.7.0] differs from the API version [24.8.3].
+2026-12-07 19:32:37,546 ERROR at.ac.iiasa.ixmp.objects.Scenario:1691 - variable 'I' not found in gdx!
+2026-12-07 19:32:37,547 ERROR at.ac.iiasa.ixmp.objects.Scenario:1691 - variable 'C' not found in gdx!
+DONE OFF_25
+Warning: message_data is not installed or cannot be imported; see the documentation via --help
+—.util._logging.setup  Log to /Users/rameenmuhammadiqbal/Library/Logs/message-ix-models/2026-12-07T093244-0500
+2026-12-07 19:33:01,414  INFO at.ac.iiasa.ixmp.Platform:165 - Welcome to the IX modeling platform!
+2026-12-07 19:33:01,415  INFO at.ac.iiasa.ixmp.Platform:166 -  connected to database 'jdbc:hsqldb:file:/Users/rameenmuhammadiqbal/.local/share/ixmp/localdb/default' (user: ixmp)...
+MESSAGEix-Pakistan 1 / OFF_25 v1
+nodes_csv: /Users/rameenmuhammadiqbal/Documents/WIT-WORK/NEST-Pakistan/NEST_IRB/reports/OFF_25/results_nodes.csv
+—.project.nest_pakistan.report.pdf.close  wrote /Users/rameenmuhammadiqbal/Documents/WIT-WORK/NEST-Pakistan/NEST_IRB/reports/OFF_25/report_OFF_25_water-energy-for-water.pdf (21 pages)
+regions_csv: /Users/rameenmuhammadiqbal/Documents/WIT-WORK/NEST-Pakistan/NEST_IRB/reports/OFF_25/results_regions.csv
+pdf: /Users/rameenmuhammadiqbal/Documents/WIT-WORK/NEST-Pakistan/NEST_IRB/reports/OFF_25/report_OFF_25_water-energy-for-water.pdf
+2026-12-07 19:33:47,952  INFO at.ac.iiasa.ixmp.Platform:165 - Welcome to the IX modeling platform!
+2026-12-07 19:33:47,953  INFO at.ac.iiasa.ixmp.Platform:166 -  connected to database 'jdbc:hsqldb:file:/Users/rameenmuhammadiqbal/.local/share/ixmp/localdb/default' (user: ixmp)...
+mean coefficient before/after (changed rows):
+                                 before     after
+tech                                             
+extract_groundwater            0.000045  0.000028
+extract_gw_fossil              0.000223  0.000141
+irrigation_gw_diversion        0.000044  0.000027
+smart_irrigation_gw_diversion  0.000044  0.000027
+--- Warning: The GAMS version [54.7.0] differs from the API version [24.8.3].
+--- Job MESSAGE_run.gms Start 12/07/26 19:34:09 54.7.0 8b4e16d1 DAX-DAC arm 64bit/macOS
+--- Applying:
+    /Library/Frameworks/GAMS.framework/Versions/54/Resources/gmsprmun.txt
+    /Library/Frameworks/GAMS.framework/Versions/54/Resources/gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    LP HIGHS
+    MIP SCIP
+    RMIP HIGHS
+    NLP IPOPT
+    MCP MILES
+    MPEC NLPEC
+    RMPEC NLPEC
+    CNS IPOPT
+    DNLP IPOPT
+    RMINLP IPOPT
+    MINLP SHOT
+    QCP IPOPT
+    MIQCP SHOT
+    RMIQCP IPOPT
+    EMP RESHOP
+    Input /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/MESSAGE_run.gms
+    ScrDir /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/225a/
+    SysDir /Library/Frameworks/GAMS.framework/Versions/54/Resources/
+    LogOption 4
+    LogFile /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/MESSAGE_run.log
+    AppendLog 1
+    --in /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_50__v2.gdx
+    --out /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/output/MsgOutput_MESSAGEix-Pakistan_1__OFF_50__v2.gdx
+    --iter /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/output/MsgIterationReport_MESSAGEix-Pakistan_1__OFF_50__v2.gdx
+    --SLACK_RELATION_BOUND_LO ""
+Licensee: Rameen Muhammad Iqbal                          G261201+0003Cc-GEN
+          28100289@lums.edu.pk                                    FLP005424
+          225a/gamslice.dat
+          4f7f6e92-2c7c-463e
+          node:27196205 mem:8 cores:8 ipport:50793 v:2                     
+          Time-limited free personal license
+          The time-limited license stops working on : Dec 26, 2027
+System information: 8 physical cores and 8 Gb physical memory detected
+GAMS 54.7.0   Copyright (C) 1987-2026 GAMS Development. All rights reserved
+--- Starting compilation
+--- MESSAGE_run.gms(3) 2 Mb
+--- > copyright.gms(29) 2 Mb
+--- MESSAGE_run.gms(30) 2 Mb
+--- > model_setup.gms(66) 2 Mb
+--- >> auxiliary_settings.gms(37) 2 Mb
+--- > model_setup.gms(69) 2 Mb
+--- >> version.gms(23) 2 Mb
+--- > model_setup.gms(70) 2 Mb
+--- >> version_check.gms(7) 2 Mb
+--- GDXin=/Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_50__v2.gdx
+--- GDX File ($gdxIn) /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_50__v2.gdx
+--- >> version_check.gms(24) 3 Mb
+--- > model_setup.gms(73) 3 Mb
+--- >> sets_maps_def.gms(511) 3 Mb
+--- > model_setup.gms(74) 3 Mb
+--- >> parameter_def.gms(907) 3 Mb
+--- > model_setup.gms(77) 3 Mb
+--- >> data_load.gms(9) 3 Mb
+--- GDXin=/Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_50__v2.gdx
+--- GDX File ($gdxIn) /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_50__v2.gdx
+--- >> data_load.gms(126) 17 Mb
+--- >>> period_parameter_assignment.gms(118) 17 Mb
+--- >> data_load.gms(269) 17 Mb
+--- > model_setup.gms(80) 17 Mb
+--- >> scaling_investment_costs.gms(182) 17 Mb
+--- > model_setup.gms(86) 17 Mb
+--- >> model_core.gms(2339) 17 Mb
+--- > model_setup.gms(86) 17 Mb
+--- MESSAGE_run.gms(36) 17 Mb
+--- > model_solve.gms(109) 17 Mb
+--- >> aux_computation_time.gms(14) 17 Mb
+--- > model_solve.gms(175) 17 Mb
+--- MESSAGE_run.gms(43) 17 Mb
+--- > reporting.gms(26) 17 Mb
+--- MESSAGE_run.gms(52) 17 Mb
+--- Starting execution: elapsed 0:00:00.058
+--- MESSAGE_run.gms(1644) 17 Mb
+    +++ Importing data from '/Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_50__v2.gdx'... +++
+--- MESSAGE_run.gms(1669) 17 Mb
+--- GDXin=/Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_50__v2.gdx
+--- MESSAGE_run.gms(1669) 140 Mb
+--- GDX File (execute_load) /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_50__v2.gdx
+--- MESSAGE_run.gms(4570) 199 Mb
+    +++ Solve the perfect-foresight version of MESSAGEix +++
+--- Generating LP model MESSAGE_LP
+--- MESSAGE_run.gms(4588) 442 Mb
+---   673,125 rows  666,861 columns  1,833,498 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 1.326E-05, 2.504E+05] - Zero values observed as well
+--- Bound     [min, max] : [        NA,        NA] - Zero values observed as well
+--- Matrix    [min, max] : [ 1.893E-07, 1.000E+06]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:56.826
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           DAC arm 64bit/macOS    
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Apple Accelerate 
+ERROR:   Options file not found
+Options file /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/highs.opt could not be opened for reading
+Options set:
+  time_limit           = 1e+06
+  simplex_iteration_limit = 100000000
+  log_to_console       = false
+  mip_rel_gap          = 0
+  mip_abs_gap          = 0
+  ipm_iteration_limit  = 100000000
+  pdlp_iteration_limit = 100000000
+  pdlp_cupdlpc_restart_method = 0
+
+LP has 673106 rows; 666860 cols; 1833191 nonzeros
+Coefficient ranges:
+  Matrix  [2e-07, 1e+06]
+  Cost    [3e-02, 1e-01]
+  Bound   [0e+00, 0e+00]
+  RHS     [1e-05, 3e+05]
+WARNING: Problem has some excessively small row bounds
+Presolving model
+126294 rows, 153184 cols, 851557 nonzeros 0s
+107381 rows, 124872 cols, 709643 nonzeros 0s
+Dependent equations search running on 2514 equations with time limit of 1000.00s
+Dependent equations search removed 0 rows and 0 nonzeros in 0.00s (limit = 1000.00s)
+104152 rows, 119109 cols, 604492 nonzeros 1s
+Presolve reductions: rows 104152(-568954); columns 119109(-547751); nonzeros 604492(-1228699) 
+Solving the presolved LP
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0    -3.4707940434e+01 Ph1: 236(46918.5); Du: 170(34.7079) 1.3s
+      21774     1.0100438286e+08 Pr: 1281(7564.53); Du: 0(4.73761e-06) 6.3s
+      35475     4.2581988146e+08 Pr: 0(0); Du: 35(8.62447e-06) 8.0s
+      35475     4.2581988146e+08 Pr: 0(0); Du: 35(8.62447e-06) 8.0s
+Using primal simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+      35475     4.2581988146e+08 Pr: 0(0); Du: 43(1.36003e-05) 8.0s
+      35476     4.2581988146e+08 Pr: 0(0); Du: 42(1.30525e-05) 8.1s
+
+Performed postsolve
+Solving the original LP from the solution after postsolve
+Using primal simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+      35476     4.2581988146e+08 Pr: 0(0); Du: 16(4.36069e-06) 8.5s
+      35476     4.2581988146e+08 Pr: 0(0); Du: 16(4.36069e-06) 8.5s
+Using primal simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+      35476     4.2581988146e+08 Pr: 0(0); Du: 46(8.72137e-06) 8.6s
+      35476     4.2581988146e+08 Pr: 0(0); Du: 46(8.72137e-06) 8.7s
+
+Model status        : Optimal
+Simplex   iterations: 35476
+Objective value     :  4.2581988146e+08
+P-D objective error :  3.3594285641e-15
+HiGHS run time      :          8.72
+--- Reading solution for model MESSAGE_LP
+--- Executing after solve: elapsed 0:01:06.585
+--- MESSAGE_run.gms(4786) 442 Mb
+--- GDX File (execute_unload) /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/output/MsgOutput_MESSAGEix-Pakistan_1__OFF_50__v2.gdx
+--- MESSAGE_run.gms(4788) 442 Mb
+    +++ End of MESSAGEix (stand-alone) run - have a nice day! +++
+*** Status: Normal completion
+--- Job MESSAGE_run.gms Stop 12/07/26 19:35:16 elapsed 0:01:07.708
+--- Warning: The GAMS version [54.7.0] differs from the API version [24.8.3].
+--- Warning: The GAMS version [54.7.0] differs from the API version [24.8.3].
+2026-12-07 19:35:24,246 ERROR at.ac.iiasa.ixmp.objects.Scenario:1691 - variable 'I' not found in gdx!
+2026-12-07 19:35:24,247 ERROR at.ac.iiasa.ixmp.objects.Scenario:1691 - variable 'C' not found in gdx!
+DONE OFF_50
+Warning: message_data is not installed or cannot be imported; see the documentation via --help
+—.util._logging.setup  Log to /Users/rameenmuhammadiqbal/Library/Logs/message-ix-models/2026-12-07T093531-0500
+2026-12-07 19:35:47,622  INFO at.ac.iiasa.ixmp.Platform:165 - Welcome to the IX modeling platform!
+2026-12-07 19:35:47,623  INFO at.ac.iiasa.ixmp.Platform:166 -  connected to database 'jdbc:hsqldb:file:/Users/rameenmuhammadiqbal/.local/share/ixmp/localdb/default' (user: ixmp)...
+MESSAGEix-Pakistan 1 / OFF_50 v1
+nodes_csv: /Users/rameenmuhammadiqbal/Documents/WIT-WORK/NEST-Pakistan/NEST_IRB/reports/OFF_50/results_nodes.csv
+—.project.nest_pakistan.report.pdf.close  wrote /Users/rameenmuhammadiqbal/Documents/WIT-WORK/NEST-Pakistan/NEST_IRB/reports/OFF_50/report_OFF_50_water-energy-for-water.pdf (21 pages)
+regions_csv: /Users/rameenmuhammadiqbal/Documents/WIT-WORK/NEST-Pakistan/NEST_IRB/reports/OFF_50/results_regions.csv
+pdf: /Users/rameenmuhammadiqbal/Documents/WIT-WORK/NEST-Pakistan/NEST_IRB/reports/OFF_50/report_OFF_50_water-energy-for-water.pdf
+2026-12-07 19:36:33,233  INFO at.ac.iiasa.ixmp.Platform:165 - Welcome to the IX modeling platform!
+2026-12-07 19:36:33,234  INFO at.ac.iiasa.ixmp.Platform:166 -  connected to database 'jdbc:hsqldb:file:/Users/rameenmuhammadiqbal/.local/share/ixmp/localdb/default' (user: ixmp)...
+mean coefficient before/after (changed rows):
+                                 before     after
+tech                                             
+extract_groundwater            0.000045  0.000015
+extract_gw_fossil              0.000223  0.000074
+irrigation_gw_diversion        0.000044  0.000014
+smart_irrigation_gw_diversion  0.000044  0.000014
+--- Warning: The GAMS version [54.7.0] differs from the API version [24.8.3].
+--- Job MESSAGE_run.gms Start 12/07/26 19:36:54 54.7.0 8b4e16d1 DAX-DAC arm 64bit/macOS
+--- Applying:
+    /Library/Frameworks/GAMS.framework/Versions/54/Resources/gmsprmun.txt
+    /Library/Frameworks/GAMS.framework/Versions/54/Resources/gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    LP HIGHS
+    MIP SCIP
+    RMIP HIGHS
+    NLP IPOPT
+    MCP MILES
+    MPEC NLPEC
+    RMPEC NLPEC
+    CNS IPOPT
+    DNLP IPOPT
+    RMINLP IPOPT
+    MINLP SHOT
+    QCP IPOPT
+    MIQCP SHOT
+    RMIQCP IPOPT
+    EMP RESHOP
+    Input /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/MESSAGE_run.gms
+    ScrDir /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/225a/
+    SysDir /Library/Frameworks/GAMS.framework/Versions/54/Resources/
+    LogOption 4
+    LogFile /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/MESSAGE_run.log
+    AppendLog 1
+    --in /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_90__v1.gdx
+    --out /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/output/MsgOutput_MESSAGEix-Pakistan_1__OFF_90__v1.gdx
+    --iter /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/output/MsgIterationReport_MESSAGEix-Pakistan_1__OFF_90__v1.gdx
+    --SLACK_RELATION_BOUND_LO ""
+Licensee: Rameen Muhammad Iqbal                          G261201+0003Cc-GEN
+          28100289@lums.edu.pk                                    FLP005424
+          225a/gamslice.dat
+          4f7f6e92-2c7c-463e
+          node:27196205 mem:8 cores:8 ipport:50820 v:2                     
+          Time-limited free personal license
+          The time-limited license stops working on : Dec 26, 2027
+System information: 8 physical cores and 8 Gb physical memory detected
+GAMS 54.7.0   Copyright (C) 1987-2026 GAMS Development. All rights reserved
+--- Starting compilation
+--- MESSAGE_run.gms(3) 2 Mb
+--- > copyright.gms(29) 2 Mb
+--- MESSAGE_run.gms(30) 2 Mb
+--- > model_setup.gms(66) 2 Mb
+--- >> auxiliary_settings.gms(37) 2 Mb
+--- > model_setup.gms(69) 2 Mb
+--- >> version.gms(23) 2 Mb
+--- > model_setup.gms(70) 2 Mb
+--- >> version_check.gms(7) 2 Mb
+--- GDXin=/Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_90__v1.gdx
+--- GDX File ($gdxIn) /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_90__v1.gdx
+--- >> version_check.gms(24) 3 Mb
+--- > model_setup.gms(73) 3 Mb
+--- >> sets_maps_def.gms(511) 3 Mb
+--- > model_setup.gms(74) 3 Mb
+--- >> parameter_def.gms(907) 3 Mb
+--- > model_setup.gms(77) 3 Mb
+--- >> data_load.gms(9) 3 Mb
+--- GDXin=/Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_90__v1.gdx
+--- GDX File ($gdxIn) /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_90__v1.gdx
+--- >> data_load.gms(126) 17 Mb
+--- >>> period_parameter_assignment.gms(118) 17 Mb
+--- >> data_load.gms(269) 17 Mb
+--- > model_setup.gms(80) 17 Mb
+--- >> scaling_investment_costs.gms(182) 17 Mb
+--- > model_setup.gms(86) 17 Mb
+--- >> model_core.gms(2339) 17 Mb
+--- > model_setup.gms(86) 17 Mb
+--- MESSAGE_run.gms(36) 17 Mb
+--- > model_solve.gms(109) 17 Mb
+--- >> aux_computation_time.gms(14) 17 Mb
+--- > model_solve.gms(175) 17 Mb
+--- MESSAGE_run.gms(43) 17 Mb
+--- > reporting.gms(26) 17 Mb
+--- MESSAGE_run.gms(52) 17 Mb
+--- Starting execution: elapsed 0:00:00.046
+--- MESSAGE_run.gms(1644) 17 Mb
+    +++ Importing data from '/Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_90__v1.gdx'... +++
+--- MESSAGE_run.gms(1669) 17 Mb
+--- GDXin=/Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_90__v1.gdx
+--- MESSAGE_run.gms(1669) 140 Mb
+--- GDX File (execute_load) /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_90__v1.gdx
+--- MESSAGE_run.gms(4570) 199 Mb
+    +++ Solve the perfect-foresight version of MESSAGEix +++
+--- Generating LP model MESSAGE_LP
+--- MESSAGE_run.gms(4588) 442 Mb
+---   673,125 rows  666,861 columns  1,833,498 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 1.326E-05, 2.504E+05] - Zero values observed as well
+--- Bound     [min, max] : [        NA,        NA] - Zero values observed as well
+--- Matrix    [min, max] : [ 1.893E-07, 1.000E+06]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:56.933
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           DAC arm 64bit/macOS    
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Apple Accelerate 
+ERROR:   Options file not found
+Options file /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/highs.opt could not be opened for reading
+Options set:
+  time_limit           = 1e+06
+  simplex_iteration_limit = 100000000
+  log_to_console       = false
+  mip_rel_gap          = 0
+  mip_abs_gap          = 0
+  ipm_iteration_limit  = 100000000
+  pdlp_iteration_limit = 100000000
+  pdlp_cupdlpc_restart_method = 0
+
+LP has 673106 rows; 666860 cols; 1833191 nonzeros
+Coefficient ranges:
+  Matrix  [2e-07, 1e+06]
+  Cost    [3e-02, 1e-01]
+  Bound   [0e+00, 0e+00]
+  RHS     [1e-05, 3e+05]
+WARNING: Problem has some excessively small row bounds
+Presolving model
+126294 rows, 153184 cols, 851557 nonzeros 0s
+107381 rows, 124872 cols, 709643 nonzeros 0s
+Dependent equations search running on 2514 equations with time limit of 1000.00s
+Dependent equations search removed 0 rows and 0 nonzeros in 0.00s (limit = 1000.00s)
+104152 rows, 119109 cols, 604492 nonzeros 1s
+Presolve reductions: rows 104152(-568954); columns 119109(-547751); nonzeros 604492(-1228699) 
+Solving the presolved LP
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0    -3.4707940434e+01 Ph1: 236(46918.5); Du: 170(34.7079) 1.3s
+      31411     4.2582118291e+08 Pr: 498(14.4829); Du: 0(4.39768e-06) 6.3s
+      35467     4.2581930904e+08 Pr: 0(0); Du: 31(9.176e-06) 6.6s
+      35467     4.2581930904e+08 Pr: 0(0); Du: 31(9.176e-06) 6.6s
+Using primal simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+      35467     4.2581930904e+08 Pr: 0(0); Du: 35(1.24886e-05) 6.6s
+      35469     4.2581930904e+08 Pr: 0(0); Du: 35(1.24886e-05) 6.7s
+WARNING: Running postsolve on non-optimal solution of reduced LP
+
+WARNING: Model status changed from "Unknown" to "Optimal"
+
+Performed postsolve
+Solving the original LP from the solution after postsolve
+Using primal simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+      35469     4.2581930904e+08 Pr: 0(0); Du: 5(3.92354e-06) 7.1s
+      35469     4.2581930904e+08 Pr: 0(0); Du: 5(3.92354e-06) 7.1s
+Using primal simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+      35469     4.2581930904e+08 Pr: 0(0); Du: 39(8.27773e-06) 7.2s
+      35469     4.2581930904e+08 Pr: 0(0); Du: 39(8.27773e-06) 7.3s
+
+Model status        : Optimal
+Simplex   iterations: 35469
+Objective value     :  4.2581930904e+08
+P-D objective error :  1.3997637834e-16
+HiGHS run time      :          7.31
+--- Reading solution for model MESSAGE_LP
+--- Executing after solve: elapsed 0:01:05.188
+--- MESSAGE_run.gms(4786) 442 Mb
+--- GDX File (execute_unload) /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/output/MsgOutput_MESSAGEix-Pakistan_1__OFF_90__v1.gdx
+--- MESSAGE_run.gms(4788) 442 Mb
+    +++ End of MESSAGEix (stand-alone) run - have a nice day! +++
+*** Status: Normal completion
+--- Job MESSAGE_run.gms Stop 12/07/26 19:38:00 elapsed 0:01:06.333
+--- Warning: The GAMS version [54.7.0] differs from the API version [24.8.3].
+--- Warning: The GAMS version [54.7.0] differs from the API version [24.8.3].
+2026-12-07 19:38:07,708 ERROR at.ac.iiasa.ixmp.objects.Scenario:1691 - variable 'I' not found in gdx!
+2026-12-07 19:38:07,709 ERROR at.ac.iiasa.ixmp.objects.Scenario:1691 - variable 'C' not found in gdx!
+DONE OFF_90
+Warning: message_data is not installed or cannot be imported; see the documentation via --help
+—.util._logging.setup  Log to /Users/rameenmuhammadiqbal/Library/Logs/message-ix-models/2026-12-07T093814-0500
+2026-12-07 19:38:31,563  INFO at.ac.iiasa.ixmp.Platform:165 - Welcome to the IX modeling platform!
+2026-12-07 19:38:31,563  INFO at.ac.iiasa.ixmp.Platform:166 -  connected to database 'jdbc:hsqldb:file:/Users/rameenmuhammadiqbal/.local/share/ixmp/localdb/default' (user: ixmp)...
+MESSAGEix-Pakistan 1 / OFF_90 v1
+nodes_csv: /Users/rameenmuhammadiqbal/Documents/WIT-WORK/NEST-Pakistan/NEST_IRB/reports/OFF_90/results_nodes.csv
+regions_csv: /Users/rameenmuhammadiqbal/Documents/WIT-WORK/NEST-Pakistan/NEST_IRB/reports/OFF_90/results_regions.csv
+—.project.nest_pakistan.report.pdf.close  wrote /Users/rameenmuhammadiqbal/Documents/WIT-WORK/NEST-Pakistan/NEST_IRB/reports/OFF_90/report_OFF_90_water-energy-for-water.pdf (21 pages)
+pdf: /Users/rameenmuhammadiqbal/Documents/WIT-WORK/NEST-Pakistan/NEST_IRB/reports/OFF_90/report_OFF_90_water-energy-for-water.pdf
+2026-12-07 19:39:16,441  INFO at.ac.iiasa.ixmp.Platform:165 - Welcome to the IX modeling platform!
+2026-12-07 19:39:16,442  INFO at.ac.iiasa.ixmp.Platform:166 -  connected to database 'jdbc:hsqldb:file:/Users/rameenmuhammadiqbal/.local/share/ixmp/localdb/default' (user: ixmp)...
+mean coefficient before/after (changed rows):
+                                 before     after
+tech                                             
+extract_groundwater            0.000045  0.000019
+extract_gw_fossil              0.000223  0.000095
+irrigation_gw_diversion        0.000044  0.000018
+smart_irrigation_gw_diversion  0.000044  0.000018
+--- Warning: The GAMS version [54.7.0] differs from the API version [24.8.3].
+--- Job MESSAGE_run.gms Start 12/07/26 19:39:36 54.7.0 8b4e16d1 DAX-DAC arm 64bit/macOS
+--- Applying:
+    /Library/Frameworks/GAMS.framework/Versions/54/Resources/gmsprmun.txt
+    /Library/Frameworks/GAMS.framework/Versions/54/Resources/gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    LP HIGHS
+    MIP SCIP
+    RMIP HIGHS
+    NLP IPOPT
+    MCP MILES
+    MPEC NLPEC
+    RMPEC NLPEC
+    CNS IPOPT
+    DNLP IPOPT
+    RMINLP IPOPT
+    MINLP SHOT
+    QCP IPOPT
+    MIQCP SHOT
+    RMIQCP IPOPT
+    EMP RESHOP
+    Input /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/MESSAGE_run.gms
+    ScrDir /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/225a/
+    SysDir /Library/Frameworks/GAMS.framework/Versions/54/Resources/
+    LogOption 4
+    LogFile /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/MESSAGE_run.log
+    AppendLog 1
+    --in /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_CENSUS__v1.gdx
+    --out /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/output/MsgOutput_MESSAGEix-Pakistan_1__OFF_CENSUS__v1.gdx
+    --iter /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/output/MsgIterationReport_MESSAGEix-Pakistan_1__OFF_CENSUS__v1.gdx
+    --SLACK_RELATION_BOUND_LO ""
+Licensee: Rameen Muhammad Iqbal                          G261201+0003Cc-GEN
+          28100289@lums.edu.pk                                    FLP005424
+          225a/gamslice.dat
+          4f7f6e92-2c7c-463e
+          node:27196205 mem:8 cores:8 ipport:50850 v:2                     
+          Time-limited free personal license
+          The time-limited license stops working on : Dec 26, 2027
+System information: 8 physical cores and 8 Gb physical memory detected
+GAMS 54.7.0   Copyright (C) 1987-2026 GAMS Development. All rights reserved
+--- Starting compilation
+--- MESSAGE_run.gms(3) 2 Mb
+--- > copyright.gms(29) 2 Mb
+--- MESSAGE_run.gms(30) 2 Mb
+--- > model_setup.gms(66) 2 Mb
+--- >> auxiliary_settings.gms(37) 2 Mb
+--- > model_setup.gms(69) 2 Mb
+--- >> version.gms(23) 2 Mb
+--- > model_setup.gms(70) 2 Mb
+--- >> version_check.gms(7) 2 Mb
+--- GDXin=/Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_CENSUS__v1.gdx
+--- GDX File ($gdxIn) /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_CENSUS__v1.gdx
+--- >> version_check.gms(24) 3 Mb
+--- > model_setup.gms(73) 3 Mb
+--- >> sets_maps_def.gms(511) 3 Mb
+--- > model_setup.gms(74) 3 Mb
+--- >> parameter_def.gms(907) 3 Mb
+--- > model_setup.gms(77) 3 Mb
+--- >> data_load.gms(9) 3 Mb
+--- GDXin=/Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_CENSUS__v1.gdx
+--- GDX File ($gdxIn) /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_CENSUS__v1.gdx
+--- >> data_load.gms(126) 17 Mb
+--- >>> period_parameter_assignment.gms(118) 17 Mb
+--- >> data_load.gms(269) 17 Mb
+--- > model_setup.gms(80) 17 Mb
+--- >> scaling_investment_costs.gms(182) 17 Mb
+--- > model_setup.gms(86) 17 Mb
+--- >> model_core.gms(2339) 17 Mb
+--- > model_setup.gms(86) 17 Mb
+--- MESSAGE_run.gms(36) 17 Mb
+--- > model_solve.gms(109) 17 Mb
+--- >> aux_computation_time.gms(14) 17 Mb
+--- > model_solve.gms(175) 17 Mb
+--- MESSAGE_run.gms(43) 17 Mb
+--- > reporting.gms(26) 17 Mb
+--- MESSAGE_run.gms(52) 17 Mb
+--- Starting execution: elapsed 0:00:00.057
+--- MESSAGE_run.gms(1644) 17 Mb
+    +++ Importing data from '/Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_CENSUS__v1.gdx'... +++
+--- MESSAGE_run.gms(1669) 17 Mb
+--- GDXin=/Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_CENSUS__v1.gdx
+--- MESSAGE_run.gms(1669) 140 Mb
+--- GDX File (execute_load) /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_CENSUS__v1.gdx
+--- MESSAGE_run.gms(4570) 199 Mb
+    +++ Solve the perfect-foresight version of MESSAGEix +++
+--- Generating LP model MESSAGE_LP
+--- MESSAGE_run.gms(4588) 442 Mb
+---   673,125 rows  666,861 columns  1,833,498 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 1.326E-05, 2.504E+05] - Zero values observed as well
+--- Bound     [min, max] : [        NA,        NA] - Zero values observed as well
+--- Matrix    [min, max] : [ 1.893E-07, 1.000E+06]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:56.933
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           DAC arm 64bit/macOS    
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Apple Accelerate 
+ERROR:   Options file not found
+Options file /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/highs.opt could not be opened for reading
+Options set:
+  time_limit           = 1e+06
+  simplex_iteration_limit = 100000000
+  log_to_console       = false
+  mip_rel_gap          = 0
+  mip_abs_gap          = 0
+  ipm_iteration_limit  = 100000000
+  pdlp_iteration_limit = 100000000
+  pdlp_cupdlpc_restart_method = 0
+
+LP has 673106 rows; 666860 cols; 1833191 nonzeros
+Coefficient ranges:
+  Matrix  [2e-07, 1e+06]
+  Cost    [3e-02, 1e-01]
+  Bound   [0e+00, 0e+00]
+  RHS     [1e-05, 3e+05]
+WARNING: Problem has some excessively small row bounds
+Presolving model
+126294 rows, 153184 cols, 851557 nonzeros 0s
+107381 rows, 124872 cols, 709643 nonzeros 0s
+Dependent equations search running on 2514 equations with time limit of 1000.00s
+Dependent equations search removed 0 rows and 0 nonzeros in 0.00s (limit = 1000.00s)
+104152 rows, 119109 cols, 604492 nonzeros 1s
+Presolve reductions: rows 104152(-568954); columns 119109(-547751); nonzeros 604492(-1228699) 
+Solving the presolved LP
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0    -3.4707940434e+01 Ph1: 236(46918.5); Du: 170(34.7079) 1.3s
+      34885     4.2581956476e+08 Pr: 0(0); Du: 49(1.21855e-05) 6.2s
+      34885     4.2581956476e+08 Pr: 0(0); Du: 49(1.21855e-05) 6.2s
+Using primal simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+      34885     4.2581956476e+08 Pr: 0(0); Du: 52(1.51765e-05) 6.2s
+      34885     4.2581956476e+08 Pr: 0(0); Du: 58(1.41928e-05) 6.2s
+
+Performed postsolve
+Solving the original LP from the solution after postsolve
+Using primal simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+      34885     4.2581956476e+08 Pr: 0(0); Du: 10(3.84113e-06) 6.6s
+      34885     4.2581956476e+08 Pr: 0(0); Du: 10(3.84113e-06) 6.6s
+Using primal simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+      34885     4.2581956476e+08 Pr: 0(0); Du: 28(8.05632e-06) 6.8s
+      34885     4.2581956476e+08 Pr: 0(0); Du: 28(8.05632e-06) 6.8s
+
+Model status        : Optimal
+Simplex   iterations: 34885
+Objective value     :  4.2581956476e+08
+P-D objective error :  2.7995258855e-16
+HiGHS run time      :          6.84
+--- Reading solution for model MESSAGE_LP
+--- Executing after solve: elapsed 0:01:04.696
+--- MESSAGE_run.gms(4786) 442 Mb
+--- GDX File (execute_unload) /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/output/MsgOutput_MESSAGEix-Pakistan_1__OFF_CENSUS__v1.gdx
+--- MESSAGE_run.gms(4788) 442 Mb
+    +++ End of MESSAGEix (stand-alone) run - have a nice day! +++
+*** Status: Normal completion
+--- Job MESSAGE_run.gms Stop 12/07/26 19:40:42 elapsed 0:01:05.830
+--- Warning: The GAMS version [54.7.0] differs from the API version [24.8.3].
+--- Warning: The GAMS version [54.7.0] differs from the API version [24.8.3].
+2026-12-07 19:40:49,470 ERROR at.ac.iiasa.ixmp.objects.Scenario:1691 - variable 'I' not found in gdx!
+2026-12-07 19:40:49,470 ERROR at.ac.iiasa.ixmp.objects.Scenario:1691 - variable 'C' not found in gdx!
+DONE OFF_CENSUS
+Warning: message_data is not installed or cannot be imported; see the documentation via --help
+—.util._logging.setup  Log to /Users/rameenmuhammadiqbal/Library/Logs/message-ix-models/2026-12-07T094056-0500
+2026-12-07 19:41:12,720  INFO at.ac.iiasa.ixmp.Platform:165 - Welcome to the IX modeling platform!
+2026-12-07 19:41:12,720  INFO at.ac.iiasa.ixmp.Platform:166 -  connected to database 'jdbc:hsqldb:file:/Users/rameenmuhammadiqbal/.local/share/ixmp/localdb/default' (user: ixmp)...
+MESSAGEix-Pakistan 1 / OFF_CENSUS v1
+nodes_csv: /Users/rameenmuhammadiqbal/Documents/WIT-WORK/NEST-Pakistan/NEST_IRB/reports/OFF_CENSUS/results_nodes.csv
+—.project.nest_pakistan.report.pdf.close  wrote /Users/rameenmuhammadiqbal/Documents/WIT-WORK/NEST-Pakistan/NEST_IRB/reports/OFF_CENSUS/report_OFF_CENSUS_water-energy-for-water.pdf (21 pages)
+regions_csv: /Users/rameenmuhammadiqbal/Documents/WIT-WORK/NEST-Pakistan/NEST_IRB/reports/OFF_CENSUS/results_regions.csv
+pdf: /Users/rameenmuhammadiqbal/Documents/WIT-WORK/NEST-Pakistan/NEST_IRB/reports/OFF_CENSUS/report_OFF_CENSUS_water-energy-for-water.pdf
+2026-12-07 19:41:58,689  INFO at.ac.iiasa.ixmp.Platform:165 - Welcome to the IX modeling platform!
+2026-12-07 19:41:58,690  INFO at.ac.iiasa.ixmp.Platform:166 -  connected to database 'jdbc:hsqldb:file:/Users/rameenmuhammadiqbal/.local/share/ixmp/localdb/default' (user: ixmp)...
+cap extract_gw_fossil rows: 52
+--- Warning: The GAMS version [54.7.0] differs from the API version [24.8.3].
+--- Job MESSAGE_run.gms Start 12/07/26 19:42:16 54.7.0 8b4e16d1 DAX-DAC arm 64bit/macOS
+--- Applying:
+    /Library/Frameworks/GAMS.framework/Versions/54/Resources/gmsprmun.txt
+    /Library/Frameworks/GAMS.framework/Versions/54/Resources/gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    LP HIGHS
+    MIP SCIP
+    RMIP HIGHS
+    NLP IPOPT
+    MCP MILES
+    MPEC NLPEC
+    RMPEC NLPEC
+    CNS IPOPT
+    DNLP IPOPT
+    RMINLP IPOPT
+    MINLP SHOT
+    QCP IPOPT
+    MIQCP SHOT
+    RMIQCP IPOPT
+    EMP RESHOP
+    Input /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/MESSAGE_run.gms
+    ScrDir /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/225a/
+    SysDir /Library/Frameworks/GAMS.framework/Versions/54/Resources/
+    LogOption 4
+    LogFile /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/MESSAGE_run.log
+    AppendLog 1
+    --in /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__CAP_F0__v1.gdx
+    --out /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/output/MsgOutput_MESSAGEix-Pakistan_1__CAP_F0__v1.gdx
+    --iter /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/output/MsgIterationReport_MESSAGEix-Pakistan_1__CAP_F0__v1.gdx
+    --SLACK_RELATION_BOUND_LO ""
+Licensee: Rameen Muhammad Iqbal                          G261201+0003Cc-GEN
+          28100289@lums.edu.pk                                    FLP005424
+          225a/gamslice.dat
+          4f7f6e92-2c7c-463e
+          node:27196205 mem:8 cores:8 ipport:50883 v:2                     
+          Time-limited free personal license
+          The time-limited license stops working on : Dec 26, 2027
+System information: 8 physical cores and 8 Gb physical memory detected
+GAMS 54.7.0   Copyright (C) 1987-2026 GAMS Development. All rights reserved
+--- Starting compilation
+--- MESSAGE_run.gms(3) 2 Mb
+--- > copyright.gms(29) 2 Mb
+--- MESSAGE_run.gms(30) 2 Mb
+--- > model_setup.gms(66) 2 Mb
+--- >> auxiliary_settings.gms(37) 2 Mb
+--- > model_setup.gms(69) 2 Mb
+--- >> version.gms(23) 2 Mb
+--- > model_setup.gms(70) 2 Mb
+--- >> version_check.gms(7) 2 Mb
+--- GDXin=/Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__CAP_F0__v1.gdx
+--- GDX File ($gdxIn) /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__CAP_F0__v1.gdx
+--- >> version_check.gms(24) 3 Mb
+--- > model_setup.gms(73) 3 Mb
+--- >> sets_maps_def.gms(511) 3 Mb
+--- > model_setup.gms(74) 3 Mb
+--- >> parameter_def.gms(907) 3 Mb
+--- > model_setup.gms(77) 3 Mb
+--- >> data_load.gms(9) 3 Mb
+--- GDXin=/Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__CAP_F0__v1.gdx
+--- GDX File ($gdxIn) /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__CAP_F0__v1.gdx
+--- >> data_load.gms(126) 17 Mb
+--- >>> period_parameter_assignment.gms(118) 17 Mb
+--- >> data_load.gms(269) 17 Mb
+--- > model_setup.gms(80) 17 Mb
+--- >> scaling_investment_costs.gms(182) 17 Mb
+--- > model_setup.gms(86) 17 Mb
+--- >> model_core.gms(2339) 17 Mb
+--- > model_setup.gms(86) 17 Mb
+--- MESSAGE_run.gms(36) 17 Mb
+--- > model_solve.gms(109) 17 Mb
+--- >> aux_computation_time.gms(14) 17 Mb
+--- > model_solve.gms(175) 17 Mb
+--- MESSAGE_run.gms(43) 17 Mb
+--- > reporting.gms(26) 17 Mb
+--- MESSAGE_run.gms(52) 17 Mb
+--- Starting execution: elapsed 0:00:00.061
+--- MESSAGE_run.gms(1644) 17 Mb
+    +++ Importing data from '/Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__CAP_F0__v1.gdx'... +++
+--- MESSAGE_run.gms(1669) 17 Mb
+--- GDXin=/Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__CAP_F0__v1.gdx
+--- MESSAGE_run.gms(1669) 140 Mb
+--- GDX File (execute_load) /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__CAP_F0__v1.gdx
+--- MESSAGE_run.gms(4570) 199 Mb
+    +++ Solve the perfect-foresight version of MESSAGEix +++
+--- Generating LP model MESSAGE_LP
+--- MESSAGE_run.gms(4588) 442 Mb
+---   673,161 rows  666,861 columns  1,833,534 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 1.326E-05, 2.504E+05] - Zero values observed as well
+--- Bound     [min, max] : [        NA,        NA] - Zero values observed as well
+--- Matrix    [min, max] : [ 1.893E-07, 1.000E+06]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:56.963
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           DAC arm 64bit/macOS    
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Apple Accelerate 
+ERROR:   Options file not found
+Options file /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/highs.opt could not be opened for reading
+Options set:
+  time_limit           = 1e+06
+  simplex_iteration_limit = 100000000
+  log_to_console       = false
+  mip_rel_gap          = 0
+  mip_abs_gap          = 0
+  ipm_iteration_limit  = 100000000
+  pdlp_iteration_limit = 100000000
+  pdlp_cupdlpc_restart_method = 0
+
+LP has 673142 rows; 666860 cols; 1833227 nonzeros
+Coefficient ranges:
+  Matrix  [2e-07, 1e+06]
+  Cost    [3e-02, 1e-01]
+  Bound   [0e+00, 0e+00]
+  RHS     [1e-05, 3e+05]
+WARNING: Problem has some excessively small row bounds
+Presolving model
+126258 rows, 153112 cols, 851377 nonzeros 0s
+107381 rows, 124863 cols, 709616 nonzeros 0s
+Dependent equations search running on 2518 equations with time limit of 1000.00s
+Dependent equations search removed 0 rows and 0 nonzeros in 0.00s (limit = 1000.00s)
+104227 rows, 119178 cols, 604662 nonzeros 1s
+Presolve reductions: rows 104227(-568915); columns 119178(-547682); nonzeros 604662(-1228565) 
+Solving the presolved LP
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0    -3.2789293119e+01 Ph1: 284(50301.3); Du: 195(32.7893) 1.3s
+      16124     2.1114102249e+04 Pr: 2672(9.92132e+06); Du: 0(4.57866e-06) 6.3s
+      35110     4.2582259092e+08 Pr: 323(3.08144); Du: 0(3.71398e-06) 11.3s
+      37410     4.2582050849e+08 Pr: 0(0); Du: 26(7.902e-06) 11.6s
+      37410     4.2582050849e+08 Pr: 0(0); Du: 26(7.902e-06) 11.6s
+Using primal simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+      37410     4.2582050849e+08 Pr: 0(0); Du: 32(1.17057e-05) 11.6s
+      37410     4.2582050849e+08 Pr: 0(0); Du: 32(1.17057e-05) 11.6s
+
+Performed postsolve
+Solving the original LP from the solution after postsolve
+Using primal simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+      37410     4.2582050849e+08 Pr: 0(0); Du: 8(3.2499e-06) 12.0s
+      37410     4.2582050849e+08 Pr: 0(0); Du: 8(3.2499e-06) 12.0s
+Using primal simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+      37410     4.2582050849e+08 Pr: 0(0); Du: 18(6.75422e-06) 12.2s
+      37410     4.2582050849e+08 Pr: 0(0); Du: 18(6.75422e-06) 12.2s
+
+Model status        : Optimal
+Simplex   iterations: 37410
+Objective value     :  4.2582050849e+08
+P-D objective error :  2.0996397608e-15
+HiGHS run time      :         12.21
+--- Reading solution for model MESSAGE_LP
+--- Executing after solve: elapsed 0:01:10.059
+--- MESSAGE_run.gms(4786) 442 Mb
+--- GDX File (execute_unload) /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/output/MsgOutput_MESSAGEix-Pakistan_1__CAP_F0__v1.gdx
+--- MESSAGE_run.gms(4788) 442 Mb
+    +++ End of MESSAGEix (stand-alone) run - have a nice day! +++
+*** Status: Normal completion
+--- Job MESSAGE_run.gms Stop 12/07/26 19:43:27 elapsed 0:01:11.178
+--- Warning: The GAMS version [54.7.0] differs from the API version [24.8.3].
+--- Warning: The GAMS version [54.7.0] differs from the API version [24.8.3].
+2026-12-07 19:43:34,795 ERROR at.ac.iiasa.ixmp.objects.Scenario:1691 - variable 'I' not found in gdx!
+2026-12-07 19:43:34,796 ERROR at.ac.iiasa.ixmp.objects.Scenario:1691 - variable 'C' not found in gdx!
+DONE CAP_F0
+Warning: message_data is not installed or cannot be imported; see the documentation via --help
+—.util._logging.setup  Log to /Users/rameenmuhammadiqbal/Library/Logs/message-ix-models/2026-12-07T094341-0500
+2026-12-07 19:43:58,295  INFO at.ac.iiasa.ixmp.Platform:165 - Welcome to the IX modeling platform!
+2026-12-07 19:43:58,296  INFO at.ac.iiasa.ixmp.Platform:166 -  connected to database 'jdbc:hsqldb:file:/Users/rameenmuhammadiqbal/.local/share/ixmp/localdb/default' (user: ixmp)...
+MESSAGEix-Pakistan 1 / CAP_F0 v1
+—.project.nest_pakistan.report.pdf.close  wrote /Users/rameenmuhammadiqbal/Documents/WIT-WORK/NEST-Pakistan/NEST_IRB/reports/CAP_F0/report_CAP_F0_water-energy-for-water.pdf (21 pages)
+nodes_csv: /Users/rameenmuhammadiqbal/Documents/WIT-WORK/NEST-Pakistan/NEST_IRB/reports/CAP_F0/results_nodes.csv
+regions_csv: /Users/rameenmuhammadiqbal/Documents/WIT-WORK/NEST-Pakistan/NEST_IRB/reports/CAP_F0/results_regions.csv
+pdf: /Users/rameenmuhammadiqbal/Documents/WIT-WORK/NEST-Pakistan/NEST_IRB/reports/CAP_F0/report_CAP_F0_water-energy-for-water.pdf
+2026-12-07 19:44:44,060  INFO at.ac.iiasa.ixmp.Platform:165 - Welcome to the IX modeling platform!
+2026-12-07 19:44:44,061  INFO at.ac.iiasa.ixmp.Platform:166 -  connected to database 'jdbc:hsqldb:file:/Users/rameenmuhammadiqbal/.local/share/ixmp/localdb/default' (user: ixmp)...
+mean coefficient before/after (changed rows):
+                                 before     after
+tech                                             
+extract_groundwater            0.000045  0.000015
+extract_gw_fossil              0.000223  0.000074
+irrigation_gw_diversion        0.000044  0.000014
+smart_irrigation_gw_diversion  0.000044  0.000014
+cap extract_gw_fossil rows: 52
+--- Warning: The GAMS version [54.7.0] differs from the API version [24.8.3].
+--- Job MESSAGE_run.gms Start 12/07/26 19:45:04 54.7.0 8b4e16d1 DAX-DAC arm 64bit/macOS
+--- Applying:
+    /Library/Frameworks/GAMS.framework/Versions/54/Resources/gmsprmun.txt
+    /Library/Frameworks/GAMS.framework/Versions/54/Resources/gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    LP HIGHS
+    MIP SCIP
+    RMIP HIGHS
+    NLP IPOPT
+    MCP MILES
+    MPEC NLPEC
+    RMPEC NLPEC
+    CNS IPOPT
+    DNLP IPOPT
+    RMINLP IPOPT
+    MINLP SHOT
+    QCP IPOPT
+    MIQCP SHOT
+    RMIQCP IPOPT
+    EMP RESHOP
+    Input /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/MESSAGE_run.gms
+    ScrDir /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/225a/
+    SysDir /Library/Frameworks/GAMS.framework/Versions/54/Resources/
+    LogOption 4
+    LogFile /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/MESSAGE_run.log
+    AppendLog 1
+    --in /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_90_CAP_F0__v1.gdx
+    --out /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/output/MsgOutput_MESSAGEix-Pakistan_1__OFF_90_CAP_F0__v1.gdx
+    --iter /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/output/MsgIterationReport_MESSAGEix-Pakistan_1__OFF_90_CAP_F0__v1.gdx
+    --SLACK_RELATION_BOUND_LO ""
+Licensee: Rameen Muhammad Iqbal                          G261201+0003Cc-GEN
+          28100289@lums.edu.pk                                    FLP005424
+          225a/gamslice.dat
+          4f7f6e92-2c7c-463e
+          node:27196205 mem:8 cores:8 ipport:50919 v:2                     
+          Time-limited free personal license
+          The time-limited license stops working on : Dec 26, 2027
+System information: 8 physical cores and 8 Gb physical memory detected
+GAMS 54.7.0   Copyright (C) 1987-2026 GAMS Development. All rights reserved
+--- Starting compilation
+--- MESSAGE_run.gms(3) 2 Mb
+--- > copyright.gms(29) 2 Mb
+--- MESSAGE_run.gms(30) 2 Mb
+--- > model_setup.gms(66) 2 Mb
+--- >> auxiliary_settings.gms(37) 2 Mb
+--- > model_setup.gms(69) 2 Mb
+--- >> version.gms(23) 2 Mb
+--- > model_setup.gms(70) 2 Mb
+--- >> version_check.gms(7) 2 Mb
+--- GDXin=/Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_90_CAP_F0__v1.gdx
+--- GDX File ($gdxIn) /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_90_CAP_F0__v1.gdx
+--- >> version_check.gms(24) 3 Mb
+--- > model_setup.gms(73) 3 Mb
+--- >> sets_maps_def.gms(511) 3 Mb
+--- > model_setup.gms(74) 3 Mb
+--- >> parameter_def.gms(907) 3 Mb
+--- > model_setup.gms(77) 3 Mb
+--- >> data_load.gms(9) 3 Mb
+--- GDXin=/Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_90_CAP_F0__v1.gdx
+--- GDX File ($gdxIn) /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_90_CAP_F0__v1.gdx
+--- >> data_load.gms(126) 17 Mb
+--- >>> period_parameter_assignment.gms(118) 17 Mb
+--- >> data_load.gms(269) 17 Mb
+--- > model_setup.gms(80) 17 Mb
+--- >> scaling_investment_costs.gms(182) 17 Mb
+--- > model_setup.gms(86) 17 Mb
+--- >> model_core.gms(2339) 17 Mb
+--- > model_setup.gms(86) 17 Mb
+--- MESSAGE_run.gms(36) 17 Mb
+--- > model_solve.gms(109) 17 Mb
+--- >> aux_computation_time.gms(14) 17 Mb
+--- > model_solve.gms(175) 17 Mb
+--- MESSAGE_run.gms(43) 17 Mb
+--- > reporting.gms(26) 17 Mb
+--- MESSAGE_run.gms(52) 17 Mb
+--- Starting execution: elapsed 0:00:00.057
+--- MESSAGE_run.gms(1644) 17 Mb
+    +++ Importing data from '/Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_90_CAP_F0__v1.gdx'... +++
+--- MESSAGE_run.gms(1669) 17 Mb
+--- GDXin=/Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_90_CAP_F0__v1.gdx
+--- MESSAGE_run.gms(1669) 140 Mb
+--- GDX File (execute_load) /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_90_CAP_F0__v1.gdx
+--- MESSAGE_run.gms(4570) 199 Mb
+    +++ Solve the perfect-foresight version of MESSAGEix +++
+--- Generating LP model MESSAGE_LP
+--- MESSAGE_run.gms(4588) 442 Mb
+---   673,161 rows  666,861 columns  1,833,534 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 1.326E-05, 2.504E+05] - Zero values observed as well
+--- Bound     [min, max] : [        NA,        NA] - Zero values observed as well
+--- Matrix    [min, max] : [ 1.893E-07, 1.000E+06]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:56.887
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           DAC arm 64bit/macOS    
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Apple Accelerate 
+ERROR:   Options file not found
+Options file /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/highs.opt could not be opened for reading
+Options set:
+  time_limit           = 1e+06
+  simplex_iteration_limit = 100000000
+  log_to_console       = false
+  mip_rel_gap          = 0
+  mip_abs_gap          = 0
+  ipm_iteration_limit  = 100000000
+  pdlp_iteration_limit = 100000000
+  pdlp_cupdlpc_restart_method = 0
+
+LP has 673142 rows; 666860 cols; 1833227 nonzeros
+Coefficient ranges:
+  Matrix  [2e-07, 1e+06]
+  Cost    [3e-02, 1e-01]
+  Bound   [0e+00, 0e+00]
+  RHS     [1e-05, 3e+05]
+WARNING: Problem has some excessively small row bounds
+Presolving model
+126258 rows, 153112 cols, 851377 nonzeros 0s
+107381 rows, 124863 cols, 709616 nonzeros 0s
+Dependent equations search running on 2518 equations with time limit of 1000.00s
+Dependent equations search removed 0 rows and 0 nonzeros in 0.00s (limit = 1000.00s)
+104227 rows, 119178 cols, 604662 nonzeros 1s
+Presolve reductions: rows 104227(-568915); columns 119178(-547682); nonzeros 604662(-1228565) 
+Solving the presolved LP
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0    -3.2789293119e+01 Ph1: 284(50301.3); Du: 195(32.7893) 1.3s
+      25218     4.0245646831e+08 Pr: 1022(3076.38); Du: 0(3.80313e-06) 6.3s
+      35646     4.2581930904e+08 Pr: 0(0); Du: 30(9.6894e-06) 7.3s
+      35646     4.2581930904e+08 Pr: 0(0); Du: 30(9.6894e-06) 7.3s
+Using primal simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+      35646     4.2581930904e+08 Pr: 0(0); Du: 35(1.30746e-05) 7.3s
+      35646     4.2581930904e+08 Pr: 0(0); Du: 45(1.71027e-05) 7.4s
+
+Performed postsolve
+Solving the original LP from the solution after postsolve
+Using primal simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+      35646     4.2581930904e+08 Pr: 0(0); Du: 9(4.75275e-06) 7.8s
+      35646     4.2581930904e+08 Pr: 0(0); Du: 9(4.75275e-06) 7.8s
+Using primal simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+      35646     4.2581930904e+08 Pr: 0(0); Du: 42(1.0128e-05) 7.9s
+      35646     4.2581930904e+08 Pr: 0(0); Du: 42(1.0128e-05) 8.0s
+
+Model status        : Optimal
+Simplex   iterations: 35646
+Objective value     :  4.2581930904e+08
+P-D objective error :  1.3997637834e-16
+HiGHS run time      :          7.99
+--- Reading solution for model MESSAGE_LP
+--- Executing after solve: elapsed 0:01:05.776
+--- MESSAGE_run.gms(4786) 442 Mb
+--- GDX File (execute_unload) /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/output/MsgOutput_MESSAGEix-Pakistan_1__OFF_90_CAP_F0__v1.gdx
+--- MESSAGE_run.gms(4788) 442 Mb
+    +++ End of MESSAGEix (stand-alone) run - have a nice day! +++
+*** Status: Normal completion
+--- Job MESSAGE_run.gms Stop 12/07/26 19:46:11 elapsed 0:01:06.908
+--- Warning: The GAMS version [54.7.0] differs from the API version [24.8.3].
+--- Warning: The GAMS version [54.7.0] differs from the API version [24.8.3].
+2026-12-07 19:46:18,254 ERROR at.ac.iiasa.ixmp.objects.Scenario:1691 - variable 'I' not found in gdx!
+2026-12-07 19:46:18,254 ERROR at.ac.iiasa.ixmp.objects.Scenario:1691 - variable 'C' not found in gdx!
+DONE OFF_90_CAP_F0
+Warning: message_data is not installed or cannot be imported; see the documentation via --help
+—.util._logging.setup  Log to /Users/rameenmuhammadiqbal/Library/Logs/message-ix-models/2026-12-07T094624-0500
+2026-12-07 19:46:41,825  INFO at.ac.iiasa.ixmp.Platform:165 - Welcome to the IX modeling platform!
+2026-12-07 19:46:41,827  INFO at.ac.iiasa.ixmp.Platform:166 -  connected to database 'jdbc:hsqldb:file:/Users/rameenmuhammadiqbal/.local/share/ixmp/localdb/default' (user: ixmp)...
+MESSAGEix-Pakistan 1 / OFF_90_CAP_F0 v1
+nodes_csv: /Users/rameenmuhammadiqbal/Documents/WIT-WORK/NEST-Pakistan/NEST_IRB/reports/OFF_90_CAP_F0/results_nodes.csv
+—.project.nest_pakistan.report.pdf.close  wrote /Users/rameenmuhammadiqbal/Documents/WIT-WORK/NEST-Pakistan/NEST_IRB/reports/OFF_90_CAP_F0/report_OFF_90_CAP_F0_water-energy-for-water.pdf (21 pages)
+regions_csv: /Users/rameenmuhammadiqbal/Documents/WIT-WORK/NEST-Pakistan/NEST_IRB/reports/OFF_90_CAP_F0/results_regions.csv
+pdf: /Users/rameenmuhammadiqbal/Documents/WIT-WORK/NEST-Pakistan/NEST_IRB/reports/OFF_90_CAP_F0/report_OFF_90_CAP_F0_water-energy-for-water.pdf
+2026-12-07 19:47:30,094  INFO at.ac.iiasa.ixmp.Platform:165 - Welcome to the IX modeling platform!
+2026-12-07 19:47:30,095  INFO at.ac.iiasa.ixmp.Platform:166 -  connected to database 'jdbc:hsqldb:file:/Users/rameenmuhammadiqbal/.local/share/ixmp/localdb/default' (user: ixmp)...
+mean coefficient before/after (changed rows):
+                                 before     after
+tech                                             
+extract_groundwater            0.000045  0.000015
+extract_gw_fossil              0.000223  0.000074
+irrigation_gw_diversion        0.000044  0.000014
+smart_irrigation_gw_diversion  0.000044  0.000014
+cap extract_gw_fossil rows: 52
+cap extract_groundwater rows: 52
+--- Warning: The GAMS version [54.7.0] differs from the API version [24.8.3].
+--- Job MESSAGE_run.gms Start 12/07/26 19:47:51 54.7.0 8b4e16d1 DAX-DAC arm 64bit/macOS
+--- Applying:
+    /Library/Frameworks/GAMS.framework/Versions/54/Resources/gmsprmun.txt
+    /Library/Frameworks/GAMS.framework/Versions/54/Resources/gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    LP HIGHS
+    MIP SCIP
+    RMIP HIGHS
+    NLP IPOPT
+    MCP MILES
+    MPEC NLPEC
+    RMPEC NLPEC
+    CNS IPOPT
+    DNLP IPOPT
+    RMINLP IPOPT
+    MINLP SHOT
+    QCP IPOPT
+    MIQCP SHOT
+    RMIQCP IPOPT
+    EMP RESHOP
+    Input /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/MESSAGE_run.gms
+    ScrDir /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/225a/
+    SysDir /Library/Frameworks/GAMS.framework/Versions/54/Resources/
+    LogOption 4
+    LogFile /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/MESSAGE_run.log
+    AppendLog 1
+    --in /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_90_FREEZE__v1.gdx
+    --out /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/output/MsgOutput_MESSAGEix-Pakistan_1__OFF_90_FREEZE__v1.gdx
+    --iter /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/output/MsgIterationReport_MESSAGEix-Pakistan_1__OFF_90_FREEZE__v1.gdx
+    --SLACK_RELATION_BOUND_LO ""
+Licensee: Rameen Muhammad Iqbal                          G261201+0003Cc-GEN
+          28100289@lums.edu.pk                                    FLP005424
+          225a/gamslice.dat
+          4f7f6e92-2c7c-463e
+          node:27196205 mem:8 cores:8 ipport:50949 v:2                     
+          Time-limited free personal license
+          The time-limited license stops working on : Dec 26, 2027
+System information: 8 physical cores and 8 Gb physical memory detected
+GAMS 54.7.0   Copyright (C) 1987-2026 GAMS Development. All rights reserved
+--- Starting compilation
+--- MESSAGE_run.gms(3) 2 Mb
+--- > copyright.gms(29) 2 Mb
+--- MESSAGE_run.gms(30) 2 Mb
+--- > model_setup.gms(66) 2 Mb
+--- >> auxiliary_settings.gms(37) 2 Mb
+--- > model_setup.gms(69) 2 Mb
+--- >> version.gms(23) 2 Mb
+--- > model_setup.gms(70) 2 Mb
+--- >> version_check.gms(7) 2 Mb
+--- GDXin=/Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_90_FREEZE__v1.gdx
+--- GDX File ($gdxIn) /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_90_FREEZE__v1.gdx
+--- >> version_check.gms(24) 3 Mb
+--- > model_setup.gms(73) 3 Mb
+--- >> sets_maps_def.gms(511) 3 Mb
+--- > model_setup.gms(74) 3 Mb
+--- >> parameter_def.gms(907) 3 Mb
+--- > model_setup.gms(77) 3 Mb
+--- >> data_load.gms(9) 3 Mb
+--- GDXin=/Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_90_FREEZE__v1.gdx
+--- GDX File ($gdxIn) /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_90_FREEZE__v1.gdx
+--- >> data_load.gms(126) 17 Mb
+--- >>> period_parameter_assignment.gms(118) 17 Mb
+--- >> data_load.gms(269) 17 Mb
+--- > model_setup.gms(80) 17 Mb
+--- >> scaling_investment_costs.gms(182) 17 Mb
+--- > model_setup.gms(86) 17 Mb
+--- >> model_core.gms(2339) 17 Mb
+--- > model_setup.gms(86) 17 Mb
+--- MESSAGE_run.gms(36) 17 Mb
+--- > model_solve.gms(109) 17 Mb
+--- >> aux_computation_time.gms(14) 17 Mb
+--- > model_solve.gms(175) 17 Mb
+--- MESSAGE_run.gms(43) 17 Mb
+--- > reporting.gms(26) 17 Mb
+--- MESSAGE_run.gms(52) 17 Mb
+--- Starting execution: elapsed 0:00:00.056
+--- MESSAGE_run.gms(1644) 17 Mb
+    +++ Importing data from '/Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_90_FREEZE__v1.gdx'... +++
+--- MESSAGE_run.gms(1669) 17 Mb
+--- GDXin=/Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_90_FREEZE__v1.gdx
+--- MESSAGE_run.gms(1669) 140 Mb
+--- GDX File (execute_load) /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_90_FREEZE__v1.gdx
+--- MESSAGE_run.gms(4570) 199 Mb
+    +++ Solve the perfect-foresight version of MESSAGEix +++
+--- Generating LP model MESSAGE_LP
+--- MESSAGE_run.gms(4588) 442 Mb
+---   673,197 rows  666,861 columns  1,833,678 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 1.326E-05, 2.504E+05] - Zero values observed as well
+--- Bound     [min, max] : [        NA,        NA] - Zero values observed as well
+--- Matrix    [min, max] : [ 1.893E-07, 1.000E+06]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:58.071
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           DAC arm 64bit/macOS    
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Apple Accelerate 
+ERROR:   Options file not found
+Options file /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/highs.opt could not be opened for reading
+Options set:
+  time_limit           = 1e+06
+  simplex_iteration_limit = 100000000
+  log_to_console       = false
+  mip_rel_gap          = 0
+  mip_abs_gap          = 0
+  ipm_iteration_limit  = 100000000
+  pdlp_iteration_limit = 100000000
+  pdlp_cupdlpc_restart_method = 0
+
+LP has 673178 rows; 666860 cols; 1833371 nonzeros
+Coefficient ranges:
+  Matrix  [2e-07, 1e+06]
+  Cost    [3e-02, 1e-01]
+  Bound   [0e+00, 0e+00]
+  RHS     [1e-05, 3e+05]
+WARNING: Problem has some excessively small row bounds
+Presolving model
+126128 rows, 152995 cols, 850767 nonzeros 0s
+107317 rows, 124767 cols, 709312 nonzeros 0s
+Dependent equations search running on 2518 equations with time limit of 1000.00s
+Dependent equations search removed 0 rows and 0 nonzeros in 0.00s (limit = 1000.00s)
+104167 rows, 119089 cols, 604564 nonzeros 1s
+Presolve reductions: rows 104167(-569011); columns 119089(-547771); nonzeros 604564(-1228807) 
+Solving the presolved LP
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0    -3.2789327336e+01 Ph1: 284(39452.5); Du: 195(32.7893) 1.3s
+      17398     2.1554641868e+04 5.0s
+Model status        : Infeasible
+Simplex   iterations: 17398
+Objective value     :  2.1174482382e+04
+HiGHS run time      :          4.99
+--- Reading solution for model MESSAGE_LP
+--- Executing after solve: elapsed 0:01:04.148
+--- MESSAGE_run.gms(4570) 442 Mb
+    +++ MESSAGEix did not solve to optimality - run is aborted, no output produced! +++
+*** Error at line 4600: Execution halted: abort 'MESSAGEix did not solve to optimality!'
+--- MESSAGE_run.gms(4570) 442 Mb 1 Error
+*** Status: Execution error(s)
+--- Job MESSAGE_run.gms Stop 12/07/26 19:48:55 elapsed 0:01:04.149
+Traceback (most recent call last):
+  File "/Users/rameenmuhammadiqbal/projects/nest-clones/project_outputs/run_scenarios.py", line 74, in <module>
+    solve(s, cfg)
+    ~~~~~^^^^^^^^
+  File "/Users/rameenmuhammadiqbal/projects/nest-clones/message-ix-models-IRB/message_ix_models/project/nest_pakistan/workflow.py", line 44, in solve
+    scen.solve(solve_options=s.get("solve_options", {}), case=case, gams_args=s.get("gams_args", []))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/core.py", line 753, in solve
+    super().solve(model=model, solve_options=solve_options, **kwargs)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/ixmp/core/scenario.py", line 894, in solve
+    model_obj.run(self)
+    ~~~~~~~~~~~~~^^^^^^
+  File "/Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/models.py", line 506, in run
+    super().run(scenario)
+    ~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/models.py", line 242, in run
+    result = super().run(scenario)
+  File "/Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/ixmp/model/gams.py", line 463, in run
+    raise self.format_exception(
+        exc, model_file, scenario.platform._backend.__class__
+    ) from None
+ixmp.model.base.ModelError: GAMS errored with return code 3:
+    There was an execution error
+
+For details, see the terminal output above, plus:
+Listing   : /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/MESSAGE_run.lst
+Log file  : /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/MESSAGE_run.log
+Input data: /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_90_FREEZE__v1.gdx
+FAILED OFF_90_FREEZE
+Warning: message_data is not installed or cannot be imported; see the documentation via --help
+—.util._logging.setup  Log to /Users/rameenmuhammadiqbal/Library/Logs/message-ix-models/2026-12-07T094858-0500
+2026-12-07 19:49:18,283  INFO at.ac.iiasa.ixmp.Platform:165 - Welcome to the IX modeling platform!
+2026-12-07 19:49:18,285  INFO at.ac.iiasa.ixmp.Platform:166 -  connected to database 'jdbc:hsqldb:file:/Users/rameenmuhammadiqbal/.local/share/ixmp/localdb/default' (user: ixmp)...
+MESSAGEix-Pakistan 1 / OFF_90_FREEZE v1
+Traceback (most recent call last):
+  File "/Users/rameenmuhammadiqbal/projects/nest-clones/.venv/bin/mix-models", line 6, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/click/core.py", line 1653, in __call__
+    return self.main(*args, **kwargs)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/click/core.py", line 1560, in main
+    rv = self.invoke(ctx)
+  File "/Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/click/core.py", line 2054, in invoke
+    return _process_result(sub_ctx.command.invoke(sub_ctx))
+                           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/click/core.py", line 2054, in invoke
+    return _process_result(sub_ctx.command.invoke(sub_ctx))
+                           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/click/core.py", line 1414, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/click/core.py", line 911, in invoke
+    return callback(*args, **kwargs)
+  File "/Users/rameenmuhammadiqbal/projects/nest-clones/message-ix-models-IRB/message_ix_models/project/nest_pakistan/cli.py", line 239, in report
+    paths = _report(scen, _cfg(), themes=list(themes) or None, levels=tuple(levels) or ("regions", "basins"),
+                    node=node)
+  File "/Users/rameenmuhammadiqbal/projects/nest-clones/message-ix-models-IRB/message_ix_models/project/nest_pakistan/report/__init__.py", line 37, in report
+    nodes, reg = results(scen, cfg)
+                 ~~~~~~~^^^^^^^^^^^
+  File "/Users/rameenmuhammadiqbal/projects/nest-clones/message-ix-models-IRB/message_ix_models/project/nest_pakistan/report/__init__.py", line 25, in results
+    raise ValueError(f"{scen.scenario} v{scen.version} has no solution: solve it first")
+ValueError: OFF_90_FREEZE v1 has no solution: solve it first
+2026-12-07 19:49:40,867  INFO at.ac.iiasa.ixmp.Platform:165 - Welcome to the IX modeling platform!
+2026-12-07 19:49:40,868  INFO at.ac.iiasa.ixmp.Platform:166 -  connected to database 'jdbc:hsqldb:file:/Users/rameenmuhammadiqbal/.local/share/ixmp/localdb/default' (user: ixmp)...
+mean coefficient before/after (changed rows):
+                       before     after
+tech                                   
+extract_groundwater  0.000045  0.000052
+extract_gw_fossil    0.000223  0.000231
+--- Warning: The GAMS version [54.7.0] differs from the API version [24.8.3].
+--- Job MESSAGE_run.gms Start 12/07/26 19:50:03 54.7.0 8b4e16d1 DAX-DAC arm 64bit/macOS
+--- Applying:
+    /Library/Frameworks/GAMS.framework/Versions/54/Resources/gmsprmun.txt
+    /Library/Frameworks/GAMS.framework/Versions/54/Resources/gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    LP HIGHS
+    MIP SCIP
+    RMIP HIGHS
+    NLP IPOPT
+    MCP MILES
+    MPEC NLPEC
+    RMPEC NLPEC
+    CNS IPOPT
+    DNLP IPOPT
+    RMINLP IPOPT
+    MINLP SHOT
+    QCP IPOPT
+    MIQCP SHOT
+    RMIQCP IPOPT
+    EMP RESHOP
+    Input /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/MESSAGE_run.gms
+    ScrDir /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/225a/
+    SysDir /Library/Frameworks/GAMS.framework/Versions/54/Resources/
+    LogOption 4
+    LogFile /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/MESSAGE_run.log
+    AppendLog 1
+    --in /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__DEEP_10__v1.gdx
+    --out /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/output/MsgOutput_MESSAGEix-Pakistan_1__DEEP_10__v1.gdx
+    --iter /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/output/MsgIterationReport_MESSAGEix-Pakistan_1__DEEP_10__v1.gdx
+    --SLACK_RELATION_BOUND_LO ""
+Licensee: Rameen Muhammad Iqbal                          G261201+0003Cc-GEN
+          28100289@lums.edu.pk                                    FLP005424
+          225a/gamslice.dat
+          4f7f6e92-2c7c-463e
+          node:27196205 mem:8 cores:8 ipport:50978 v:2                     
+          Time-limited free personal license
+          The time-limited license stops working on : Dec 26, 2027
+System information: 8 physical cores and 8 Gb physical memory detected
+GAMS 54.7.0   Copyright (C) 1987-2026 GAMS Development. All rights reserved
+--- Starting compilation
+--- MESSAGE_run.gms(3) 2 Mb
+--- > copyright.gms(29) 2 Mb
+--- MESSAGE_run.gms(30) 2 Mb
+--- > model_setup.gms(66) 2 Mb
+--- >> auxiliary_settings.gms(37) 2 Mb
+--- > model_setup.gms(69) 2 Mb
+--- >> version.gms(23) 2 Mb
+--- > model_setup.gms(70) 2 Mb
+--- >> version_check.gms(7) 2 Mb
+--- GDXin=/Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__DEEP_10__v1.gdx
+--- GDX File ($gdxIn) /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__DEEP_10__v1.gdx
+--- >> version_check.gms(24) 3 Mb
+--- > model_setup.gms(73) 3 Mb
+--- >> sets_maps_def.gms(511) 3 Mb
+--- > model_setup.gms(74) 3 Mb
+--- >> parameter_def.gms(907) 3 Mb
+--- > model_setup.gms(77) 3 Mb
+--- >> data_load.gms(9) 3 Mb
+--- GDXin=/Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__DEEP_10__v1.gdx
+--- GDX File ($gdxIn) /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__DEEP_10__v1.gdx
+--- >> data_load.gms(126) 17 Mb
+--- >>> period_parameter_assignment.gms(118) 17 Mb
+--- >> data_load.gms(269) 17 Mb
+--- > model_setup.gms(80) 17 Mb
+--- >> scaling_investment_costs.gms(182) 17 Mb
+--- > model_setup.gms(86) 17 Mb
+--- >> model_core.gms(2339) 17 Mb
+--- > model_setup.gms(86) 17 Mb
+--- MESSAGE_run.gms(36) 17 Mb
+--- > model_solve.gms(109) 17 Mb
+--- >> aux_computation_time.gms(14) 17 Mb
+--- > model_solve.gms(175) 17 Mb
+--- MESSAGE_run.gms(43) 17 Mb
+--- > reporting.gms(26) 17 Mb
+--- MESSAGE_run.gms(52) 17 Mb
+--- Starting execution: elapsed 0:00:00.053
+--- MESSAGE_run.gms(1644) 17 Mb
+    +++ Importing data from '/Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__DEEP_10__v1.gdx'... +++
+--- MESSAGE_run.gms(1669) 17 Mb
+--- GDXin=/Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__DEEP_10__v1.gdx
+--- MESSAGE_run.gms(1669) 140 Mb
+--- GDX File (execute_load) /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__DEEP_10__v1.gdx
+--- MESSAGE_run.gms(4570) 199 Mb
+    +++ Solve the perfect-foresight version of MESSAGEix +++
+--- Generating LP model MESSAGE_LP
+--- MESSAGE_run.gms(4588) 442 Mb
+---   673,125 rows  666,861 columns  1,833,498 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 1.326E-05, 2.504E+05] - Zero values observed as well
+--- Bound     [min, max] : [        NA,        NA] - Zero values observed as well
+--- Matrix    [min, max] : [ 1.893E-07, 1.000E+06]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:57.513
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           DAC arm 64bit/macOS    
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Apple Accelerate 
+ERROR:   Options file not found
+Options file /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/highs.opt could not be opened for reading
+Options set:
+  time_limit           = 1e+06
+  simplex_iteration_limit = 100000000
+  log_to_console       = false
+  mip_rel_gap          = 0
+  mip_abs_gap          = 0
+  ipm_iteration_limit  = 100000000
+  pdlp_iteration_limit = 100000000
+  pdlp_cupdlpc_restart_method = 0
+
+LP has 673106 rows; 666860 cols; 1833191 nonzeros
+Coefficient ranges:
+  Matrix  [2e-07, 1e+06]
+  Cost    [3e-02, 1e-01]
+  Bound   [0e+00, 0e+00]
+  RHS     [1e-05, 3e+05]
+WARNING: Problem has some excessively small row bounds
+Presolving model
+126294 rows, 153184 cols, 851557 nonzeros 0s
+107381 rows, 124872 cols, 709643 nonzeros 0s
+Dependent equations search running on 2514 equations with time limit of 1000.00s
+Dependent equations search removed 0 rows and 0 nonzeros in 0.00s (limit = 1000.00s)
+104152 rows, 119109 cols, 604492 nonzeros 1s
+Presolve reductions: rows 104152(-568954); columns 119109(-547751); nonzeros 604492(-1228699) 
+Solving the presolved LP
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0    -3.4707940434e+01 Ph1: 236(46918.5); Du: 170(34.7079) 1.3s
+      17973     2.2216757037e+04 Pr: 2112(1.50176e+06); Du: 0(4.82455e-06) 6.5s
+      37274     4.2582051796e+08 Pr: 0(0); Du: 11(3.70324e-06) 11.0s
+      37274     4.2582051796e+08 Pr: 0(0); Du: 11(3.70324e-06) 11.0s
+Using primal simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+      37274     4.2582051796e+08 Pr: 0(0); Du: 27(7.02915e-06) 11.0s
+      37274     4.2582051796e+08 Pr: 0(0); Du: 27(7.02915e-06) 11.0s
+
+Performed postsolve
+Solving the original LP from the solution after postsolve
+Using primal simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+      37274     4.2582051796e+08 Pr: 0(0); Du: 2(3.1889e-06) 11.5s
+      37274     4.2582051796e+08 Pr: 0(0); Du: 2(3.1889e-06) 11.5s
+Using primal simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+      37274     4.2582051796e+08 Pr: 0(0); Du: 38(7.5444e-06) 11.6s
+      37274     4.2582051796e+08 Pr: 0(0); Du: 38(7.5444e-06) 11.7s
+
+Model status        : Optimal
+Simplex   iterations: 37274
+Objective value     :  4.2582051796e+08
+P-D objective error :  3.0794715807e-15
+HiGHS run time      :         11.69
+--- Reading solution for model MESSAGE_LP
+--- Executing after solve: elapsed 0:01:10.151
+--- MESSAGE_run.gms(4786) 442 Mb
+--- GDX File (execute_unload) /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/output/MsgOutput_MESSAGEix-Pakistan_1__DEEP_10__v1.gdx
+--- MESSAGE_run.gms(4788) 442 Mb
+    +++ End of MESSAGEix (stand-alone) run - have a nice day! +++
+*** Status: Normal completion
+--- Job MESSAGE_run.gms Stop 12/07/26 19:51:15 elapsed 0:01:11.293
+--- Warning: The GAMS version [54.7.0] differs from the API version [24.8.3].
+--- Warning: The GAMS version [54.7.0] differs from the API version [24.8.3].
+2026-12-07 19:51:22,703 ERROR at.ac.iiasa.ixmp.objects.Scenario:1691 - variable 'I' not found in gdx!
+2026-12-07 19:51:22,704 ERROR at.ac.iiasa.ixmp.objects.Scenario:1691 - variable 'C' not found in gdx!
+DONE DEEP_10
+Warning: message_data is not installed or cannot be imported; see the documentation via --help
+—.util._logging.setup  Log to /Users/rameenmuhammadiqbal/Library/Logs/message-ix-models/2026-12-07T095129-0500
+2026-12-07 19:51:47,007  INFO at.ac.iiasa.ixmp.Platform:165 - Welcome to the IX modeling platform!
+2026-12-07 19:51:47,009  INFO at.ac.iiasa.ixmp.Platform:166 -  connected to database 'jdbc:hsqldb:file:/Users/rameenmuhammadiqbal/.local/share/ixmp/localdb/default' (user: ixmp)...
+MESSAGEix-Pakistan 1 / DEEP_10 v1
+nodes_csv: /Users/rameenmuhammadiqbal/Documents/WIT-WORK/NEST-Pakistan/NEST_IRB/reports/DEEP_10/results_nodes.csv
+—.project.nest_pakistan.report.pdf.close  wrote /Users/rameenmuhammadiqbal/Documents/WIT-WORK/NEST-Pakistan/NEST_IRB/reports/DEEP_10/report_DEEP_10_water-energy-for-water.pdf (21 pages)
+regions_csv: /Users/rameenmuhammadiqbal/Documents/WIT-WORK/NEST-Pakistan/NEST_IRB/reports/DEEP_10/results_regions.csv
+pdf: /Users/rameenmuhammadiqbal/Documents/WIT-WORK/NEST-Pakistan/NEST_IRB/reports/DEEP_10/report_DEEP_10_water-energy-for-water.pdf
+2026-12-07 19:52:33,457  INFO at.ac.iiasa.ixmp.Platform:165 - Welcome to the IX modeling platform!
+2026-12-07 19:52:33,458  INFO at.ac.iiasa.ixmp.Platform:166 -  connected to database 'jdbc:hsqldb:file:/Users/rameenmuhammadiqbal/.local/share/ixmp/localdb/default' (user: ixmp)...
+mean coefficient before/after (changed rows):
+                       before     after
+tech                                   
+extract_groundwater  0.000045  0.000064
+extract_gw_fossil    0.000223  0.000243
+--- Warning: The GAMS version [54.7.0] differs from the API version [24.8.3].
+--- Job MESSAGE_run.gms Start 12/07/26 19:52:54 54.7.0 8b4e16d1 DAX-DAC arm 64bit/macOS
+--- Applying:
+    /Library/Frameworks/GAMS.framework/Versions/54/Resources/gmsprmun.txt
+    /Library/Frameworks/GAMS.framework/Versions/54/Resources/gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    LP HIGHS
+    MIP SCIP
+    RMIP HIGHS
+    NLP IPOPT
+    MCP MILES
+    MPEC NLPEC
+    RMPEC NLPEC
+    CNS IPOPT
+    DNLP IPOPT
+    RMINLP IPOPT
+    MINLP SHOT
+    QCP IPOPT
+    MIQCP SHOT
+    RMIQCP IPOPT
+    EMP RESHOP
+    Input /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/MESSAGE_run.gms
+    ScrDir /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/225a/
+    SysDir /Library/Frameworks/GAMS.framework/Versions/54/Resources/
+    LogOption 4
+    LogFile /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/MESSAGE_run.log
+    AppendLog 1
+    --in /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__DEEP_25__v1.gdx
+    --out /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/output/MsgOutput_MESSAGEix-Pakistan_1__DEEP_25__v1.gdx
+    --iter /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/output/MsgIterationReport_MESSAGEix-Pakistan_1__DEEP_25__v1.gdx
+    --SLACK_RELATION_BOUND_LO ""
+Licensee: Rameen Muhammad Iqbal                          G261201+0003Cc-GEN
+          28100289@lums.edu.pk                                    FLP005424
+          225a/gamslice.dat
+          4f7f6e92-2c7c-463e
+          node:27196205 mem:8 cores:8 ipport:51008 v:2                     
+          Time-limited free personal license
+          The time-limited license stops working on : Dec 26, 2027
+System information: 8 physical cores and 8 Gb physical memory detected
+GAMS 54.7.0   Copyright (C) 1987-2026 GAMS Development. All rights reserved
+--- Starting compilation
+--- MESSAGE_run.gms(3) 2 Mb
+--- > copyright.gms(29) 2 Mb
+--- MESSAGE_run.gms(30) 2 Mb
+--- > model_setup.gms(66) 2 Mb
+--- >> auxiliary_settings.gms(37) 2 Mb
+--- > model_setup.gms(69) 2 Mb
+--- >> version.gms(23) 2 Mb
+--- > model_setup.gms(70) 2 Mb
+--- >> version_check.gms(7) 2 Mb
+--- GDXin=/Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__DEEP_25__v1.gdx
+--- GDX File ($gdxIn) /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__DEEP_25__v1.gdx
+--- >> version_check.gms(24) 3 Mb
+--- > model_setup.gms(73) 3 Mb
+--- >> sets_maps_def.gms(511) 3 Mb
+--- > model_setup.gms(74) 3 Mb
+--- >> parameter_def.gms(907) 3 Mb
+--- > model_setup.gms(77) 3 Mb
+--- >> data_load.gms(9) 3 Mb
+--- GDXin=/Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__DEEP_25__v1.gdx
+--- GDX File ($gdxIn) /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__DEEP_25__v1.gdx
+--- >> data_load.gms(126) 17 Mb
+--- >>> period_parameter_assignment.gms(118) 17 Mb
+--- >> data_load.gms(269) 17 Mb
+--- > model_setup.gms(80) 17 Mb
+--- >> scaling_investment_costs.gms(182) 17 Mb
+--- > model_setup.gms(86) 17 Mb
+--- >> model_core.gms(2339) 17 Mb
+--- > model_setup.gms(86) 17 Mb
+--- MESSAGE_run.gms(36) 17 Mb
+--- > model_solve.gms(109) 17 Mb
+--- >> aux_computation_time.gms(14) 17 Mb
+--- > model_solve.gms(175) 17 Mb
+--- MESSAGE_run.gms(43) 17 Mb
+--- > reporting.gms(26) 17 Mb
+--- MESSAGE_run.gms(52) 17 Mb
+--- Starting execution: elapsed 0:00:00.068
+--- MESSAGE_run.gms(1644) 17 Mb
+    +++ Importing data from '/Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__DEEP_25__v1.gdx'... +++
+--- MESSAGE_run.gms(1669) 17 Mb
+--- GDXin=/Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__DEEP_25__v1.gdx
+--- MESSAGE_run.gms(1669) 140 Mb
+--- GDX File (execute_load) /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__DEEP_25__v1.gdx
+--- MESSAGE_run.gms(4570) 199 Mb
+    +++ Solve the perfect-foresight version of MESSAGEix +++
+--- Generating LP model MESSAGE_LP
+--- MESSAGE_run.gms(4588) 442 Mb
+---   673,125 rows  666,861 columns  1,833,498 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 1.326E-05, 2.504E+05] - Zero values observed as well
+--- Bound     [min, max] : [        NA,        NA] - Zero values observed as well
+--- Matrix    [min, max] : [ 1.893E-07, 1.000E+06]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:56.893
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           DAC arm 64bit/macOS    
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Apple Accelerate 
+ERROR:   Options file not found
+Options file /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/highs.opt could not be opened for reading
+Options set:
+  time_limit           = 1e+06
+  simplex_iteration_limit = 100000000
+  log_to_console       = false
+  mip_rel_gap          = 0
+  mip_abs_gap          = 0
+  ipm_iteration_limit  = 100000000
+  pdlp_iteration_limit = 100000000
+  pdlp_cupdlpc_restart_method = 0
+
+LP has 673106 rows; 666860 cols; 1833191 nonzeros
+Coefficient ranges:
+  Matrix  [2e-07, 1e+06]
+  Cost    [3e-02, 1e-01]
+  Bound   [0e+00, 0e+00]
+  RHS     [1e-05, 3e+05]
+WARNING: Problem has some excessively small row bounds
+Presolving model
+126294 rows, 153184 cols, 851557 nonzeros 0s
+107381 rows, 124872 cols, 709643 nonzeros 0s
+Dependent equations search running on 2514 equations with time limit of 1000.00s
+Dependent equations search removed 0 rows and 0 nonzeros in 0.00s (limit = 1000.00s)
+104152 rows, 119109 cols, 604492 nonzeros 1s
+Presolve reductions: rows 104152(-568954); columns 119109(-547751); nonzeros 604492(-1228699) 
+Solving the presolved LP
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0    -3.4707940434e+01 Ph1: 236(46918.5); Du: 170(34.7079) 1.3s
+      16869     2.1843611645e+04 Pr: 2302(1.58889e+06); Du: 0(4.79281e-06) 6.5s
+      35034     4.2582241073e+08 Pr: 315(4.05339); Du: 0(4.7456e-06) 11.5s
+      37295     4.2582053244e+08 Pr: 0(0); Du: 21(5.16416e-06) 11.7s
+      37295     4.2582053244e+08 Pr: 0(0); Du: 21(5.16416e-06) 11.7s
+Using primal simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+      37295     4.2582053244e+08 Pr: 0(0); Du: 26(6.65676e-06) 11.8s
+      37295     4.2582053244e+08 Pr: 0(0); Du: 26(6.65676e-06) 11.8s
+
+Performed postsolve
+Solving the original LP from the solution after postsolve
+Using primal simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+      37295     4.2582053244e+08 Pr: 0(0); Du: 6(2.95621e-06) 12.2s
+      37295     4.2582053244e+08 Pr: 0(0); Du: 6(2.95621e-06) 12.2s
+Using primal simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+      37295     4.2582053244e+08 Pr: 0(0); Du: 34(6.88913e-06) 12.4s
+      37295     4.2582053244e+08 Pr: 0(0); Du: 34(6.88913e-06) 12.4s
+
+Model status        : Optimal
+Simplex   iterations: 37295
+Objective value     :  4.2582053244e+08
+P-D objective error :  1.6097237260e-15
+HiGHS run time      :         12.44
+--- Reading solution for model MESSAGE_LP
+--- Executing after solve: elapsed 0:01:10.321
+--- MESSAGE_run.gms(4786) 442 Mb
+--- GDX File (execute_unload) /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/output/MsgOutput_MESSAGEix-Pakistan_1__DEEP_25__v1.gdx
+--- MESSAGE_run.gms(4788) 442 Mb
+    +++ End of MESSAGEix (stand-alone) run - have a nice day! +++
+*** Status: Normal completion
+--- Job MESSAGE_run.gms Stop 12/07/26 19:54:06 elapsed 0:01:11.473
+--- Warning: The GAMS version [54.7.0] differs from the API version [24.8.3].
+--- Warning: The GAMS version [54.7.0] differs from the API version [24.8.3].
+2026-12-07 19:54:13,566 ERROR at.ac.iiasa.ixmp.objects.Scenario:1691 - variable 'I' not found in gdx!
+2026-12-07 19:54:13,568 ERROR at.ac.iiasa.ixmp.objects.Scenario:1691 - variable 'C' not found in gdx!
+DONE DEEP_25
+Warning: message_data is not installed or cannot be imported; see the documentation via --help
+—.util._logging.setup  Log to /Users/rameenmuhammadiqbal/Library/Logs/message-ix-models/2026-12-07T095420-0500
+2026-12-07 19:54:37,912  INFO at.ac.iiasa.ixmp.Platform:165 - Welcome to the IX modeling platform!
+2026-12-07 19:54:37,913  INFO at.ac.iiasa.ixmp.Platform:166 -  connected to database 'jdbc:hsqldb:file:/Users/rameenmuhammadiqbal/.local/share/ixmp/localdb/default' (user: ixmp)...
+MESSAGEix-Pakistan 1 / DEEP_25 v1
+nodes_csv: /Users/rameenmuhammadiqbal/Documents/WIT-WORK/NEST-Pakistan/NEST_IRB/reports/DEEP_25/results_nodes.csv
+—.project.nest_pakistan.report.pdf.close  wrote /Users/rameenmuhammadiqbal/Documents/WIT-WORK/NEST-Pakistan/NEST_IRB/reports/DEEP_25/report_DEEP_25_water-energy-for-water.pdf (21 pages)
+regions_csv: /Users/rameenmuhammadiqbal/Documents/WIT-WORK/NEST-Pakistan/NEST_IRB/reports/DEEP_25/results_regions.csv
+pdf: /Users/rameenmuhammadiqbal/Documents/WIT-WORK/NEST-Pakistan/NEST_IRB/reports/DEEP_25/report_DEEP_25_water-energy-for-water.pdf
+2026-12-07 19:55:23,954  INFO at.ac.iiasa.ixmp.Platform:165 - Welcome to the IX modeling platform!
+2026-12-07 19:55:23,955  INFO at.ac.iiasa.ixmp.Platform:166 -  connected to database 'jdbc:hsqldb:file:/Users/rameenmuhammadiqbal/.local/share/ixmp/localdb/default' (user: ixmp)...
+mean coefficient before/after (changed rows):
+                                 before     after
+tech                                             
+extract_groundwater            0.000045  0.000020
+extract_gw_fossil              0.000223  0.000079
+irrigation_gw_diversion        0.000044  0.000014
+smart_irrigation_gw_diversion  0.000044  0.000014
+--- Warning: The GAMS version [54.7.0] differs from the API version [24.8.3].
+--- Job MESSAGE_run.gms Start 12/07/26 19:55:45 54.7.0 8b4e16d1 DAX-DAC arm 64bit/macOS
+--- Applying:
+    /Library/Frameworks/GAMS.framework/Versions/54/Resources/gmsprmun.txt
+    /Library/Frameworks/GAMS.framework/Versions/54/Resources/gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    LP HIGHS
+    MIP SCIP
+    RMIP HIGHS
+    NLP IPOPT
+    MCP MILES
+    MPEC NLPEC
+    RMPEC NLPEC
+    CNS IPOPT
+    DNLP IPOPT
+    RMINLP IPOPT
+    MINLP SHOT
+    QCP IPOPT
+    MIQCP SHOT
+    RMIQCP IPOPT
+    EMP RESHOP
+    Input /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/MESSAGE_run.gms
+    ScrDir /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/225a/
+    SysDir /Library/Frameworks/GAMS.framework/Versions/54/Resources/
+    LogOption 4
+    LogFile /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/MESSAGE_run.log
+    AppendLog 1
+    --in /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_90_DEEP_25__v1.gdx
+    --out /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/output/MsgOutput_MESSAGEix-Pakistan_1__OFF_90_DEEP_25__v1.gdx
+    --iter /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/output/MsgIterationReport_MESSAGEix-Pakistan_1__OFF_90_DEEP_25__v1.gdx
+    --SLACK_RELATION_BOUND_LO ""
+Licensee: Rameen Muhammad Iqbal                          G261201+0003Cc-GEN
+          28100289@lums.edu.pk                                    FLP005424
+          225a/gamslice.dat
+          4f7f6e92-2c7c-463e
+          node:27196205 mem:8 cores:8 ipport:51035 v:2                     
+          Time-limited free personal license
+          The time-limited license stops working on : Dec 26, 2027
+System information: 8 physical cores and 8 Gb physical memory detected
+GAMS 54.7.0   Copyright (C) 1987-2026 GAMS Development. All rights reserved
+--- Starting compilation
+--- MESSAGE_run.gms(3) 2 Mb
+--- > copyright.gms(29) 2 Mb
+--- MESSAGE_run.gms(30) 2 Mb
+--- > model_setup.gms(66) 2 Mb
+--- >> auxiliary_settings.gms(37) 2 Mb
+--- > model_setup.gms(69) 2 Mb
+--- >> version.gms(23) 2 Mb
+--- > model_setup.gms(70) 2 Mb
+--- >> version_check.gms(7) 2 Mb
+--- GDXin=/Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_90_DEEP_25__v1.gdx
+--- GDX File ($gdxIn) /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_90_DEEP_25__v1.gdx
+--- >> version_check.gms(24) 3 Mb
+--- > model_setup.gms(73) 3 Mb
+--- >> sets_maps_def.gms(511) 3 Mb
+--- > model_setup.gms(74) 3 Mb
+--- >> parameter_def.gms(907) 3 Mb
+--- > model_setup.gms(77) 3 Mb
+--- >> data_load.gms(9) 3 Mb
+--- GDXin=/Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_90_DEEP_25__v1.gdx
+--- GDX File ($gdxIn) /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_90_DEEP_25__v1.gdx
+--- >> data_load.gms(126) 17 Mb
+--- >>> period_parameter_assignment.gms(118) 17 Mb
+--- >> data_load.gms(269) 17 Mb
+--- > model_setup.gms(80) 17 Mb
+--- >> scaling_investment_costs.gms(182) 17 Mb
+--- > model_setup.gms(86) 17 Mb
+--- >> model_core.gms(2339) 17 Mb
+--- > model_setup.gms(86) 17 Mb
+--- MESSAGE_run.gms(36) 17 Mb
+--- > model_solve.gms(109) 17 Mb
+--- >> aux_computation_time.gms(14) 17 Mb
+--- > model_solve.gms(175) 17 Mb
+--- MESSAGE_run.gms(43) 17 Mb
+--- > reporting.gms(26) 17 Mb
+--- MESSAGE_run.gms(52) 17 Mb
+--- Starting execution: elapsed 0:00:00.058
+--- MESSAGE_run.gms(1644) 17 Mb
+    +++ Importing data from '/Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_90_DEEP_25__v1.gdx'... +++
+--- MESSAGE_run.gms(1669) 17 Mb
+--- GDXin=/Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_90_DEEP_25__v1.gdx
+--- MESSAGE_run.gms(1669) 140 Mb
+--- GDX File (execute_load) /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_90_DEEP_25__v1.gdx
+--- MESSAGE_run.gms(4570) 199 Mb
+    +++ Solve the perfect-foresight version of MESSAGEix +++
+--- Generating LP model MESSAGE_LP
+--- MESSAGE_run.gms(4588) 442 Mb
+---   673,125 rows  666,861 columns  1,833,498 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 1.326E-05, 2.504E+05] - Zero values observed as well
+--- Bound     [min, max] : [        NA,        NA] - Zero values observed as well
+--- Matrix    [min, max] : [ 1.893E-07, 1.000E+06]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:56.966
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           DAC arm 64bit/macOS    
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Apple Accelerate 
+ERROR:   Options file not found
+Options file /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/highs.opt could not be opened for reading
+Options set:
+  time_limit           = 1e+06
+  simplex_iteration_limit = 100000000
+  log_to_console       = false
+  mip_rel_gap          = 0
+  mip_abs_gap          = 0
+  ipm_iteration_limit  = 100000000
+  pdlp_iteration_limit = 100000000
+  pdlp_cupdlpc_restart_method = 0
+
+LP has 673106 rows; 666860 cols; 1833191 nonzeros
+Coefficient ranges:
+  Matrix  [2e-07, 1e+06]
+  Cost    [3e-02, 1e-01]
+  Bound   [0e+00, 0e+00]
+  RHS     [1e-05, 3e+05]
+WARNING: Problem has some excessively small row bounds
+Presolving model
+126294 rows, 153184 cols, 851557 nonzeros 0s
+107381 rows, 124872 cols, 709643 nonzeros 0s
+Dependent equations search running on 2514 equations with time limit of 1000.00s
+Dependent equations search removed 0 rows and 0 nonzeros in 0.00s (limit = 1000.00s)
+104152 rows, 119109 cols, 604492 nonzeros 1s
+Presolve reductions: rows 104152(-568954); columns 119109(-547751); nonzeros 604492(-1228699) 
+Solving the presolved LP
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0    -3.4707940434e+01 Ph1: 236(46918.5); Du: 170(34.7079) 1.3s
+      30620     4.2582118198e+08 Pr: 608(165.603); Du: 0(4.18773e-06) 6.4s
+      35600     4.2581931320e+08 Pr: 0(0); Du: 42(1.24651e-05) 6.7s
+      35600     4.2581931320e+08 Pr: 0(0); Du: 42(1.24651e-05) 6.7s
+Using primal simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+      35600     4.2581931320e+08 Pr: 0(0); Du: 45(1.55766e-05) 6.7s
+      35602     4.2581931320e+08 Pr: 0(0); Du: 42(1.44994e-05) 6.8s
+WARNING: Running postsolve on non-optimal solution of reduced LP
+
+WARNING: Model status changed from "Unknown" to "Optimal"
+
+Performed postsolve
+Solving the original LP from the solution after postsolve
+Using primal simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+      35602     4.2581931320e+08 Pr: 0(0); Du: 10(5.67186e-06) 7.2s
+      35602     4.2581931320e+08 Pr: 0(0); Du: 10(5.67186e-06) 7.2s
+Using primal simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+      35602     4.2581931320e+08 Pr: 0(0); Du: 49(1.21721e-05) 7.3s
+      35602     4.2581931320e+08 Pr: 0(0); Du: 49(1.21721e-05) 7.4s
+
+Model status        : Optimal
+Simplex   iterations: 35602
+Objective value     :  4.2581931320e+08
+P-D objective error :  4.6192204400e-15
+HiGHS run time      :          7.40
+--- Reading solution for model MESSAGE_LP
+--- Executing after solve: elapsed 0:01:05.398
+--- MESSAGE_run.gms(4786) 442 Mb
+--- GDX File (execute_unload) /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/output/MsgOutput_MESSAGEix-Pakistan_1__OFF_90_DEEP_25__v1.gdx
+--- MESSAGE_run.gms(4788) 442 Mb
+    +++ End of MESSAGEix (stand-alone) run - have a nice day! +++
+*** Status: Normal completion
+--- Job MESSAGE_run.gms Stop 12/07/26 19:56:52 elapsed 0:01:06.543
+--- Warning: The GAMS version [54.7.0] differs from the API version [24.8.3].
+--- Warning: The GAMS version [54.7.0] differs from the API version [24.8.3].
+2026-12-07 19:56:59,324 ERROR at.ac.iiasa.ixmp.objects.Scenario:1691 - variable 'I' not found in gdx!
+2026-12-07 19:56:59,325 ERROR at.ac.iiasa.ixmp.objects.Scenario:1691 - variable 'C' not found in gdx!
+DONE OFF_90_DEEP_25
+Warning: message_data is not installed or cannot be imported; see the documentation via --help
+—.util._logging.setup  Log to /Users/rameenmuhammadiqbal/Library/Logs/message-ix-models/2026-12-07T095706-0500
+2026-12-07 19:57:23,090  INFO at.ac.iiasa.ixmp.Platform:165 - Welcome to the IX modeling platform!
+2026-12-07 19:57:23,091  INFO at.ac.iiasa.ixmp.Platform:166 -  connected to database 'jdbc:hsqldb:file:/Users/rameenmuhammadiqbal/.local/share/ixmp/localdb/default' (user: ixmp)...
+MESSAGEix-Pakistan 1 / OFF_90_DEEP_25 v1
+nodes_csv: /Users/rameenmuhammadiqbal/Documents/WIT-WORK/NEST-Pakistan/NEST_IRB/reports/OFF_90_DEEP_25/results_nodes.csv
+regions_csv: /Users/rameenmuhammadiqbal/Documents/WIT-WORK/NEST-Pakistan/NEST_IRB/reports/OFF_90_DEEP_25/results_regions.csv
+pdf: /Users/rameenmuhammadiqbal/Documents/WIT-WORK/NEST-Pakistan/NEST_IRB/reports/OFF_90_DEEP_25/report_OFF_90_DEEP_25_water-energy-for-water.pdf
+—.project.nest_pakistan.report.pdf.close  wrote /Users/rameenmuhammadiqbal/Documents/WIT-WORK/NEST-Pakistan/NEST_IRB/reports/OFF_90_DEEP_25/report_OFF_90_DEEP_25_water-energy-for-water.pdf (21 pages)
+2026-12-07 19:58:08,493  INFO at.ac.iiasa.ixmp.Platform:165 - Welcome to the IX modeling platform!
+2026-12-07 19:58:08,494  INFO at.ac.iiasa.ixmp.Platform:166 -  connected to database 'jdbc:hsqldb:file:/Users/rameenmuhammadiqbal/.local/share/ixmp/localdb/default' (user: ixmp)...
+mean coefficient before/after (changed rows):
+                                 before     after
+tech                                             
+extract_groundwater            0.000045  0.000015
+extract_gw_fossil              0.000223  0.000074
+irrigation_gw_diversion        0.000044  0.000014
+smart_irrigation_gw_diversion  0.000044  0.000014
+--- Warning: The GAMS version [54.7.0] differs from the API version [24.8.3].
+--- Job MESSAGE_run.gms Start 12/07/26 19:58:28 54.7.0 8b4e16d1 DAX-DAC arm 64bit/macOS
+--- Applying:
+    /Library/Frameworks/GAMS.framework/Versions/54/Resources/gmsprmun.txt
+    /Library/Frameworks/GAMS.framework/Versions/54/Resources/gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    LP HIGHS
+    MIP SCIP
+    RMIP HIGHS
+    NLP IPOPT
+    MCP MILES
+    MPEC NLPEC
+    RMPEC NLPEC
+    CNS IPOPT
+    DNLP IPOPT
+    RMINLP IPOPT
+    MINLP SHOT
+    QCP IPOPT
+    MIQCP SHOT
+    RMIQCP IPOPT
+    EMP RESHOP
+    Input /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/MESSAGE_run.gms
+    ScrDir /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/225a/
+    SysDir /Library/Frameworks/GAMS.framework/Versions/54/Resources/
+    LogOption 4
+    LogFile /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/MESSAGE_run.log
+    AppendLog 1
+    --in /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_90_R70__v1.gdx
+    --out /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/output/MsgOutput_MESSAGEix-Pakistan_1__OFF_90_R70__v1.gdx
+    --iter /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/output/MsgIterationReport_MESSAGEix-Pakistan_1__OFF_90_R70__v1.gdx
+    --SLACK_RELATION_BOUND_LO ""
+Licensee: Rameen Muhammad Iqbal                          G261201+0003Cc-GEN
+          28100289@lums.edu.pk                                    FLP005424
+          225a/gamslice.dat
+          4f7f6e92-2c7c-463e
+          node:27196205 mem:8 cores:8 ipport:51065 v:2                     
+          Time-limited free personal license
+          The time-limited license stops working on : Dec 26, 2027
+System information: 8 physical cores and 8 Gb physical memory detected
+GAMS 54.7.0   Copyright (C) 1987-2026 GAMS Development. All rights reserved
+--- Starting compilation
+--- MESSAGE_run.gms(3) 2 Mb
+--- > copyright.gms(29) 2 Mb
+--- MESSAGE_run.gms(30) 2 Mb
+--- > model_setup.gms(66) 2 Mb
+--- >> auxiliary_settings.gms(37) 2 Mb
+--- > model_setup.gms(69) 2 Mb
+--- >> version.gms(23) 2 Mb
+--- > model_setup.gms(70) 2 Mb
+--- >> version_check.gms(7) 2 Mb
+--- GDXin=/Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_90_R70__v1.gdx
+--- GDX File ($gdxIn) /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_90_R70__v1.gdx
+--- >> version_check.gms(24) 3 Mb
+--- > model_setup.gms(73) 3 Mb
+--- >> sets_maps_def.gms(511) 3 Mb
+--- > model_setup.gms(74) 3 Mb
+--- >> parameter_def.gms(907) 3 Mb
+--- > model_setup.gms(77) 3 Mb
+--- >> data_load.gms(9) 3 Mb
+--- GDXin=/Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_90_R70__v1.gdx
+--- GDX File ($gdxIn) /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_90_R70__v1.gdx
+--- >> data_load.gms(126) 17 Mb
+--- >>> period_parameter_assignment.gms(118) 17 Mb
+--- >> data_load.gms(269) 17 Mb
+--- > model_setup.gms(80) 17 Mb
+--- >> scaling_investment_costs.gms(182) 17 Mb
+--- > model_setup.gms(86) 17 Mb
+--- >> model_core.gms(2339) 17 Mb
+--- > model_setup.gms(86) 17 Mb
+--- MESSAGE_run.gms(36) 17 Mb
+--- > model_solve.gms(109) 17 Mb
+--- >> aux_computation_time.gms(14) 17 Mb
+--- > model_solve.gms(175) 17 Mb
+--- MESSAGE_run.gms(43) 17 Mb
+--- > reporting.gms(26) 17 Mb
+--- MESSAGE_run.gms(52) 17 Mb
+--- Starting execution: elapsed 0:00:00.044
+--- MESSAGE_run.gms(1644) 17 Mb
+    +++ Importing data from '/Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_90_R70__v1.gdx'... +++
+--- MESSAGE_run.gms(1669) 17 Mb
+--- GDXin=/Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_90_R70__v1.gdx
+--- MESSAGE_run.gms(1669) 140 Mb
+--- GDX File (execute_load) /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_90_R70__v1.gdx
+--- MESSAGE_run.gms(4570) 199 Mb
+    +++ Solve the perfect-foresight version of MESSAGEix +++
+--- Generating LP model MESSAGE_LP
+--- MESSAGE_run.gms(4588) 442 Mb
+---   673,125 rows  666,861 columns  1,833,498 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 1.326E-05, 2.504E+05] - Zero values observed as well
+--- Bound     [min, max] : [        NA,        NA] - Zero values observed as well
+--- Matrix    [min, max] : [ 1.767E-07, 1.000E+06]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:56.910
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           DAC arm 64bit/macOS    
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Apple Accelerate 
+ERROR:   Options file not found
+Options file /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/highs.opt could not be opened for reading
+Options set:
+  time_limit           = 1e+06
+  simplex_iteration_limit = 100000000
+  log_to_console       = false
+  mip_rel_gap          = 0
+  mip_abs_gap          = 0
+  ipm_iteration_limit  = 100000000
+  pdlp_iteration_limit = 100000000
+  pdlp_cupdlpc_restart_method = 0
+
+LP has 673106 rows; 666860 cols; 1833191 nonzeros
+Coefficient ranges:
+  Matrix  [2e-07, 1e+06]
+  Cost    [3e-02, 1e-01]
+  Bound   [0e+00, 0e+00]
+  RHS     [1e-05, 3e+05]
+WARNING: Problem has some excessively small row bounds
+Presolving model
+126262 rows, 153148 cols, 851493 nonzeros 0s
+107378 rows, 124869 cols, 709637 nonzeros 0s
+Dependent equations search running on 2514 equations with time limit of 1000.00s
+Dependent equations search removed 0 rows and 0 nonzeros in 0.00s (limit = 1000.00s)
+104157 rows, 119114 cols, 604502 nonzeros 1s
+Presolve reductions: rows 104157(-568949); columns 119114(-547746); nonzeros 604502(-1228689) 
+Solving the presolved LP
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0    -3.4707948646e+01 Ph1: 236(46918.5); Du: 170(34.7079) 1.3s
+      27705     4.0245674926e+08 Pr: 820(417.506); Du: 0(4.15187e-06) 6.3s
+      34915     4.2581932512e+08 Pr: 0(0); Du: 24(7.39454e-06) 6.9s
+      34915     4.2581932512e+08 Pr: 0(0); Du: 24(7.39454e-06) 6.9s
+Using primal simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+      34915     4.2581932512e+08 Pr: 0(0); Du: 40(1.21045e-05) 6.9s
+      34916     4.2581932512e+08 Pr: 0(0); Du: 38(1.12849e-05) 6.9s
+
+Performed postsolve
+Solving the original LP from the solution after postsolve
+Using primal simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+      34916     4.2581932512e+08 Pr: 0(0); Du: 13(3.08785e-06) 7.3s
+      34916     4.2581932512e+08 Pr: 0(0); Du: 13(3.08785e-06) 7.3s
+Using primal simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+      34916     4.2581932512e+08 Pr: 0(0); Du: 26(6.82239e-06) 7.5s
+      34916     4.2581932512e+08 Pr: 0(0); Du: 26(6.82239e-06) 7.5s
+
+Model status        : Optimal
+Simplex   iterations: 34916
+Objective value     :  4.2581932512e+08
+P-D objective error :  2.3236077926e-14
+HiGHS run time      :          7.52
+--- Reading solution for model MESSAGE_LP
+--- Executing after solve: elapsed 0:01:05.383
+--- MESSAGE_run.gms(4786) 442 Mb
+--- GDX File (execute_unload) /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/output/MsgOutput_MESSAGEix-Pakistan_1__OFF_90_R70__v1.gdx
+--- MESSAGE_run.gms(4788) 442 Mb
+    +++ End of MESSAGEix (stand-alone) run - have a nice day! +++
+*** Status: Normal completion
+--- Job MESSAGE_run.gms Stop 12/07/26 19:59:34 elapsed 0:01:06.505
+--- Warning: The GAMS version [54.7.0] differs from the API version [24.8.3].
+--- Warning: The GAMS version [54.7.0] differs from the API version [24.8.3].
+2026-12-07 19:59:43,663 ERROR at.ac.iiasa.ixmp.objects.Scenario:1691 - variable 'I' not found in gdx!
+2026-12-07 19:59:43,664 ERROR at.ac.iiasa.ixmp.objects.Scenario:1691 - variable 'C' not found in gdx!
+DONE OFF_90_R70
+Warning: message_data is not installed or cannot be imported; see the documentation via --help
+—.util._logging.setup  Log to /Users/rameenmuhammadiqbal/Library/Logs/message-ix-models/2026-12-07T095950-0500
+2026-12-07 20:00:08,017  INFO at.ac.iiasa.ixmp.Platform:165 - Welcome to the IX modeling platform!
+2026-12-07 20:00:08,018  INFO at.ac.iiasa.ixmp.Platform:166 -  connected to database 'jdbc:hsqldb:file:/Users/rameenmuhammadiqbal/.local/share/ixmp/localdb/default' (user: ixmp)...
+MESSAGEix-Pakistan 1 / OFF_90_R70 v1
+nodes_csv: /Users/rameenmuhammadiqbal/Documents/WIT-WORK/NEST-Pakistan/NEST_IRB/reports/OFF_90_R70/results_nodes.csv
+—.project.nest_pakistan.report.pdf.close  wrote /Users/rameenmuhammadiqbal/Documents/WIT-WORK/NEST-Pakistan/NEST_IRB/reports/OFF_90_R70/report_OFF_90_R70_water-energy-for-water.pdf (21 pages)
+regions_csv: /Users/rameenmuhammadiqbal/Documents/WIT-WORK/NEST-Pakistan/NEST_IRB/reports/OFF_90_R70/results_regions.csv
+pdf: /Users/rameenmuhammadiqbal/Documents/WIT-WORK/NEST-Pakistan/NEST_IRB/reports/OFF_90_R70/report_OFF_90_R70_water-energy-for-water.pdf
+2026-12-07 20:00:54,569  INFO at.ac.iiasa.ixmp.Platform:165 - Welcome to the IX modeling platform!
+2026-12-07 20:00:54,570  INFO at.ac.iiasa.ixmp.Platform:166 -  connected to database 'jdbc:hsqldb:file:/Users/rameenmuhammadiqbal/.local/share/ixmp/localdb/default' (user: ixmp)...
+mean coefficient before/after (changed rows):
+                                 before     after
+tech                                             
+extract_groundwater            0.000045  0.000015
+extract_gw_fossil              0.000223  0.000074
+irrigation_gw_diversion        0.000044  0.000014
+smart_irrigation_gw_diversion  0.000044  0.000014
+cap extract_gw_fossil rows: 52
+--- Warning: The GAMS version [54.7.0] differs from the API version [24.8.3].
+--- Job MESSAGE_run.gms Start 12/07/26 20:01:14 54.7.0 8b4e16d1 DAX-DAC arm 64bit/macOS
+--- Applying:
+    /Library/Frameworks/GAMS.framework/Versions/54/Resources/gmsprmun.txt
+    /Library/Frameworks/GAMS.framework/Versions/54/Resources/gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    LP HIGHS
+    MIP SCIP
+    RMIP HIGHS
+    NLP IPOPT
+    MCP MILES
+    MPEC NLPEC
+    RMPEC NLPEC
+    CNS IPOPT
+    DNLP IPOPT
+    RMINLP IPOPT
+    MINLP SHOT
+    QCP IPOPT
+    MIQCP SHOT
+    RMIQCP IPOPT
+    EMP RESHOP
+    Input /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/MESSAGE_run.gms
+    ScrDir /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/225a/
+    SysDir /Library/Frameworks/GAMS.framework/Versions/54/Resources/
+    LogOption 4
+    LogFile /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/MESSAGE_run.log
+    AppendLog 1
+    --in /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_90_CAP_F0_R70__v1.gdx
+    --out /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/output/MsgOutput_MESSAGEix-Pakistan_1__OFF_90_CAP_F0_R70__v1.gdx
+    --iter /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/output/MsgIterationReport_MESSAGEix-Pakistan_1__OFF_90_CAP_F0_R70__v1.gdx
+    --SLACK_RELATION_BOUND_LO ""
+Licensee: Rameen Muhammad Iqbal                          G261201+0003Cc-GEN
+          28100289@lums.edu.pk                                    FLP005424
+          225a/gamslice.dat
+          4f7f6e92-2c7c-463e
+          node:27196205 mem:8 cores:8 ipport:51095 v:2                     
+          Time-limited free personal license
+          The time-limited license stops working on : Dec 26, 2027
+System information: 8 physical cores and 8 Gb physical memory detected
+GAMS 54.7.0   Copyright (C) 1987-2026 GAMS Development. All rights reserved
+--- Starting compilation
+--- MESSAGE_run.gms(3) 2 Mb
+--- > copyright.gms(29) 2 Mb
+--- MESSAGE_run.gms(30) 2 Mb
+--- > model_setup.gms(66) 2 Mb
+--- >> auxiliary_settings.gms(37) 2 Mb
+--- > model_setup.gms(69) 2 Mb
+--- >> version.gms(23) 2 Mb
+--- > model_setup.gms(70) 2 Mb
+--- >> version_check.gms(7) 2 Mb
+--- GDXin=/Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_90_CAP_F0_R70__v1.gdx
+--- GDX File ($gdxIn) /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_90_CAP_F0_R70__v1.gdx
+--- >> version_check.gms(24) 3 Mb
+--- > model_setup.gms(73) 3 Mb
+--- >> sets_maps_def.gms(511) 3 Mb
+--- > model_setup.gms(74) 3 Mb
+--- >> parameter_def.gms(907) 3 Mb
+--- > model_setup.gms(77) 3 Mb
+--- >> data_load.gms(9) 3 Mb
+--- GDXin=/Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_90_CAP_F0_R70__v1.gdx
+--- GDX File ($gdxIn) /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_90_CAP_F0_R70__v1.gdx
+--- >> data_load.gms(126) 17 Mb
+--- >>> period_parameter_assignment.gms(118) 17 Mb
+--- >> data_load.gms(269) 17 Mb
+--- > model_setup.gms(80) 17 Mb
+--- >> scaling_investment_costs.gms(182) 17 Mb
+--- > model_setup.gms(86) 17 Mb
+--- >> model_core.gms(2339) 17 Mb
+--- > model_setup.gms(86) 17 Mb
+--- MESSAGE_run.gms(36) 17 Mb
+--- > model_solve.gms(109) 17 Mb
+--- >> aux_computation_time.gms(14) 17 Mb
+--- > model_solve.gms(175) 17 Mb
+--- MESSAGE_run.gms(43) 17 Mb
+--- > reporting.gms(26) 17 Mb
+--- MESSAGE_run.gms(52) 17 Mb
+--- Starting execution: elapsed 0:00:00.054
+--- MESSAGE_run.gms(1644) 17 Mb
+    +++ Importing data from '/Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_90_CAP_F0_R70__v1.gdx'... +++
+--- MESSAGE_run.gms(1669) 17 Mb
+--- GDXin=/Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_90_CAP_F0_R70__v1.gdx
+--- MESSAGE_run.gms(1669) 140 Mb
+--- GDX File (execute_load) /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/data/MsgData_MESSAGEix-Pakistan_1__OFF_90_CAP_F0_R70__v1.gdx
+--- MESSAGE_run.gms(4570) 199 Mb
+    +++ Solve the perfect-foresight version of MESSAGEix +++
+--- Generating LP model MESSAGE_LP
+--- MESSAGE_run.gms(4588) 442 Mb
+---   673,161 rows  666,861 columns  1,833,534 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 1.326E-05, 2.504E+05] - Zero values observed as well
+--- Bound     [min, max] : [        NA,        NA] - Zero values observed as well
+--- Matrix    [min, max] : [ 1.767E-07, 1.000E+06]
+--- Executing HIGHS (Solvelink=2): elapsed 0:09:30.169
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           DAC arm 64bit/macOS    
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Apple Accelerate 
+ERROR:   Options file not found
+Options file /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/highs.opt could not be opened for reading
+Options set:
+  time_limit           = 1e+06
+  simplex_iteration_limit = 100000000
+  log_to_console       = false
+  mip_rel_gap          = 0
+  mip_abs_gap          = 0
+  ipm_iteration_limit  = 100000000
+  pdlp_iteration_limit = 100000000
+  pdlp_cupdlpc_restart_method = 0
+
+LP has 673142 rows; 666860 cols; 1833227 nonzeros
+Coefficient ranges:
+  Matrix  [2e-07, 1e+06]
+  Cost    [3e-02, 1e-01]
+  Bound   [0e+00, 0e+00]
+  RHS     [1e-05, 3e+05]
+WARNING: Problem has some excessively small row bounds
+Presolving model
+126226 rows, 153076 cols, 851313 nonzeros 0s
+107378 rows, 124860 cols, 709610 nonzeros 0s
+Dependent equations search running on 2518 equations with time limit of 1000.00s
+Dependent equations search removed 0 rows and 0 nonzeros in 0.00s (limit = 1000.00s)
+104232 rows, 119183 cols, 604672 nonzeros 1s
+Presolve reductions: rows 104232(-568910); columns 119183(-547677); nonzeros 604672(-1228555) 
+Solving the presolved LP
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0    -3.2789275631e+01 Ph1: 284(50301.3); Du: 195(32.7893) 1.3s
+      27628     4.2582126907e+08 Pr: 801(151.285); Du: 0(4.09181e-06) 6.4s
+      34944     4.2581932512e+08 Pr: 0(0); Du: 41(1.23127e-05) 7.0s
+      34944     4.2581932512e+08 Pr: 0(0); Du: 41(1.23127e-05) 7.0s
+Using primal simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+      34944     4.2581932512e+08 Pr: 0(0); Du: 49(1.77587e-05) 7.0s
+      34953     4.2581932512e+08 Pr: 0(0); Du: 49(1.76335e-05) 7.2s
+WARNING: Running postsolve on non-optimal solution of reduced LP
+
+WARNING: Model status changed from "Unknown" to "Optimal"
+
+Performed postsolve
+Solving the original LP from the solution after postsolve
+Using primal simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+      34953     4.2581932512e+08 Pr: 0(0); Du: 12(4.42869e-06) 7.7s
+      34953     4.2581932512e+08 Pr: 0(0); Du: 12(4.42869e-06) 7.8s
+Using primal simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+      34953     4.2581932512e+08 Pr: 0(0); Du: 32(9.0061e-06) 7.9s
+      34953     4.2581932512e+08 Pr: 0(0); Du: 32(9.0061e-06) 7.9s
+
+Model status        : Optimal
+Simplex   iterations: 34953
+Objective value     :  4.2581932512e+08
+P-D objective error :  4.8991730568e-16
+HiGHS run time      :          7.99
+--- Reading solution for model MESSAGE_LP
+--- Executing after solve: elapsed 0:09:39.182
+--- MESSAGE_run.gms(4786) 442 Mb
+--- GDX File (execute_unload) /Users/rameenmuhammadiqbal/projects/nest-clones/.venv/lib/python3.14/site-packages/message_ix/model/output/MsgOutput_MESSAGEix-Pakistan_1__OFF_90_CAP_F0_R70__v1.gdx
+--- MESSAGE_run.gms(4788) 442 Mb
+    +++ End of MESSAGEix (stand-alone) run - have a nice day! +++
+*** Status: Normal completion
+--- Job MESSAGE_run.gms Stop 12/07/26 20:10:55 elapsed 0:09:40.290
+--- Warning: The GAMS version [54.7.0] differs from the API version [24.8.3].
+--- Warning: The GAMS version [54.7.0] differs from the API version [24.8.3].
+2026-12-07 20:11:03,697 ERROR at.ac.iiasa.ixmp.objects.Scenario:1691 - variable 'I' not found in gdx!
+2026-12-07 20:11:03,697 ERROR at.ac.iiasa.ixmp.objects.Scenario:1691 - variable 'C' not found in gdx!
+DONE OFF_90_CAP_F0_R70
+Warning: message_data is not installed or cannot be imported; see the documentation via --help
+—.util._logging.setup  Log to /Users/rameenmuhammadiqbal/Library/Logs/message-ix-models/2026-12-07T101110-0500
+2026-12-07 20:11:27,647  INFO at.ac.iiasa.ixmp.Platform:165 - Welcome to the IX modeling platform!
+2026-12-07 20:11:27,648  INFO at.ac.iiasa.ixmp.Platform:166 -  connected to database 'jdbc:hsqldb:file:/Users/rameenmuhammadiqbal/.local/share/ixmp/localdb/default' (user: ixmp)...
+MESSAGEix-Pakistan 1 / OFF_90_CAP_F0_R70 v1
+nodes_csv: /Users/rameenmuhammadiqbal/Documents/WIT-WORK/NEST-Pakistan/NEST_IRB/reports/OFF_90_CAP_F0_R70/results_nodes.csv
+—.project.nest_pakistan.report.pdf.close  wrote /Users/rameenmuhammadiqbal/Documents/WIT-WORK/NEST-Pakistan/NEST_IRB/reports/OFF_90_CAP_F0_R70/report_OFF_90_CAP_F0_R70_water-energy-for-water.pdf (21 pages)
+regions_csv: /Users/rameenmuhammadiqbal/Documents/WIT-WORK/NEST-Pakistan/NEST_IRB/reports/OFF_90_CAP_F0_R70/results_regions.csv
+pdf: /Users/rameenmuhammadiqbal/Documents/WIT-WORK/NEST-Pakistan/NEST_IRB/reports/OFF_90_CAP_F0_R70/report_OFF_90_CAP_F0_R70_water-energy-for-water.pdf
+Warning: message_data is not installed or cannot be imported; see the documentation via --help
+—.util._logging.setup  Log to /Users/rameenmuhammadiqbal/Library/Logs/message-ix-models/2026-12-07T101157-0500
+2026-12-07 20:12:13,826  INFO at.ac.iiasa.ixmp.Platform:165 - Welcome to the IX modeling platform!
+2026-12-07 20:12:13,827  INFO at.ac.iiasa.ixmp.Platform:166 -  connected to database 'jdbc:hsqldb:file:/Users/rameenmuhammadiqbal/.local/share/ixmp/localdb/default' (user: ixmp)...
+MESSAGEix-Pakistan 1 / LTS_nexus_v2_rcp70 v1
+nodes_csv: /Users/rameenmuhammadiqbal/Documents/WIT-WORK/NEST-Pakistan/NEST_IRB/reports/LTS_nexus_v2_rcp70/results_nodes.csv
+—.project.nest_pakistan.report.pdf.close  wrote /Users/rameenmuhammadiqbal/Documents/WIT-WORK/NEST-Pakistan/NEST_IRB/reports/LTS_nexus_v2_rcp70/report_LTS_nexus_v2_rcp70_water-energy-for-water.pdf (35 pages)
+regions_csv: /Users/rameenmuhammadiqbal/Documents/WIT-WORK/NEST-Pakistan/NEST_IRB/reports/LTS_nexus_v2_rcp70/results_regions.csv
+pdf: /Users/rameenmuhammadiqbal/Documents/WIT-WORK/NEST-Pakistan/NEST_IRB/reports/LTS_nexus_v2_rcp70/report_LTS_nexus_v2_rcp70_water-energy-for-water.pdf

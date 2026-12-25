@@ -1,0 +1,331 @@
+parameter,node,technology,year,old,new,reason
+bound_activity_lo,R12_PAK,gas_ct,2020.0,0.08129416795113201,0.0800304402620627,lower bound above upper bound: collapsed to the upper bound
+bound_activity_lo,R12_PAK,wind_res_hist_2010,2015.0,0.00068493,0.0,lower bound above upper bound: collapsed to the upper bound
+bound_activity_lo,R12_PAK,biomass_i,2020.0,2.2977,0.4412664288378925,available capacity 0.6789 GW x capacity factor 0.65 cannot reach the lower bound
+bound_activity_lo,R12_PAK,foil_i,2020.0,0.7347,0.25771304434397363,available capacity 0.3965 GW x capacity factor 0.65 cannot reach the lower bound
+bound_activity_lo,R12_PAK,gas_i,2020.0,6.6998,0.23268042,available capacity 0.358 GW x capacity factor 0.65 cannot reach the lower bound
+bound_activity_lo,R12_PAK,gas_ct,2020.0,0.08129416795113201,0.046286400000000005,available capacity 0.1157 GW x capacity factor 0.4 cannot reach the lower bound
+bound_activity_lo,R12_PAK,hydro_hc,2020.0,3.668848344064242,1.4687024581913222,available capacity 3.835 GW x capacity factor 0.383 cannot reach the lower bound
+bound_activity_lo,R12_PAK,hydro_lc,2020.0,0.1608516559357578,0.06436711467138029,available capacity 0.1681 GW x capacity factor 0.383 cannot reach the lower bound
+bound_activity_lo,R12_PAK,ref_hil,2020.0,8.65048618801228,3.49397491806824,available capacity 3.882 GW x capacity factor 0.9 cannot reach the lower bound
+bound_activity_lo,R12_PAK,ref_lol,2020.0,7.636813811987717,2.066345051748277,available capacity 2.296 GW x capacity factor 0.9 cannot reach the lower bound
+bound_activity_lo,R12_PAK,solar_res_hist_2015,2015.0,0.024,0.009623999999999999,available capacity 0.1203 GW x capacity factor 0.08 cannot reach the lower bound
+bound_activity_lo,R12_PAK,solar_res_hist_2015,2020.0,0.024,0.009623999999999999,available capacity 0.1203 GW x capacity factor 0.08 cannot reach the lower bound
+bound_activity_lo,R12_PAK,solar_res_hist_2015,2025.0,0.024,0.009623999999999999,available capacity 0.1203 GW x capacity factor 0.08 cannot reach the lower bound
+bound_activity_lo,R12_PAK,solar_res_hist_2015,2030.0,0.024,0.009623999999999999,available capacity 0.1203 GW x capacity factor 0.08 cannot reach the lower bound
+bound_activity_lo,R12_PAK,solar_res_hist_2015,2035.0,0.024,0.009623999999999999,available capacity 0.1203 GW x capacity factor 0.08 cannot reach the lower bound
+bound_activity_lo,R12_PAK,solar_res_hist_2015,2040.0,0.024,0.009623999999999999,available capacity 0.1203 GW x capacity factor 0.08 cannot reach the lower bound
+bound_activity_lo,R12_PAK,solar_res_hist_2015,2045.0,0.024,0.0,available capacity 0 GW x capacity factor 0.08 cannot reach the lower bound
+bound_activity_lo,R12_PAK,solar_res_hist_2015,2050.0,0.024,0.0,available capacity 0 GW x capacity factor 0.08 cannot reach the lower bound
+bound_activity_lo,R12_PAK,solar_res_hist_2015,2055.0,0.024,0.0,available capacity 0 GW x capacity factor 0.08 cannot reach the lower bound
+bound_activity_lo,R12_PAK,solar_res_hist_2015,2060.0,0.024,0.0,available capacity 0 GW x capacity factor 0.08 cannot reach the lower bound
+bound_activity_lo,R12_PAK,solar_res_hist_2015,2070.0,0.024,0.0,available capacity 0 GW x capacity factor 0.08 cannot reach the lower bound
+bound_activity_lo,R12_PAK,wind_res_hist_2010,2010.0,0.00068493,0.00027465692999999885,available capacity 0.002406 GW x capacity factor 0.114 cannot reach the lower bound
+bound_activity_lo,R12_PAK,wind_res_hist_2010,2015.0,0.00068493,0.00027465692999999885,available capacity 0.002406 GW x capacity factor 0.114 cannot reach the lower bound
+bound_activity_lo,R12_PAK,wind_res_hist_2010,2020.0,0.00068493,0.00027465692999999885,available capacity 0.002406 GW x capacity factor 0.114 cannot reach the lower bound
+bound_activity_lo,R12_PAK,wind_res_hist_2010,2030.0,0.00068493,0.00027465692999999885,available capacity 0.002406 GW x capacity factor 0.114 cannot reach the lower bound
+bound_activity_lo,R12_PAK,wind_res_hist_2010,2035.0,0.00068493,0.00027465692999999885,available capacity 0.002406 GW x capacity factor 0.114 cannot reach the lower bound
+bound_activity_lo,R12_PAK,wind_res_hist_2010,2040.0,0.00068493,0.0,available capacity 0 GW x capacity factor 0.114 cannot reach the lower bound
+bound_activity_lo,R12_PAK,wind_res_hist_2010,2045.0,0.00068493,0.0,available capacity 0 GW x capacity factor 0.114 cannot reach the lower bound
+bound_activity_lo,R12_PAK,wind_res_hist_2010,2050.0,0.00068493,0.0,available capacity 0 GW x capacity factor 0.114 cannot reach the lower bound
+bound_activity_lo,R12_PAK,wind_res_hist_2010,2055.0,0.00068493,0.0,available capacity 0 GW x capacity factor 0.114 cannot reach the lower bound
+bound_activity_lo,R12_PAK,wind_res_hist_2010,2060.0,0.00068493,0.0,available capacity 0 GW x capacity factor 0.114 cannot reach the lower bound
+bound_activity_lo,R12_PAK,wind_res_hist_2010,2070.0,0.00068493,0.0,available capacity 0 GW x capacity factor 0.114 cannot reach the lower bound
+bound_activity_lo,R12_PAK,wind_res_hist_2010,2025.0,0.00068493,0.00027465692999999885,available capacity 0.002406 GW x capacity factor 0.114 cannot reach the lower bound
+bound_activity_lo,R12_PAK,wind_res_hist_2015,2035.0,0.07029338,0.028187645379999973,available capacity 0.1212 GW x capacity factor 0.232 cannot reach the lower bound
+bound_activity_lo,R12_PAK,wind_res_hist_2015,2040.0,0.07029338,0.028187645379999973,available capacity 0.1212 GW x capacity factor 0.232 cannot reach the lower bound
+bound_activity_lo,R12_PAK,wind_res_hist_2015,2045.0,0.07029338,0.0,available capacity 0 GW x capacity factor 0.232 cannot reach the lower bound
+bound_activity_lo,R12_PAK,wind_res_hist_2015,2050.0,0.07029338,0.0,available capacity 0 GW x capacity factor 0.232 cannot reach the lower bound
+bound_activity_lo,R12_PAK,wind_res_hist_2015,2055.0,0.07029338,0.0,available capacity 0 GW x capacity factor 0.232 cannot reach the lower bound
+bound_activity_lo,R12_PAK,wind_res_hist_2015,2060.0,0.07029338,0.0,available capacity 0 GW x capacity factor 0.232 cannot reach the lower bound
+bound_activity_lo,R12_PAK,wind_res_hist_2015,2070.0,0.07029338,0.0,available capacity 0 GW x capacity factor 0.232 cannot reach the lower bound
+bound_activity_lo,R12_PAK,wind_res_hist_2015,2025.0,0.07029338,0.028187645379999973,available capacity 0.1212 GW x capacity factor 0.232 cannot reach the lower bound
+bound_activity_lo,R12_PAK,wind_res_hist_2020,2020.0,0.25970662,0.08615091217999944,available capacity 0.3719 GW x capacity factor 0.232 cannot reach the lower bound
+bound_activity_lo,R12_PAK,wind_res_hist_2020,2025.0,0.25970662,0.08615091217999944,available capacity 0.3719 GW x capacity factor 0.232 cannot reach the lower bound
+bound_activity_lo,R12_PAK,wind_res_hist_2020,2030.0,0.25970662,0.08615091217999944,available capacity 0.3719 GW x capacity factor 0.232 cannot reach the lower bound
+bound_activity_lo,R12_PAK,wind_res_hist_2020,2035.0,0.25970662,0.08615091217999944,available capacity 0.3719 GW x capacity factor 0.232 cannot reach the lower bound
+bound_activity_lo,R12_PAK,wind_res_hist_2020,2040.0,0.25970662,0.08615091217999944,available capacity 0.3719 GW x capacity factor 0.232 cannot reach the lower bound
+bound_activity_lo,R12_PAK,wind_res_hist_2020,2045.0,0.25970662,0.08615091217999944,available capacity 0.3719 GW x capacity factor 0.232 cannot reach the lower bound
+bound_activity_lo,R12_PAK,wind_res_hist_2020,2050.0,0.25970662,0.0,available capacity 0 GW x capacity factor 0.232 cannot reach the lower bound
+bound_activity_lo,R12_PAK,wind_res_hist_2020,2055.0,0.25970662,0.0,available capacity 0 GW x capacity factor 0.232 cannot reach the lower bound
+bound_activity_lo,R12_PAK,wind_res_hist_2020,2060.0,0.25970662,0.0,available capacity 0 GW x capacity factor 0.232 cannot reach the lower bound
+bound_activity_lo,R12_PAK,wind_res_hist_2020,2070.0,0.25970662,0.0,available capacity 0 GW x capacity factor 0.232 cannot reach the lower bound
+bound_activity_lo,R12_PAK,wind_res_hist_2025,2025.0,0.22729338,0.09571595549364141,available capacity 0.2525 GW x capacity factor 0.379 cannot reach the lower bound
+bound_activity_lo,R12_PAK,wind_res_hist_2025,2030.0,0.22729338,0.09571595549364141,available capacity 0.2525 GW x capacity factor 0.379 cannot reach the lower bound
+bound_activity_lo,R12_PAK,wind_res_hist_2025,2035.0,0.22729338,0.09571595549364141,available capacity 0.2525 GW x capacity factor 0.379 cannot reach the lower bound
+bound_activity_lo,R12_PAK,wind_res_hist_2025,2040.0,0.22729338,0.09571595549364141,available capacity 0.2525 GW x capacity factor 0.379 cannot reach the lower bound
+bound_activity_lo,R12_PAK,wind_res_hist_2025,2045.0,0.22729338,0.09571595549364141,available capacity 0.2525 GW x capacity factor 0.379 cannot reach the lower bound
+bound_activity_lo,R12_PAK,wind_res_hist_2025,2050.0,0.22729338,0.09571595549364141,available capacity 0.2525 GW x capacity factor 0.379 cannot reach the lower bound
+bound_activity_lo,R12_PAK,wind_res_hist_2025,2055.0,0.22729338,0.0,available capacity 0 GW x capacity factor 0.379 cannot reach the lower bound
+bound_activity_lo,R12_PAK,wind_res_hist_2025,2060.0,0.22729338,0.0,available capacity 0 GW x capacity factor 0.379 cannot reach the lower bound
+bound_activity_lo,R12_PAK,wind_res_hist_2025,2070.0,0.22729338,0.0,available capacity 0 GW x capacity factor 0.379 cannot reach the lower bound
+bound_activity_lo,R12_PAK,coal_extr,1990.0,1.14639841165652,0.22927968233130402,available capacity 0.2548 GW x capacity factor 0.9 cannot reach the lower bound
+bound_activity_lo,R12_PAK,gas_extr_1,1990.0,9.367773833872404,1.931499759561309,available capacity 1.931 GW x capacity factor 1 cannot reach the lower bound
+bound_activity_lo,R12_PAK,gas_extr_2,1990.0,1.338253404838915,0.2788027926747722,available capacity 0.2788 GW x capacity factor 1 cannot reach the lower bound
+bound_activity_lo,R12_PAK,gas_extr_3,1990.0,1.338253404838915,0.2847347669870026,available capacity 0.2847 GW x capacity factor 1 cannot reach the lower bound
+bound_activity_lo,R12_PAK,gas_extr_4,1990.0,1.338253404838915,0.2877964311481535,available capacity 0.2878 GW x capacity factor 1 cannot reach the lower bound
+bound_activity_lo,R12_PAK,lignite_extr,1990.0,0.3109335239091833,0.06218670478183666,available capacity 0.0691 GW x capacity factor 0.9 cannot reach the lower bound
+bound_activity_lo,R12_PAK,oil_extr_1,1990.0,2.51269524562405,0.5180814939430999,available capacity 0.5181 GW x capacity factor 1 cannot reach the lower bound
+bound_activity_lo,R12_PAK,oil_extr_2,1990.0,0.3589564636605786,0.0747825965959534,available capacity 0.07478 GW x capacity factor 1 cannot reach the lower bound
+bound_activity_lo,R12_PAK,oil_extr_3,1990.0,0.3589564636605786,0.07637371567246336,available capacity 0.07637 GW x capacity factor 1 cannot reach the lower bound
+bound_activity_lo,R12_PAK,oil_extr_4,1990.0,0.3589564636605786,0.07976810303568406,available capacity 0.07977 GW x capacity factor 1 cannot reach the lower bound
+bound_activity_lo,R12_PAK,oil_extr_1,1995.0,2.601911261352106,0.5364765487323898,available capacity 0.5365 GW x capacity factor 1 cannot reach the lower bound
+bound_activity_lo,R12_PAK,oil_extr_2,1995.0,0.3717016087645867,0.07743783515928841,available capacity 0.07744 GW x capacity factor 1 cannot reach the lower bound
+bound_activity_lo,R12_PAK,oil_extr_3,1995.0,0.3717016087645867,0.07908544867331614,available capacity 0.07909 GW x capacity factor 1 cannot reach the lower bound
+bound_activity_lo,R12_PAK,oil_extr_4,1995.0,0.3717016087645867,0.0826003575032414,available capacity 0.0826 GW x capacity factor 1 cannot reach the lower bound
+bound_activity_lo,R12_PAK,coal_extr,1995.0,1.518590237189245,0.30371804743784897,available capacity 0.3375 GW x capacity factor 0.9 cannot reach the lower bound
+bound_activity_lo,R12_PAK,gas_extr_1,1995.0,12.22762557077626,2.521159911500245,available capacity 2.521 GW x capacity factor 1 cannot reach the lower bound
+bound_activity_lo,R12_PAK,gas_extr_2,1995.0,1.746803652968037,0.3639174277016722,available capacity 0.3639 GW x capacity factor 1 cannot reach the lower bound
+bound_activity_lo,R12_PAK,gas_extr_3,1995.0,1.746803652968037,0.3716603516953263,available capacity 0.3717 GW x capacity factor 1 cannot reach the lower bound
+bound_activity_lo,R12_PAK,gas_extr_4,1995.0,1.746803652968037,0.37565669956301845,available capacity 0.3757 GW x capacity factor 1 cannot reach the lower bound
+bound_activity_lo,R12_PAK,lignite_extr,1995.0,0.4116850707128363,0.08233701414256726,available capacity 0.09149 GW x capacity factor 0.9 cannot reach the lower bound
+bound_activity_lo,R12_PAK,lignite_extr,2000.0,0.3501775811770676,0.07003551623541353,available capacity 0.07782 GW x capacity factor 0.9 cannot reach the lower bound
+bound_activity_lo,R12_PAK,oil_extr_1,2000.0,2.779374908866059,0.5730669915187715,available capacity 0.5731 GW x capacity factor 1 cannot reach the lower bound
+bound_activity_lo,R12_PAK,oil_extr_2,2000.0,0.397053558409437,0.08271949133529886,available capacity 0.08272 GW x capacity factor 1 cannot reach the lower bound
+bound_activity_lo,R12_PAK,oil_extr_3,2000.0,0.397053558409437,0.08447948051264598,available capacity 0.08448 GW x capacity factor 1 cannot reach the lower bound
+bound_activity_lo,R12_PAK,oil_extr_4,2000.0,0.397053558409437,0.08823412409098592,available capacity 0.08823 GW x capacity factor 1 cannot reach the lower bound
+bound_activity_lo,R12_PAK,gas_extr_1,2000.0,15.4914149701928,3.194106179421177,available capacity 3.194 GW x capacity factor 1 cannot reach the lower bound
+bound_activity_lo,R12_PAK,gas_extr_2,2000.0,2.213059281456114,0.46105401697002085,available capacity 0.4611 GW x capacity factor 1 cannot reach the lower bound
+bound_activity_lo,R12_PAK,gas_extr_3,2000.0,2.213059281456114,0.4708636769055552,available capacity 0.4709 GW x capacity factor 1 cannot reach the lower bound
+bound_activity_lo,R12_PAK,gas_extr_4,2000.0,2.213059281456114,0.47592672719486273,available capacity 0.4759 GW x capacity factor 1 cannot reach the lower bound
+bound_activity_lo,R12_PAK,coal_extr,2000.0,1.291934961314054,0.2583869922628109,available capacity 0.2871 GW x capacity factor 0.9 cannot reach the lower bound
+bound_activity_lo,R12_PAK,coal_extr,2005.0,1.706475461694572,0.34129509233891453,available capacity 0.3792 GW x capacity factor 0.9 cannot reach the lower bound
+bound_activity_lo,R12_PAK,oil_extr_1,2005.0,3.322407805397008,0.6850325371952551,available capacity 0.685 GW x capacity factor 1 cannot reach the lower bound
+bound_activity_lo,R12_PAK,oil_extr_2,2005.0,0.4746296864852869,0.09888118468443415,available capacity 0.09888 GW x capacity factor 1 cannot reach the lower bound
+bound_activity_lo,R12_PAK,oil_extr_3,2005.0,0.4746296864852869,0.10098503967772038,available capacity 0.101 GW x capacity factor 1 cannot reach the lower bound
+bound_activity_lo,R12_PAK,oil_extr_4,2005.0,0.4746296864852869,0.10547326366339699,available capacity 0.1055 GW x capacity factor 1 cannot reach the lower bound
+bound_activity_lo,R12_PAK,gas_extr_1,2005.0,23.83238243594623,4.913893285762079,available capacity 4.914 GW x capacity factor 1 cannot reach the lower bound
+bound_activity_lo,R12_PAK,gas_extr_2,2005.0,3.404626062278033,0.709297096307919,available capacity 0.7093 GW x capacity factor 1 cannot reach the lower bound
+bound_activity_lo,R12_PAK,gas_extr_3,2005.0,3.404626062278033,0.7243885238889416,available capacity 0.7244 GW x capacity factor 1 cannot reach the lower bound
+bound_activity_lo,R12_PAK,gas_extr_4,2005.0,3.404626062278033,0.7321776478017268,available capacity 0.7322 GW x capacity factor 1 cannot reach the lower bound
+bound_activity_lo,R12_PAK,lignite_extr,2005.0,0.7584665144596654,0.15169330289193309,available capacity 0.1685 GW x capacity factor 0.9 cannot reach the lower bound
+bound_activity_lo,R12_PAK,gas_extr_1,2010.0,25.07887731481483,5.170902539137045,available capacity 5.171 GW x capacity factor 1 cannot reach the lower bound
+bound_activity_lo,R12_PAK,gas_extr_2,2010.0,3.582696759259261,0.7463951581790081,available capacity 0.7464 GW x capacity factor 1 cannot reach the lower bound
+bound_activity_lo,R12_PAK,gas_extr_3,2010.0,3.582696759259261,0.7622759062253729,available capacity 0.7623 GW x capacity factor 1 cannot reach the lower bound
+bound_activity_lo,R12_PAK,gas_extr_4,2010.0,3.582696759259261,0.770472421346077,available capacity 0.7705 GW x capacity factor 1 cannot reach the lower bound
+bound_activity_lo,R12_PAK,oil_extr_1,2010.0,3.250509606988839,0.6702081663894472,available capacity 0.6702 GW x capacity factor 1 cannot reach the lower bound
+bound_activity_lo,R12_PAK,oil_extr_2,2010.0,0.4643585152841199,0.0967413573508577,available capacity 0.09674 GW x capacity factor 1 cannot reach the lower bound
+bound_activity_lo,R12_PAK,oil_extr_3,2010.0,0.4643585152841199,0.09879968410300402,available capacity 0.0988 GW x capacity factor 1 cannot reach the lower bound
+bound_activity_lo,R12_PAK,oil_extr_4,2010.0,0.4643585152841199,0.10319078117424879,available capacity 0.1032 GW x capacity factor 1 cannot reach the lower bound
+bound_activity_lo,R12_PAK,lignite_extr,2010.0,0.4154585359589043,0.10180809601725015,available capacity 0.1131 GW x capacity factor 0.9 cannot reach the lower bound
+bound_activity_lo,R12_PAK,coal_extr,2010.0,1.401683789954338,0.2803367579908677,available capacity 0.3115 GW x capacity factor 0.9 cannot reach the lower bound
+bound_activity_lo,R12_PAK,lignite_extr,2015.0,0.2837645801623543,0.07546930485794016,available capacity 0.08385 GW x capacity factor 0.9 cannot reach the lower bound
+bound_activity_lo,R12_PAK,coal_extr,2015.0,2.021406958396754,0.4042813916793508,available capacity 0.4492 GW x capacity factor 0.9 cannot reach the lower bound
+bound_activity_lo,R12_PAK,oil_extr_1,2015.0,4.420087208650433,0.9113581873505991,available capacity 0.9114 GW x capacity factor 1 cannot reach the lower bound
+bound_activity_lo,R12_PAK,oil_extr_2,2015.0,0.6314410298072048,0.13155021454316684,available capacity 0.1316 GW x capacity factor 1 cannot reach the lower bound
+bound_activity_lo,R12_PAK,oil_extr_3,2015.0,0.6314410298072048,0.13434915527812838,available capacity 0.1343 GW x capacity factor 1 cannot reach the lower bound
+bound_activity_lo,R12_PAK,oil_extr_4,2015.0,0.6314410298072048,0.1403202288460454,available capacity 0.1403 GW x capacity factor 1 cannot reach the lower bound
+bound_activity_lo,R12_PAK,gas_extr_1,2015.0,22.54385503868595,4.648217533749653,available capacity 4.648 GW x capacity factor 1 cannot reach the lower bound
+bound_activity_lo,R12_PAK,gas_extr_2,2015.0,3.22055071981228,0.6709480666275542,available capacity 0.6709 GW x capacity factor 1 cannot reach the lower bound
+bound_activity_lo,R12_PAK,gas_extr_3,2015.0,3.22055071981228,0.6852235574068666,available capacity 0.6852 GW x capacity factor 1 cannot reach the lower bound
+bound_activity_lo,R12_PAK,gas_extr_4,2015.0,3.22055071981228,0.6925915526478015,available capacity 0.6926 GW x capacity factor 1 cannot reach the lower bound
+bound_activity_lo,R12_PAK,gas_extr_1,2020.0,22.07062642694065,7.328346407186541,available capacity 7.328 GW x capacity factor 1 cannot reach the lower bound
+bound_activity_lo,R12_PAK,gas_extr_2,2020.0,3.152946632420093,1.0578119069897236,available capacity 1.058 GW x capacity factor 1 cannot reach the lower bound
+bound_activity_lo,R12_PAK,gas_extr_3,2020.0,3.152946632420093,1.0803185433086582,available capacity 1.08 GW x capacity factor 1 cannot reach the lower bound
+bound_activity_lo,R12_PAK,gas_extr_4,2020.0,3.152946632420093,1.0919348717313333,available capacity 1.092 GW x capacity factor 1 cannot reach the lower bound
+bound_activity_lo,R12_PAK,coal_extr,2020.0,2.250731455796551,0.7401457594089298,available capacity 0.8224 GW x capacity factor 0.9 cannot reach the lower bound
+bound_activity_lo,R12_PAK,lignite_extr,2020.0,1.869057262810757,0.6736453110048837,available capacity 0.7485 GW x capacity factor 0.9 cannot reach the lower bound
+bound_activity_lo,R12_PAK,oil_extr_1,2020.0,3.977725425640539,1.2710317179214514,available capacity 1.271 GW x capacity factor 1 cannot reach the lower bound
+bound_activity_lo,R12_PAK,oil_extr_2,2020.0,0.5682464893772199,0.18346737594997142,available capacity 0.1835 GW x capacity factor 1 cannot reach the lower bound
+bound_activity_lo,R12_PAK,oil_extr_3,2020.0,0.5682464893772199,0.1873709371403971,available capacity 0.1874 GW x capacity factor 1 cannot reach the lower bound
+bound_activity_lo,R12_PAK,oil_extr_4,2020.0,0.5682464893772199,0.19569853434663723,available capacity 0.1957 GW x capacity factor 1 cannot reach the lower bound
+bound_activity_lo,R12_PAK,elec_t_d,1990.0,3.289522222222222,0.553490092046089,available capacity 1.006 GW x capacity factor 0.55 cannot reach the lower bound
+bound_activity_lo,R12_PAK,elec_t_d,1995.0,4.785766666666667,0.7266753043588137,available capacity 1.321 GW x capacity factor 0.55 cannot reach the lower bound
+bound_activity_lo,R12_PAK,elec_t_d,2000.0,5.547233333333333,0.9420060399410511,available capacity 1.713 GW x capacity factor 0.55 cannot reach the lower bound
+bound_activity_lo,R12_PAK,elec_t_d,2005.0,7.740582981584903,1.2334096707916615,available capacity 2.243 GW x capacity factor 0.55 cannot reach the lower bound
+bound_activity_lo,R12_PAK,elec_t_d,2010.0,8.809315667373562,1.5506796740729516,available capacity 2.819 GW x capacity factor 0.55 cannot reach the lower bound
+bound_activity_lo,R12_PAK,elec_t_d,2015.0,10.32379435858416,2.440387991682346,available capacity 4.437 GW x capacity factor 0.55 cannot reach the lower bound
+bound_activity_lo,R12_PAK,elec_t_d,2020.0,13.33523574251835,2.440387991682346,available capacity 4.437 GW x capacity factor 0.55 cannot reach the lower bound
+bound_activity_lo,R12_PAK,gas_t_d,1990.0,7.980416083916084,0.37958041180398766,available capacity 0.5423 GW x capacity factor 0.7 cannot reach the lower bound
+bound_activity_lo,R12_PAK,gas_t_d,1995.0,10.88567342657343,0.41541338628330576,available capacity 0.5934 GW x capacity factor 0.7 cannot reach the lower bound
+bound_activity_lo,R12_PAK,gas_t_d,2000.0,13.51557202797203,0.5766541317044301,available capacity 0.8238 GW x capacity factor 0.7 cannot reach the lower bound
+bound_activity_lo,R12_PAK,gas_t_d,2005.0,20.63712565236621,0.7826540483260486,available capacity 1.118 GW x capacity factor 0.7 cannot reach the lower bound
+bound_activity_lo,R12_PAK,gas_t_d,2010.0,25.39666517412935,0.7826540483260486,available capacity 1.118 GW x capacity factor 0.7 cannot reach the lower bound
+bound_activity_lo,R12_PAK,gas_t_d,2015.0,24.10030203347588,0.7587140487337442,available capacity 1.084 GW x capacity factor 0.7 cannot reach the lower bound
+bound_activity_lo,R12_PAK,gas_t_d,2020.0,26.85362125237192,0.7105820495534274,available capacity 1.015 GW x capacity factor 0.7 cannot reach the lower bound
+bound_activity_lo,R12_PAK,solar_res_hist_2020,2020.0,0.058,0.023298100000000002,available capacity 0.2807 GW x capacity factor 0.083 cannot reach the lower bound
+bound_activity_lo,R12_PAK,solar_res_hist_2020,2025.0,0.058,0.023298100000000002,available capacity 0.2807 GW x capacity factor 0.083 cannot reach the lower bound
+bound_activity_lo,R12_PAK,solar_res_hist_2020,2030.0,0.058,0.023298100000000002,available capacity 0.2807 GW x capacity factor 0.083 cannot reach the lower bound
+bound_activity_lo,R12_PAK,solar_res_hist_2020,2035.0,0.058,0.023298100000000002,available capacity 0.2807 GW x capacity factor 0.083 cannot reach the lower bound
+bound_activity_lo,R12_PAK,solar_res_hist_2020,2040.0,0.058,0.023298100000000002,available capacity 0.2807 GW x capacity factor 0.083 cannot reach the lower bound
+bound_activity_lo,R12_PAK,solar_res_hist_2020,2045.0,0.058,0.023298100000000002,available capacity 0.2807 GW x capacity factor 0.083 cannot reach the lower bound
+bound_activity_lo,R12_PAK,solar_res_hist_2020,2050.0,0.058,0.0,available capacity 0 GW x capacity factor 0.083 cannot reach the lower bound
+bound_activity_lo,R12_PAK,solar_res_hist_2020,2055.0,0.058,0.0,available capacity 0 GW x capacity factor 0.083 cannot reach the lower bound
+bound_activity_lo,R12_PAK,solar_res_hist_2020,2060.0,0.058,0.0,available capacity 0 GW x capacity factor 0.083 cannot reach the lower bound
+bound_activity_lo,R12_PAK,solar_res_hist_2020,2070.0,0.058,0.0,available capacity 0 GW x capacity factor 0.083 cannot reach the lower bound
+bound_activity_lo,R12_PAK,gas_ct,2025.0,0.06726743101176934,0.05351865,available capacity 0.1157 GW x capacity factor 0.463 cannot reach the lower bound
+bound_activity_lo,R12_PAK,hydro_hc,2025.0,4.397289611337616,1.6606405262303656,available capacity 4.098 GW x capacity factor 0.405 cannot reach the lower bound
+bound_activity_lo,R12_PAK,hydro_lc,2025.0,0.192788376428016,0.07327869384901979,available capacity 0.1808 GW x capacity factor 0.405 cannot reach the lower bound
+bound_activity_lo,R12_PAK,gas_ct,2020.0,0.046286400000000005,0.0800304402620627,lo 0.0813 > up 0.0800; collapsed to up
+bound_activity_lo,R12_PAK,wind_res_hist_2010,2015.0,0.00027465692999999885,0.0,up 0 reads as retirement; lo 0.00068 is leftover data
+bound_activity_lo,R12_PAK,bio_ppl,2025.0,0.08838805849885156,0.0759,0.1146 GW x capacity factor 0.6625 = 0.0759 GWa reachable
+technical_lifetime,(several),canal_conv|12|PAKISTAN|16|PAKISTAN,,,50.0,missing at 7 node/vintage(s); median of other nodes
+technical_lifetime,(several),canal_conv|12|PAKISTAN|16|PAKISTAN#2,,,50.0,missing at 7 node/vintage(s); median of other nodes
+technical_lifetime,(several),canal_conv|12|PAKISTAN|16|PAKISTAN#3,,,50.0,missing at 7 node/vintage(s); median of other nodes
+technical_lifetime,(several),canal_conv|13|PAKISTAN|14|PAKISTAN,,,50.0,missing at 7 node/vintage(s); median of other nodes
+technical_lifetime,(several),canal_conv|14|PAKISTAN|12|PAKISTAN,,,50.0,missing at 7 node/vintage(s); median of other nodes
+technical_lifetime,(several),canal_conv|14|PAKISTAN|12|PAKISTAN#2,,,50.0,missing at 7 node/vintage(s); median of other nodes
+technical_lifetime,(several),canal_conv|14|PAKISTAN|12|PAKISTAN#3,,,50.0,missing at 7 node/vintage(s); median of other nodes
+technical_lifetime,(several),canal_conv|15|PAKISTAN|12|PAKISTAN,,,50.0,missing at 7 node/vintage(s); median of other nodes
+technical_lifetime,(several),canal_conv|20|PAKISTAN|13|PAKISTAN,,,50.0,missing at 7 node/vintage(s); median of other nodes
+technical_lifetime,(several),canal_conv|20|PAKISTAN|15|PAKISTAN,,,50.0,missing at 7 node/vintage(s); median of other nodes
+technical_lifetime,(several),distillation,,,30.0,missing at 72 node/vintage(s); median of other nodes
+technical_lifetime,(several),extract_groundwater,,,20.0,missing at 24 node/vintage(s); median of other nodes
+technical_lifetime,(several),extract_gw_fossil,,,5.0,missing at 24 node/vintage(s); median of other nodes
+technical_lifetime,(several),extract_surfacewater,,,50.0,missing at 24 node/vintage(s); median of other nodes
+technical_lifetime,(several),membrane,,,30.0,missing at 72 node/vintage(s); median of other nodes
+technical_lifetime,(several),river|10|INDIA_WEST|23|PAKISTAN,,,100.0,missing at 12 node/vintage(s); median of other nodes
+technical_lifetime,(several),river|11|INDIA_WEST|24|PAKISTAN,,,100.0,missing at 12 node/vintage(s); median of other nodes
+technical_lifetime,(several),river|12|PAKISTAN|15|PAKISTAN,,,100.0,missing at 12 node/vintage(s); median of other nodes
+technical_lifetime,(several),river|13|PAKISTAN|15|PAKISTAN,,,100.0,missing at 12 node/vintage(s); median of other nodes
+technical_lifetime,(several),river|14|PAKISTAN|15|PAKISTAN,,,100.0,missing at 12 node/vintage(s); median of other nodes
+technical_lifetime,(several),river|15|PAKISTAN|16|PAKISTAN,,,100.0,missing at 12 node/vintage(s); median of other nodes
+technical_lifetime,(several),river|16|PAKISTAN|18|PAKISTAN,,,100.0,missing at 12 node/vintage(s); median of other nodes
+technical_lifetime,(several),river|18|PAKISTAN|17|PAKISTAN,,,100.0,missing at 12 node/vintage(s); median of other nodes
+technical_lifetime,(several),river|19|PAKISTAN|17|PAKISTAN,,,100.0,missing at 12 node/vintage(s); median of other nodes
+technical_lifetime,(several),river|1|AFGHAN_SOUTH|20|PAKISTAN,,,100.0,missing at 12 node/vintage(s); median of other nodes
+technical_lifetime,(several),river|20|PAKISTAN|18|PAKISTAN,,,100.0,missing at 12 node/vintage(s); median of other nodes
+technical_lifetime,(several),river|21|PAKISTAN|20|PAKISTAN,,,100.0,missing at 12 node/vintage(s); median of other nodes
+technical_lifetime,(several),river|22|PAKISTAN|20|PAKISTAN,,,100.0,missing at 12 node/vintage(s); median of other nodes
+technical_lifetime,(several),river|23|PAKISTAN|22|PAKISTAN,,,100.0,missing at 12 node/vintage(s); median of other nodes
+technical_lifetime,(several),river|24|PAKISTAN|22|PAKISTAN,,,100.0,missing at 12 node/vintage(s); median of other nodes
+technical_lifetime,(several),river|2|AFGHAN_NORTH|21|PAKISTAN,,,100.0,missing at 12 node/vintage(s); median of other nodes
+technical_lifetime,(several),river|3|CHINA|9|INDIA_EAST,,,100.0,missing at 12 node/vintage(s); median of other nodes
+technical_lifetime,(several),river|4|CHINA|10|INDIA_WEST,,,100.0,missing at 12 node/vintage(s); median of other nodes
+technical_lifetime,(several),river|5|CHINA|11|INDIA_WEST,,,100.0,missing at 12 node/vintage(s); median of other nodes
+technical_lifetime,(several),river|6|INDIA_WEST|12|PAKISTAN,,,100.0,missing at 12 node/vintage(s); median of other nodes
+technical_lifetime,(several),river|7|INDIA_WEST|13|PAKISTAN,,,100.0,missing at 12 node/vintage(s); median of other nodes
+technical_lifetime,(several),river|8|INDIA_WEST|14|PAKISTAN,,,100.0,missing at 12 node/vintage(s); median of other nodes
+technical_lifetime,(several),river|9|INDIA_EAST|16|PAKISTAN,,,100.0,missing at 12 node/vintage(s); median of other nodes
+technical_lifetime,(several),rural_recycle,,,30.0,missing at 72 node/vintage(s); median of other nodes
+technical_lifetime,(several),rural_sewerage,,,40.0,missing at 120 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|10|INDIA_WEST|11|INDIA_WEST,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|10|INDIA_WEST|23|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|10|INDIA_WEST|4|CHINA,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|11|INDIA_WEST|10|INDIA_WEST,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|11|INDIA_WEST|23|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|11|INDIA_WEST|24|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|11|INDIA_WEST|3|CHINA,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|11|INDIA_WEST|4|CHINA,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|11|INDIA_WEST|5|CHINA,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|11|INDIA_WEST|7|INDIA_WEST,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|11|INDIA_WEST|8|INDIA_WEST,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|11|INDIA_WEST|9|INDIA_EAST,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|12|PAKISTAN|14|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|12|PAKISTAN|15|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|12|PAKISTAN|16|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|12|PAKISTAN|6|INDIA_WEST,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|12|PAKISTAN|8|INDIA_WEST,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|12|PAKISTAN|9|INDIA_EAST,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|13|PAKISTAN|14|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|13|PAKISTAN|15|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|13|PAKISTAN|20|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|13|PAKISTAN|22|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|13|PAKISTAN|24|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|13|PAKISTAN|7|INDIA_WEST,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|13|PAKISTAN|8|INDIA_WEST,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|14|PAKISTAN|12|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|14|PAKISTAN|13|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|14|PAKISTAN|15|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|14|PAKISTAN|7|INDIA_WEST,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|14|PAKISTAN|8|INDIA_WEST,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|15|PAKISTAN|12|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|15|PAKISTAN|13|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|15|PAKISTAN|14|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|15|PAKISTAN|16|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|15|PAKISTAN|20|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|16|PAKISTAN|12|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|16|PAKISTAN|15|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|16|PAKISTAN|18|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|16|PAKISTAN|20|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|16|PAKISTAN|9|INDIA_EAST,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|17|PAKISTAN|18|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|17|PAKISTAN|19|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|18|PAKISTAN|16|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|18|PAKISTAN|17|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|18|PAKISTAN|19|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|18|PAKISTAN|20|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|19|PAKISTAN|17|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|19|PAKISTAN|18|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|19|PAKISTAN|20|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|1|AFGHAN_SOUTH|20|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|1|AFGHAN_SOUTH|2|AFGHAN_NORTH,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|20|PAKISTAN|13|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|20|PAKISTAN|15|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|20|PAKISTAN|16|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|20|PAKISTAN|18|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|20|PAKISTAN|19|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|20|PAKISTAN|1|AFGHAN_SOUTH,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|20|PAKISTAN|21|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|20|PAKISTAN|22|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|20|PAKISTAN|2|AFGHAN_NORTH,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|21|PAKISTAN|20|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|21|PAKISTAN|22|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|21|PAKISTAN|2|AFGHAN_NORTH,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|22|PAKISTAN|13|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|22|PAKISTAN|20|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|22|PAKISTAN|21|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|22|PAKISTAN|23|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|22|PAKISTAN|24|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|23|PAKISTAN|10|INDIA_WEST,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|23|PAKISTAN|11|INDIA_WEST,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|23|PAKISTAN|22|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|23|PAKISTAN|24|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|24|PAKISTAN|11|INDIA_WEST,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|24|PAKISTAN|13|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|24|PAKISTAN|22|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|24|PAKISTAN|23|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|24|PAKISTAN|7|INDIA_WEST,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|2|AFGHAN_NORTH|1|AFGHAN_SOUTH,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|2|AFGHAN_NORTH|20|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|2|AFGHAN_NORTH|21|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|3|CHINA|11|INDIA_WEST,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|3|CHINA|5|CHINA,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|3|CHINA|9|INDIA_EAST,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|4|CHINA|10|INDIA_WEST,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|4|CHINA|11|INDIA_WEST,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|4|CHINA|5|CHINA,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|5|CHINA|11|INDIA_WEST,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|5|CHINA|3|CHINA,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|5|CHINA|4|CHINA,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|6|INDIA_WEST|12|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|6|INDIA_WEST|8|INDIA_WEST,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|6|INDIA_WEST|9|INDIA_EAST,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|7|INDIA_WEST|11|INDIA_WEST,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|7|INDIA_WEST|13|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|7|INDIA_WEST|14|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|7|INDIA_WEST|24|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|7|INDIA_WEST|8|INDIA_WEST,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|8|INDIA_WEST|11|INDIA_WEST,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|8|INDIA_WEST|12|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|8|INDIA_WEST|13|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|8|INDIA_WEST|14|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|8|INDIA_WEST|6|INDIA_WEST,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|8|INDIA_WEST|7|INDIA_WEST,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|8|INDIA_WEST|9|INDIA_EAST,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|9|INDIA_EAST|11|INDIA_WEST,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|9|INDIA_EAST|12|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|9|INDIA_EAST|16|PAKISTAN,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|9|INDIA_EAST|3|CHINA,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|9|INDIA_EAST|6|INDIA_WEST,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),transmission|9|INDIA_EAST|8|INDIA_WEST,,,40.0,missing at 5 node/vintage(s); median of other nodes
+technical_lifetime,(several),urban_recycle,,,30.0,missing at 72 node/vintage(s); median of other nodes
+technical_lifetime,(several),urban_sewerage,,,40.0,missing at 120 node/vintage(s); median of other nodes
+capacity_factor,(several),basin_to_reg_core,,,1.0,"missing for 72 node/year(s); water technology, full availability"
+capacity_factor,(several),basin_to_reg_plus,,,1.0,"missing for 72 node/year(s); water technology, full availability"
+capacity_factor,(several),biomass_exp,,,1.0,"missing for 45 node/year(s); water technology, full availability"
+capacity_factor,(several),biomass_imp,,,1.0,"missing for 10 node/year(s); water technology, full availability"
+capacity_factor,(several),biomass_trd,,,1.0,"missing for 10 node/year(s); water technology, full availability"
+capacity_factor,(several),distillation,,,1.0,"missing for 1488 node/year(s); water technology, full availability"
+capacity_factor,(several),electr_supply_water_ext,,,1.0,"missing for 45 node/year(s); water technology, full availability"
+capacity_factor,(several),extract_groundwater,,,1.0,"missing for 312 node/year(s); water technology, full availability"
+capacity_factor,(several),extract_gw_fossil,,,1.0,"missing for 312 node/year(s); water technology, full availability"
+capacity_factor,(several),extract_salinewater_basin,,,1.0,"missing for 1056 node/year(s); water technology, full availability"
+capacity_factor,(several),extract_salinewater_cool,,,1.0,"missing for 72 node/year(s); water technology, full availability"
+capacity_factor,(several),extract_surfacewater,,,1.0,"missing for 312 node/year(s); water technology, full availability"
+capacity_factor,(several),land_use_biomass,,,1.0,"missing for 16 node/year(s); water technology, full availability"
+capacity_factor,(several),membrane,,,1.0,"missing for 1488 node/year(s); water technology, full availability"
+capacity_factor,(several),reg_to_basin,,,1.0,"missing for 54 node/year(s); water technology, full availability"
+capacity_factor,(several),reservoir_charge,,,1.0,"missing for 144 node/year(s); water technology, full availability"
+capacity_factor,(several),reservoir_release,,,1.0,"missing for 144 node/year(s); water technology, full availability"
+capacity_factor,(several),reservoir_storage,,,1.0,"missing for 144 node/year(s); water technology, full availability"

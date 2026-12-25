@@ -1,0 +1,4 @@
+scenario,year,Withdrawal: River,Withdrawal: Renewable groundwater,Withdrawal: Fossil groundwater,Groundwater share of irrigation (%),Electricity for Irrigation supply,Electricity for irrigation (TWh),Irrigation demand unmet
+LTS_nexus_v2,2025,61321.12,33813.92,0.0,36.18,2.42,21.17,0.0
+LTS_nexus_v2,2050,62105.39,34463.54,0.0,36.87,2.4,20.99,0.0
+LTS_nexus_v2,2070,30487.97,59968.25,7415.03,72.09,3.26,28.57,0.0
