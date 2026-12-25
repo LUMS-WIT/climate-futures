@@ -1,0 +1,7 @@
+side,item,MCM
+in,Natural runoff (all basins),131404.7189801707
+in,River links,233188.44821451695
+in,reg_to_basin,56.15939993149845
+out,River links,233188.44821451695
+out,basin_to_reg_core,215.50047095500025
+out,irrigation_sw_diversion,131245.37790914718
