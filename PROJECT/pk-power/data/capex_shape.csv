@@ -1,4 +1,0 @@
-tech,2025,2030,2035,2040,2045,2050,source
-solar,1,0.802,0.604,0.556,0.508,0.459,"NREL ATB 2024 utility PV Moderate, renormalised to 2025"
-wind,1,0.89,0.89,0.89,0.89,0.89,"NREL ATB 2024 land-based wind Moderate to 2030, flat after"
-bess,1,0.863,0.75,0.678,0.611,0.545,"NREL 2025 battery cost update mid case, renormalised to 2025"
