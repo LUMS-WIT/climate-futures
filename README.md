@@ -50,4 +50,4 @@ The raw monthly satellite rasters and the raw population/rainfall grids are larg
 
 ## AI use disclaimer
 
-An AI assistant (Anthropic's Claude) was used to help draft and format the term paper, this README, and the companion Code and Data Documentation file, and to write the plotting code in the `*_fig.py` scripts to content and data the authors specified. All data collection, the raster-processing and statistical scripts above, the underlying analysis, and the paper's argument are the authors' own work.
+Claude was used to help draft and format the term paper, this README, and the companion Code and Data Documentation file, and to write the plotting code in the `*_fig.py` scripts to content and data the authors specified. All data collection, the raster-processing and statistical scripts above, the underlying analysis, and the paper's argument are the authors' own work.
