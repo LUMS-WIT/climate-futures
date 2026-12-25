@@ -1,0 +1,9 @@
+fuel,price_usd_per_GJ,emission_factor_tCO2_per_GJ,source
+rlng,12.27,0.0561,Price: IGCEP 2025-35 Table B-2 (price for 10 of 11 NGC RLNG CCGTs); EF: IPCC 2006 default natural gas 56.1 kg/GJ
+gas,4.94,0.0561,"Price: IGCEP 2025-35 Table B-2, dependable-MW-weighted mean of gas plants; EF: IPCC 2006 default natural gas 56.1 kg/GJ"
+coal_imp,5.66,0.0946,"Price: IGCEP 2025-35 Table B-2, dependable-MW-weighted mean of imported-coal plants; EF: IPCC 2006 other bituminous 94.6 kg/GJ"
+coal_thar,2.32,0.101,"Price: IGCEP 2025-35 Table B-2, dependable-MW-weighted mean of local-coal plants (incl. Lucky 4.69); EF: IPCC 2006 lignite 101 kg/GJ"
+rfo,13.99,0.0774,"Price: IGCEP 2025-35 Table B-2, dependable-MW-weighted mean of RFO plants; EF: IPCC 2006 residual fuel oil 77.4 kg/GJ"
+nuclear,0.63,0.0,IGCEP 2025-35 Table B-2
+bagasse,0.0,0.0,Biogenic; fuel treated as free residue (VOM covers handling)
+none,0.0,0.0,

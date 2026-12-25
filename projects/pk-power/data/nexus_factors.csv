@@ -1,0 +1,18 @@
+tech,metric,low,central,high,unit,source_category,source
+coal_imp_ex,water_consumption,100,687,1100,gal/MWh,Coal generic (once-through min; tower median; tower max),Macknick et al. (2012) ERL 7 045802 Table 2
+coal_imp,water_consumption,100,687,1100,gal/MWh,Coal generic (once-through min; tower median; tower max),Macknick et al. (2012) Table 2
+coal_thar_ex,water_consumption,100,687,1100,gal/MWh,Coal generic (once-through min; tower median; tower max),Macknick et al. (2012) Table 2
+coal_thar,water_consumption,100,687,1100,gal/MWh,Coal generic (once-through min; tower median; tower max),Macknick et al. (2012) Table 2
+rlng_ex,water_consumption,0,205,300,gal/MWh,Natural gas combined cycle (dry min; tower median; tower max),Macknick et al. (2012) Table 2
+ccgt,water_consumption,0,205,300,gal/MWh,Natural gas combined cycle (dry min; tower median; tower max),Macknick et al. (2012) Table 2
+gas_ex,water_consumption,95,826,1170,gal/MWh,Natural gas steam (once-through min; tower median; tower max),Macknick et al. (2012) Table 2
+rfo_ex,water_consumption,95,826,1170,gal/MWh,Steam cycle mapped to natural gas steam (no oil-specific factor in source),Macknick et al. (2012) Table 2
+nuclear_ex,water_consumption,100,672,845,gal/MWh,Nuclear (once-through min; tower median; tower max),Macknick et al. (2012) Table 2
+nuclear,water_consumption,100,672,845,gal/MWh,Nuclear (once-through min; tower median; tower max),Macknick et al. (2012) Table 2
+bagasse,water_consumption,480,553,965,gal/MWh,Biopower steam tower,Macknick et al. (2012) Table 1
+solar,water_consumption,0,1,5,gal/MWh,PV utility scale,Macknick et al. (2012) Table 1
+solar_ex,water_consumption,0,1,5,gal/MWh,PV utility scale,Macknick et al. (2012) Table 1
+wind,water_consumption,0,0,0,gal/MWh,Wind,Macknick et al. (2012) Table 1
+wind_ex,water_consumption,0,0,0,gal/MWh,Wind,Macknick et al. (2012) Table 1
+solar,land_total,2.9,3.4,3.4,acres per GWh/yr,Direct area (all solar gen-weighted 2.9) to total area (large PV gen-weighted 3.4),Ong et al. (2013) NREL/TP-6A20-56290 Table ES-1
+cultivated_area,area,52.79,52.79,52.79,million acres,Total cultivated area 2024,Pakistan Bureau of Statistics (2024) 7th Agricultural Census key findings
