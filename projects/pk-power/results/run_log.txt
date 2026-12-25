@@ -1,0 +1,74 @@
+VAL_merit     period          tech    TWh
+0     2025         hydro  39.98
+1     2025    nuclear_ex  27.83
+2     2025   coal_imp_ex  17.70
+3     2025  coal_thar_ex  24.57
+4     2025       rlng_ex   0.89
+5     2025        gas_ex  18.65
+6     2025        rfo_ex   0.00
+7     2025       wind_ex   3.88
+8     2025      solar_ex   1.50
+9     2025       bagasse   1.75
+10    2025         solar   0.00
+11    2025          wind   0.00
+12    2025          ccgt   0.00
+13    2025          ocgt   0.00
+14    2025     coal_thar   0.00
+15    2025      coal_imp   0.00
+16    2025       nuclear   0.00
+VAL_contracts     period          tech    TWh
+0     2025         hydro  39.98
+1     2025    nuclear_ex  27.83
+2     2025   coal_imp_ex   0.00
+3     2025  coal_thar_ex  24.57
+4     2025       rlng_ex  23.93
+5     2025        gas_ex  13.31
+6     2025        rfo_ex   0.00
+7     2025       wind_ex   3.88
+8     2025      solar_ex   1.50
+9     2025       bagasse   1.75
+10    2025         solar   0.00
+11    2025          wind   0.00
+12    2025          ccgt   0.00
+13    2025          ocgt   0.00
+14    2025     coal_thar   0.00
+15    2025      coal_imp   0.00
+16    2025       nuclear   0.00
+VAL_calibrated     period          tech    TWh
+0     2025         hydro  39.98
+1     2025    nuclear_ex  27.83
+2     2025   coal_imp_ex   9.06
+3     2025  coal_thar_ex  16.77
+4     2025       rlng_ex  23.93
+5     2025        gas_ex  12.06
+6     2025        rfo_ex   0.00
+7     2025       wind_ex   3.88
+8     2025      solar_ex   1.50
+9     2025       bagasse   1.75
+10    2025         solar   0.00
+11    2025          wind   0.00
+12    2025          ccgt   0.00
+13    2025          ocgt   0.00
+14    2025     coal_thar   0.00
+15    2025      coal_imp   0.00
+16    2025       nuclear   0.00
+LC_SSP3                NPV  41.19 bn | RE2030 0.563 | CO2 2030  29.9 2050  21.7
+LC_SSP2                NPV  48.55 bn | RE2030 0.577 | CO2 2030  30.2 2050  27.2
+LC_SSP5                NPV  57.60 bn | RE2030 0.591 | CO2 2030  30.5 2050  42.5
+CP_SSP3                NPV  41.52 bn | RE2030 0.541 | CO2 2030  31.3 2050  21.7
+CP_SSP2                NPV  49.38 bn | RE2030 0.518 | CO2 2030  34.3 2050  27.8
+CP_SSP5                NPV  59.64 bn | RE2030 0.496 | CO2 2030  37.4 2050  51.4
+NDC_SSP3               NPV  41.33 bn | RE2030 0.600 | CO2 2030  24.4 2050  21.7
+NDC_SSP2               NPV  48.64 bn | RE2030 0.600 | CO2 2030  26.7 2050  27.2
+NDC_SSP5               NPV  57.63 bn | RE2030 0.600 | CO2 2030  29.0 2050  43.2
+DEEP_SSP3              NPV  42.12 bn | RE2030 0.600 | CO2 2030  24.4 2050   3.0
+DEEP_SSP2              NPV  49.82 bn | RE2030 0.600 | CO2 2030  26.7 2050   3.0
+DEEP_SSP5              NPV  61.54 bn | RE2030 0.655 | CO2 2030  20.1 2050   3.0
+CP_SSP2_ROOF           NPV  39.79 bn | RE2030 0.506 | CO2 2030  28.8 2050  27.8
+CP_SSP2_HEAT           NPV  54.03 bn | RE2030 0.480 | CO2 2030  37.2 2050  29.0
+NDC_SSP2_ROOF          NPV  40.06 bn | RE2030 0.600 | CO2 2030  16.9 2050  26.4
+NDC_SSP2_HEAT          NPV  52.58 bn | RE2030 0.600 | CO2 2030  26.9 2050  26.6
+LC_SSP2_nocontracts    NPV  41.25 bn | RE2030 0.650 | CO2 2030  24.7 2050  27.2
+DEEP_SSP2_ROOF         NPV  41.22 bn | RE2030 0.600 | CO2 2030  16.9 2050   3.0
+CP_SSP2_slowbuild      NPV  49.56 bn | RE2030 0.518 | CO2 2030  34.3 2050  32.3
+NDC_SSP2_slowbuild     NPV  48.68 bn | RE2030 0.600 | CO2 2030  26.7 2050  30.3
