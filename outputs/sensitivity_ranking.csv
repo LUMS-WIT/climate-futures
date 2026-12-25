@@ -1,0 +1,9 @@
+rank,parameter,low_value,high_value,pop_2075_at_low,pop_2075_at_high,swing
+1,K (carrying capacity),150.0,210.0,114.5,156.6,42.0
+2,warming by 2075 (RCP4.5 range),0.7000000000000002,2.1,148.6,122.4,26.2
+3,kb (base killing rate),0.0025,0.0075,141.8,129.6,12.2
+4,prey (prey loss per degree),0.05,0.09,139.9,131.0,8.9
+5,kc (conflict killing rate),0.02,0.06,138.8,132.4,6.4
+6,hab (habitat loss per degree),0.06,0.1,138.1,132.9,5.2
+7,r (growth rate),0.04,0.07,132.9,137.3,4.4
+8,N0 (2025 count),155.0,167.0,135.2,135.9,0.7

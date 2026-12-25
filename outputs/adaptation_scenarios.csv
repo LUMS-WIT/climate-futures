@@ -1,0 +1,8 @@
+species,scenario,climate_input,pop_2025_median,pop_2075_median,pop_2075_p10,pop_2075_p90,share_runs_below_half_2025
+Snow leopard,No warming (control),none,161.0,162.4,142.2,184.4,0.0
+Snow leopard,No action,RCP4.5,161.0,134.4,115.0,156.7,0.0
+Snow leopard,Community measures,RCP4.5,161.0,137.5,118.0,159.6,0.0
+Snow leopard,No action,RCP8.5,161.0,105.6,85.0,127.9,0.052
+Snow leopard,Community measures,RCP8.5,161.0,111.0,91.3,133.2,0.012
+Indus dolphin,No action,flow trend (not RCP-linked),2100.0,742.5,527.5,934.7,0.99
+Indus dolphin,Minimum flows,flow trend (not RCP-linked),2100.0,956.3,803.6,1116.5,0.788
