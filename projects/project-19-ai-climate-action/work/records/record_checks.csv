@@ -1,0 +1,71 @@
+target,field,value,reason
+FT0104,deployment,pilot (climate service used by Enel Green Power for two reservoirs),Paper: Enel Green Power is the user of SCHT for the case studies
+FT0118,deployment,none (feasibility with operations-ready data; not run operationally),"Paper shows feasibility and 'promise for operationalizing', not operation"
+FT0332,deployment,none (operational monitoring is the stated aim),'Operational' describes the intended use only
+FT0264,baseline_comparison,better (than statistical methods including quantile mapping),Paper: outperforms existing statistical and deep learning methods
+FT0740,baseline_comparison,better (than the WRF-CAMx forecast),Paper: errors 26-46% lower than WRF-CAMx; the draft said CMAQ
+FT0744,baseline_comparison,not against a non-AI baseline (compared with an inventory estimate),No skill comparison with a non-AI method
+FT1821,baseline_comparison,better (than other ML models only),"Comparisons are with other models, not a statistical method"
+FT0450,pakistan_data,no,No Pakistani data in the text
+FT0538,pakistan_data,no,Data from elsewhere
+FT0904,pakistan_data,"Indus basin (Satluj sub-catchment, India)","Study area in the Satluj basin, an Indus tributary (screening rule 1)"
+FT1233,pakistan_data,no (California data),Data are from California; Pakistan appears only as context
+FT1311,pakistan_data,regional incl. Pakistan (Karakoram and Hindu Kush),Training and test regions include the Karakoram and Hindu Kush
+FT1653,pakistan_data,Pakistan (Lahore weather 2005-2017),Paper: 12 years of weather data for Lahore
+FT1656,pakistan_data,no,No Pakistani data in the text
+FT1707,pakistan_data,"Indus basin (Upper Indus, Gilgit-Baltistan)",Target regions include the eastern and western Upper Indus
+FT1782,pakistan_data,Pakistan (Karachi irradiance),Paper: forecasting for Karachi
+FT1800,pakistan_data,Pakistan (PRECON dataset),Paper: tested on the Pakistan Residential Electricity Consumption dataset
+FT1806,pakistan_data,no,No Pakistani data in the text
+FT1807,pakistan_data,"Pakistan (Danyore station, Hunza)","Paper: weather data from Danyore, Hunza"
+FT1817,pakistan_data,Pakistan (PRECON dataset),Paper: PRECON household data
+FT1848,pakistan_data,Pakistan (Islamabad microgrid),Paper: microgrid designed for Islamabad
+FT1859,pakistan_data,"Pakistan (Lahore traffic, external validation)",Paper: external validation on a Lahore dataset
+FT1873,pakistan_data,Pakistan (Islamabad Sentinel-2 images),Paper: satellite images of the Islamabad region
+FT1898,pakistan_data,regional incl. Pakistan (Eurasian locust range),Projections cover a range that includes Pakistan
+FT1941,pakistan_data,no (global dataset),Global SAR flood dataset; Pakistan not named
+FT2121,pakistan_data,regional incl. Pakistan (Central Karakoram test sites),Tested over Karakoram sites
+FT2122,pakistan_data,regional incl. Pakistan (HKH review),Review covering the eight HKH countries
+FT2161,pakistan_data,"Pakistan (wheat fields, NUST and Wheat Programme)",Images from Pakistani wheat fields
+FT2173,pakistan_data,no (images from existing datasets),Images from existing datasets and online sources
+FT2188,pakistan_data,no (Kaggle dataset),Kaggle apple dataset
+FT2194,pakistan_data,no (data source not stated),Pakistani authors; the source of the images is not stated
+FT2195,pakistan_data,no (PlantVillage dataset),Public PlantVillage dataset
+FT2205,pakistan_data,Pakistan (ten agricultural sites),Paper: data from ten locations in Pakistan
+FT2216,pakistan_data,no (data source not stated),Pakistani authors; the source of the images is not stated
+FT2232,pakistan_data,Pakistan (PlantCity dataset),PlantCity: multi-crop leaves in Pakistan
+FT2236,pakistan_data,no (data source not stated),Pakistani authors; the source of the images is not stated
+FT2253,pakistan_data,no (Kaggle datasets),Public Kaggle datasets
+FT1640,pakistan_data,no,xBD dataset (global)
+FT1641,pakistan_data,no,xBD dataset (global)
+FT1648,pakistan_data,no,xBD dataset (global)
+FT1640,reference_data,xBD,"xBD building damage dataset, confirmed in the text"
+FT1641,reference_data,xBD,"xBD building damage dataset, confirmed in the text"
+FT1648,reference_data,xBD,"xBD building damage dataset, confirmed in the text"
+FT1653,reference_data,Lahore weather data,Confirmed in the text
+FT1782,reference_data,"Irradiance data, Karachi",Confirmed in the text
+ft:FT0500,independent_evaluation,"Yes (Meyer et al. 2025, Paderborn; Li et al. 2026, Glasgow; neither group developed the models)","Third-party benchmarks of foundation models built by Amazon, Google and others"
+ft:FT0500,validation_level,V2,Independent evaluation on held-out observations
+ft:FT0846,independent_evaluation,"No (both papers by IBM, the developer of Prithvi)",Muszynski et al. and Jakubik et al. are IBM authors
+ft:FT0934,independent_evaluation,No (preprint and published version of the same paper),Same author team
+SYS03,deployment_pakistan,"Available (open code and weights, Google DeepMind); not adopted by PMD",Code-availability statement in the source paper (references/)
+SYS04,deployment_pakistan,"Available (open code and weights, github.com/microsoft/aurora); not adopted by PMD",Code-availability statement in the source paper (references/)
+SYS05,deployment_pakistan,Available (open code and weights; ECMWF ai-models package); not adopted by PMD,Code-availability statement in the source paper (references/)
+SYS06,deployment_pakistan,Available (open code and weights; ECMWF ai-models package); not adopted by PMD,Code-availability statement in the source paper (references/)
+SYS07,deployment_pakistan,Available (open source on Hugging Face),Code-availability statement in the source paper (references/)
+SYS08,deployment_pakistan,"Available (code and data on Hugging Face, per the paper)",Code-availability statement in the source paper (references/)
+SYS10,deployment_pakistan,Available (open source code),Code-availability statement in the source paper (references/)
+SYS12,deployment_pakistan,"Available (open code, github.com/ai2cm/ace)",Code-availability statement in the source paper (references/)
+SYS13,deployment_pakistan,"Available (open code, github.com/ai2cm/ace)",Code-availability statement in the source paper (references/)
+SYS14,deployment_pakistan,"Available (open code, github.com/microsoft/ClimaX)",Code-availability statement in the source paper (references/)
+SYS15,deployment_pakistan,"Available (open code, github.com/NVlabs/cBottle)",Code-availability statement in the source paper (references/)
+SYS17,deployment_pakistan,"Available (open code and weights, github.com/shahineb/climemu)",Code-availability statement in the source paper (references/)
+SYS18,deployment_pakistan,"Available (open code, Apache 2.0)",Code-availability statement in the source paper (references/)
+SYS23,deployment_pakistan,Not available (no public code named in the paper),Code-availability statement in the source paper (references/)
+SYS24,deployment_pakistan,"Available (open code, github.com/google-research/mapl)",Code-availability statement in the source paper (references/)
+SYS25,deployment_pakistan,"Available (open code, github.com/YenShin1891/ml-iam)",Code-availability statement in the source paper (references/)
+SYS26,deployment_pakistan,On request from the authors,Code-availability statement in the source paper (references/)
+SYS27,deployment_pakistan,Not available (no public code named in the paper),Code-availability statement in the source paper (references/)
+SYS29,deployment_pakistan,Available (model and data on Hugging Face),Code-availability statement in the source paper (references/)
+SYS33,deployment_pakistan,Available (open-source Python package),Code-availability statement in the source paper (references/)
+FT1267,evaluation_design,,Paper states that validation of the framework was not possible for lack of data; no accuracy test of the random forest is reported

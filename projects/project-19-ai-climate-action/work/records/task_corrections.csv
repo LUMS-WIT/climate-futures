@@ -1,0 +1,205 @@
+ft_id,search_tasks,task_corrected,title
+FT0004,T01,T06,Comparison of machine learning methods for photovoltaic power forecasting based on numerical weather prediction
+FT0013,T01,T06,Short-term photovoltaic power forecasting using meta-learning and numerical weather prediction independent Long Short-Term Memory models
+FT0021,T01,T06,Evaluating neural network models in site-specific solar PV forecasting using numerical weather prediction data and weather observations
+FT0023,T01,T06,A Comprehensive Wind Power Forecasting System Integrating Artificial Intelligence and Numerical Weather Prediction
+FT0024,T01,T06,Numerical Weather Prediction and Artificial Neural Network Coupling for Wind Energy Forecast
+FT0026,T01,T06,Development and assessment of artificial neural network models for direct normal solar irradiance forecasting using operational numerical weather pred
+FT0029,T01,T14,Convolutional neural network and long short-term memory models for ice-jam predictions
+FT0031,T01,T06,Short-term Solar Power Forecasting Using XGBoost with Numerical Weather Prediction
+FT0032,T01,T19,Regional aerosol forecasts based on deep learning and numerical weather prediction
+FT0043,T01,T06,"Smart Urban Wind Power Forecasting: Integrating Weibull Distribution, Recurrent Neural Networks, and Numerical Weather Prediction"
+FT0058,T01,T06,Wind Power Forecasting Using Grey Wolf Optimized Long Short-Term Memory Based on Numerical Weather Prediction
+FT0068,T01,T06,Photovoltaic power forecasting using numerical weather prediction data with hybrid kriging–random forest downscaling and long short-term memory networ
+FT0099,T02,T07,Seasonal forecasting of the hourly electricity demand applying machine and deep learning algorithms impact analysis of different factors
+FT0119,T02,T19,Research on Seasonal Prediction of PM2.5 Based on PCA - BP Neural Network
+FT0125,T02,T06,Seasonal Forecasting of Wind and Solar Power Using Deep Learning Algorithms
+FT0129,T02,T06,Ensemble of Artificial Neural Networks for Seasonal Forecasting of Wind Speed in Eastern Canada
+FT0139,T02,T04,Deep learning-based downscaling of seasonal forecasts over the Iberian Peninsula
+FT0144,T02,T18,Sub-seasonal forecasting of cropland productivity anomalies using satellite soil moisture in water-limited environments
+FT0153,T02,T18,Seasonal forecasting yield of wheat in India by feed-forward neural networks
+FT0176,T02,T16,Development of a deep learning based system for heatwave detection using seasonal forecast data
+FT0180,T03,T01,Data‐Driven Medium‐Range Weather Prediction With a Resnet Pretrained on Climate Simulations: A New Model for WeatherBench
+FT0189,T03,T07,Short-term load forecasting using neural networks and global climate models: An application to a large-scale electrical power system
+FT0191,T03,T01,Prediction of Daily Climate Using Long Short-Term Memory (LSTM) Model
+FT0204,T03,T06,Forecasting method of monthly wind power generation based on climate model and long short-term memory neural network
+FT0207,T03,T04,Downscaling Earth System Models with Deep Learning
+FT0214,T03,T18,Wheat yield forecasts with seasonal climate models and long short-term memory networks
+FT0216,T03,T16,Neural network based estimates of the climate impact on mortality in Germany: application to storyline climate simulations
+FT0217,T03,T04,Improved Accuracy of Watershed-Scale General Circulation Model Runoff Using Deep Neural Networks
+FT0228,T03 T19,T19,Foundation Models and and Large Language Models for Air Quality: A Systematic Review
+FT0229,T03 T06,T06,Foundation models and large language models for renewable and sustainable energy systems
+FT0237,T03 T12,T03 T19,Atmospheric Chemistry-Climate Modeling with an AI Foundation Model
+FT0269,T04,T21,Improved Transferability of Data‐Driven Damage Models Through Sample Selection Bias Correction
+FT0283,T04,T19,GOES‐R PM 2.5 Evaluation and Bias Correction: A Deep Learning Approach
+FT0298,T04,T19,Bias correction of MODIS retrieved Aerosol Optical Depth using Machine Learning and Deep Learning Techniques
+FT0315,T05,T18,The effects of climate extremes on global agricultural yields
+FT0316,T05,T18,Incorporating machine learning with biophysical model can improve the evaluation of climate extremes impacts on wheat yield in south-eastern Australia
+FT0318,T05,T07,Deep reinforcement learning framework for resilience enhancement of distribution systems under extreme weather events
+FT0319,T05,T18,Exploring the superiority of solar-induced chlorophyll fluorescence data in predicting wheat yield using machine learning and deep learning methods
+FT0322,T05,T07,Towards Sustainable Energy Grids: A Machine Learning-Based Ensemble Methods Approach for Outages Estimation in Extreme Weather Events
+FT0323,T05,T14,Long Short-Term Memory (LSTM) Networks for Accurate River Flow Forecasting: A Case Study on the Morava River Basin (Serbia)
+FT0324,T05,T16,Use of machine learning tools to predict health risks from climate-sensitive extreme weather events: A scoping review
+FT0326,T05,T20,A machine learning approach to evaluate coastal risks related to extreme weather events in the Veneto region (Italy)
+FT0330,T05,T06,A Convolutional Neural Network–Long Short-Term Memory–Attention Solar Photovoltaic Power Prediction–Correction Model Based on the Division of Twenty-F
+FT0332,T05,T14,Integration of Remote Sensing and Machine Learning Approaches for Operational Flood Monitoring Along the Coastlines of Bangladesh Under Extreme Weathe
+FT0349,T05,T20,Artificial intelligence for modelling coastal climate extremes: a global systematic review
+FT0356,T05,T06,Inaccurate Wind Power Forecasting During Extreme Weather Events Using Normalized Machine Learning
+FT0360,T05,T06,Deep Learning-Based Wind Power Forecasting and Data Center Load Response Optimization Under Extreme Weather Events
+FT0361,T05,T07,Short-Term Load Forecasting of Sustainable Power Systems Based on Newton–Raphson-Based Optimizer–Extreme Gradient Boosting under Extreme Weather Event
+FT0363,T05,T20,Machine Learning for Predicting SuDS Performance under Climate Extremes
+FT0366,T05,T04,A hybrid machine learning-analog framework for downscaling unprecedented climate extremes
+FT0371,T05,T14,Machine Learning Emulation of Hydrological Responses to Compound Climate Extremes
+FT0375,T05,T14,Flood Mapping During Extreme Weather Events in Tamil Nadu Using Multi-Sensor Fusion and a Multi-Variant Random Forest Approach
+FT0376,T05,T11,Random Forest and deep learning approaches for detecting forest cover changes
+FT0377,T05,T16,Environmental predictors and machine learning models for climate-health risk prediction from extreme weather events: a global systematic review
+FT0663,T09,T07,Deep Learning LSTM Recurrent Neural Network Model for Prediction of Electric Vehicle Charging Demand
+FT0677,T09,T07,Load forecasting of electric vehicle charging station based on grey theory and neural network
+FT0680,T09,T07,Day-Ahead Forecast of Electric Vehicle Charging Demand with Deep Neural Networks
+FT0696,T09,T07,Research on Electric Vehicle Charging Load Forecasting Method Based on Improved LSTM Neural Network
+FT0700,T09,T07,Spatiotemporal Prediction of Electric Vehicle Charging Load Based on Large Language Models
+FT0707,T09,T07,Short-term load prediction of electric vehicle charging station based on Long-Short-Term Memory Neural Network
+FT0709,T09,T07,Electric Vehicle Charging Load Prediction Model Based on Improved LSTM Neural Network
+FT0712,T09,T07,Electric Vehicle Charging Load Forecasting Based on Sequence Optimization Decomposition and Reconstructed Bidirectional Long Short-Term Memory Neural 
+FT0716,T09,T07,Forecasting Electric Vehicle Charging Demand Using Recurrent Neural Networks and LSTM Models: A Deep Learning Approach to Smart Grid Optimization
+FT0724,T09,T07,Prediction of Electric Vehicle Charging Demand Using Long Short-Term Memory (LSTM)
+FT0732,T10,T19,Application of the XGBoost Machine Learning Method in PM2.5 Prediction: A Case Study of Shanghai
+FT0740,T10,T19,Development and application of a hybrid long-short term memory – three dimensional variational technique for the improvement of PM2.5 forecasting
+FT0773,T10,T10 T18,Joint Prediction of U.S. Rice Yields and Methane Emissions: A Machine Learning Approach
+FT0847,T11,T09,"Land Use Change Ontology and Traffic Prediction through Recurrent Neural Networks: A Case Study in Calgary, Canada"
+FT0876,T11,T20,Study on flood probability by neural network prediction based on the importance of random forest characteristics
+FT0881,T11,T19,Data-Driven Air Quality Prediction with Batch Normalization in Long Short-Term Memory Networks
+FT0904,T12,T14,Machine-learning- and deep-learning-based streamflow prediction in a hilly catchment for future scenarios using CMIP6 GCM data
+FT0906,T12,T19,Conservation laws in a neural network architecture: enforcing the atom balance of a Julia-based photochemical model (v0.2.0)
+FT0907,T12,T18,Using boosted tree regression and artificial neural networks to forecast upland rice yield under climate change in Sahel
+FT0908,T12,T10,Building Carbon Emission Scenario Prediction Using STIRPAT and GA-BP Neural Network Model
+FT0912,T12,T15,Groundwater Level Fluctuations in Coastal Aquifer: Using Artificial Neural Networks to Predict the Impacts of Climatical CMIP6 Scenarios
+FT0913,T12,T19,Simulation of chemical transport model estimates by means of a neural network using meteorological data
+FT0915,T12,T15,Prediction of groundwater level using GMDH artificial neural network based on climate change scenarios
+FT0920,T12,T19,A neural network-based method for modeling PM 2.5 measurements obtained from the surface particulate matter network
+FT0922,T12,T04,Combining Long-Short Term Memory and Genetic Programming for Monthly Rainfall Downscaling in Southern Thailand's Thale Sap Songkhla River Basin
+FT0923,T12,T09,A novel hybrid deterministic temporal fusion transformer and dynamic recurrent neural network architecture for multi-horizon multi-variate electric ve
+FT0924,T12,T08,Machine Learning-Based Energy System Model for Tissue Paper Machines
+FT0927,T12,T07,RE-LLM: Integrating Large Language Models into Renewable Energy Systems
+FT0933,T12,T14,Evaluation of machine learning models for streamflow projections under different greenhouse gas emission scenarios
+FT0934,T12,T03,ISEFlow v1.0: A Flow-Based Neural Network Emulator for Improved Sea Level Projections and Uncertainty Quantification
+FT0939,T12,T04,Performance Evaluation of Artificial Neural Network Models for Downscaling and Predicting of Climate Variables
+FT0943,T12,T19,From data to decisions: how neural network input structures propagate to air quality policies
+FT0945,T12,T17,A hybrid NARX–LSTM neural network for predicting climate change impacts on snow cover area
+FT0946,T12,T10,Accelerating greenhouse gas retrievals with neural network-based forward models
+FT0948,T12,T10,Railway carbon emission scenario prediction in four regions of China based on machine learning
+FT0949,T12,T10,Carbon Dioxide Emissions Prediction in China: A Genetic Algorithm-backpropagation Neural Network Approach
+FT0951,T12,T05,Projection of tropical cyclone genesis under climate change with convolutional mixing neural networks
+FT0952,T12,T03,Reconstruction and Projection of Near‐Surface Wind Speed in China Based on Transformer Neural Network
+FT0956,T12,T10,Carbon Emission Forecasting and Mitigation Pathway Analysis for Port Clusters Based on the XGBoost Gradient Boosting Algorithm
+FT0961,T12,T19,Estimation of NO2 and SO2 concentration changes in Europe from meteorological data with Neural Network
+FT0962,T12,T03,The Risks of Imperfect Knowledge: Reliability Trade-Offs in Physics-Aware Neural Networks for Climate Projections
+FT0963,T12,T14,Neural Network Modelling of Climate Change and Reservoir Impacts on Upper Miño River Flow
+FT0964,T12,T03,ISEFlow: a flow-based neural network emulator for improved sea level projections and uncertainty quantification
+FT0965,T12,T05,Spatial Modeling and Risk Zoning of Global Extreme Precipitation via Graph Neural Networks and r-Pareto Processes
+FT0966,T12,T05,Using Neural Network Models and Synoptic Circulation Patterns to Project Future Changes in US Tornado Activity
+FT0970,T13,T10,Estimating Global Anthropogenic CO2 Gridded Emissions Using a Data-Driven Stacked Random Forest Regression Model
+FT0971,T13,T08,Energy efficiency can deliver for climate policy: Evidence from machine learning-based targeting
+FT0972,T13,T19,Global PM2.5 exposure forecasting with novel deep learning architecture and explainable artificial intelligence
+FT0974,T13,T09,A Novel Data-Driven Multi-Branch LSTM Architecture with Attention Mechanisms for Forecasting Electric Vehicle Adoption
+FT0975,T13,T10,Enhancing CO 2 emissions prediction in Africa: A novel approach integrating enviroeconomic factors and nature-inspired neural network in the presence 
+FT0976,T13,T08,Energy Efficiency Can Deliver for Climate Policy: Evidence from Machine Learning-Based Targeting
+FT0980,T13,T10,Big Data-Driven Long Term Accurate CO2 Emission Forecasting Using Advanced Recurrent Neural Networks
+FT0981,T13,T03,Data-Driven Predictive Analysis of Global Temperature Changes with Deep Learning
+FT0982,T13,T10,"An explainable comparative study of statistical, machine learning, deep learning, and hybrid models for CO2 emissions forecasting in Australia"
+FT0988,T13,T10,A low-cost IBBCEAS platform integrated with hierarchical Bayesian-optimized neural networks for high-precision urban CO2 monitoring
+FT0998,T13,T03,"HClimRep: A Foundation Model for Capturing the Atmosphere, Ocean, and Sea Ice Interactions"
+FT0999,T13,T12,Strategic pathways for decarbonization: a data-driven typology to strengthen climate policy
+FT1002,T13,T10,Cross-Country CO₂ Emission Forecasting Using Statistical and Neural-Network-Based Approaches
+FT1003,T13,T10,Research on a fast XCO2 retrieval method based on one-dimensional convolutional neural networks
+FT1004,T13,T10,Historical analysis and time-series forecasting of CO₂ and CH₄ emissions in Kenya to support data-driven climate policy development and implementation
+FT1006,T13,T10,"Comparative forecasting of CO₂ emissions in India, Russia, Canada, and Japan using statistical, machine learning and deep learning models"
+FT1007,T13,T11,"Blue Carbon Assessment and Above-Ground Biomass Estimation of Mangroves in Kerala Using Sentinel-2, Random Forest, and LSTM"
+FT1008,T13,T19,Predicting nitrogen dioxide column density from the International Wealth Index with a convolutional neural network in Africa
+FT1010,T13,T10,Exploring the Impact of ESG Ratings on Corporate Carbon Emissions in Korean Firms: Evidence from Machine Learning and Deep Learning Models
+FT1115,T15,T14,Runoff Forecasting using Convolutional Neural Networks and optimized Bi-directional Long Short-term Memory
+FT1240,T16,T11,Deep Learning and Foundation Models for Forest Remote Sensing
+FT1244,T16,T08,Supporting building thermal resilience in early design stages: A framework integrating machine learning and large language models
+FT1251,T16,T07,A Knowledge-Enhanced Large Language Model Advisor for Degradation-Aware Microgrid Battery Dispatch Under Extreme Heat
+FT1656,T01 T18,T15 T18,IoT Based Smart Irrigation System Using Weather Forecasting
+FT1657,T01 T16,T16,Extreme heat prediction through deep learning and explainable AI
+FT1660,T01 T09 T19,T09,Digital and Geographical Feature Detection by Machine Learning Techniques Using Google Earth Engine for CPEC Traffic Management
+FT1661,T01 T15,T01,Evaluating the Performance of Different Artificial Intelligence Techniques for Forecasting: Rainfall and Runoff Prospective
+FT1662,T01 T16,T01,Harnessing AI for Enhanced Weather Prediction: A Focus on Rainfall
+FT1678,T01,T15,Feed-Forward Neural Network for Prediction of Reference Evapotranspiration and Irrigation Scheduling
+FT1679,T01 T03,T05,Explainable machine learning for climate change attribution and hotspot identification: spatial cross-validation analysis in South Asian Region
+FT1681,T01,T18,"Assessing Climate Impacts on Rice and Wheat Production using Satellite Imagery, CMIP6 Models, and Teleconnections"
+FT1687,T03 T04,T15,Climate change uncertainties in seasonal drought severity-area-frequency curves: Case of arid region of Pakistan
+FT1690,T03 T04 T12 T18,T18,Analysis of Wheat-Yield Prediction Using Machine Learning Models under Climate Change Scenarios
+FT1700,T03,T07,Climatic scenario-based integrated recurrent ensemble model for energy demand forecasting
+FT1703,T03 T12,T18,Predicting rice yield and impact of climate change on rice production using machine learning models
+FT1714,T03,T01,A VMD–PSO hybrid framework with machine and deep learning for Aaccurate spatial–temporal daily rainfall occurrence prediction in Pakistan’s diverse cl
+FT1722,T03 T12,T15,Assessment and Projection of Meteorological Drought in Pakistan Using SPEI and Bayesian Neural Networks under CMIP6 Climate Change Scenarios
+FT1723,T03,T15,Integrating climate model ensembles for reliable regional drought assessment through redundancy control
+FT1724,T03,T17,Localized positive snow water equivalent anomalies in the Hindu Kush Himalaya under 1.5–5.0 °C warming levels
+FT1725,T03,T20,Assessing climate change impacts on coastal dynamics along the Pakistan coastline using remote sensing and machine learning
+FT1727,T03 T04,T18,Predicting Cotton Yield under Future Climate Scenarios Using Machine Learning Techniques
+FT1729,T03,T15,Assessing groundwater sustainability across high mountain Asia using remote sensing
+FT1732,T03,T15,Redundancy‐Resilient Multi‐Criteria Multi‐Model Ensemble Framework for Drought Assessment Under Climate Change
+FT1735,T04,T15,Improving the Resolution of GRACE Data for Spatio-Temporal Groundwater Storage Assessment
+FT1736,T04,T15,Spatial Downscaling of GRACE Data Based on XGBoost Model for Improved Understanding of Hydrological Droughts in the Indus Basin Irrigation System (IBI
+FT1744,T04,T15,Modeling reference evapotranspiration using machine learning and remote sensing techniques for semi-arid subtropical climate of Indian Punjab
+FT1751,T04 T19,T19,"Overcoming monitoring gaps: multi-sensor satellite fusion and machine learning for high-resolution PM₂.₅ prediction in Lahore, Pakistan"
+FT1755,T04,T17,Spatial downscaling method of glacier surface albedo based on deep learning
+FT1758,T04,T15,Downscaling GRACE/GRACE-FO data for improving terrestrial and groundwater storage monitoring and assessment in transboundary Indus Basin and Its sub-r
+FT1759,T04 T12,T20,Climate change could intensify landslide susceptibility in northern Pakistan: a multi-model machine-learning assessment using CMIP6 projections
+FT1761,T05 T14,T02,Complete ensemble empirical mode decomposition hybridized with random forest and kernel ridge regression model for monthly rainfall forecasts
+FT1762,T05,T11,Evaluating mangrove conservation and sustainability through spatiotemporal (1990–2020) mangrove cover change analysis in Pakistan
+FT1764,T05,T15,A support vector machine based drought index for regional drought analysis
+FT1766,T05,T20,Innovative Machine Learning Approaches for Evaluating Climate Change Vulnerabilities of SMEs
+FT1767,T05,T01,Empowering smart cities: Leveraging advanced forecasting models for proactive rainfall prediction and resilient urban planning
+FT1768,T05,T01,Assessing Machine Learning Models for Precipitation Prediction in the Upper Indus Basin: A Comparative Analysis
+FT1771,T05 T16,T20,Machine Learning and Remote Sensing–Based Mapping of Climate Vulnerability in Data-Scarce Regions of South Asia
+FT1772,T05,T14,Comprehensive risk assessment of snowmelt-runoff and storm-runoff flood disasters in the China-Pakistan Economic Corridor
+FT1790,T06 T07,T06,Feature-Engineered Daytime Hourly Solar Irradiance Forecasting for Smart Urban Energy Systems Across Nine Stations Using Deep Learning and Statistical
+FT1815,T07,T15,Evaluating Various Techniques for Total Sediment Concentration Prediction: Case of Marala Ravi Link Canal in Pakistan
+FT1826,T07 T13,T07,A HYBRID SCENARIO-BASED PROBABILISTIC FRAMEWORK FOR LONG-TERM ELECTRICITY DEMAND FORECASTING IN PAKISTAN (2025-2060)
+FT1861,T09,T07,Constraint satisfaction by projection rather than by reward: deep reinforcement learning for electric bus depot charging on a weak distribution feeder
+FT1862,T10 T19,T20,"Integrating Urban Growth, Environmental Stress and Public Sentiment through a Multifunctionality-Inspired Spatiotemporal Trade-Off Framework: Evidence"
+FT1869,T11,T20,"Retrieval of Land-Use/Land Cover Change (LUCC) Maps and Urban Expansion Dynamics of Hyderabad, Pakistan via Landsat Datasets and Support Vector Machin"
+FT1886,T11,T16,The Simulation and Prediction of Land Surface Temperature Based on SCP and CA-ANN Models Using Remote Sensing Data: A Case Study of Lahore
+FT1887,T11,T20,Geospatial modeling and forecasting of urban land use change using Google Earth Engine and machine learning
+FT1897,T11,T14,Quantifying the Influences of Land Use and Rainfall Dynamics on Probable Flood Hazard Zoning
+FT1898,T11,T18,Climate Change May Promote Locust Outbreaks in Eurasia—Future of Dociostaurus Maroccanus by Ecological Modelling
+FT1907,T11,T15,High-resolution surface water dataset for the Hindu Kush Himalaya using Vision Transformer and Sentinel-2 imagery
+FT1915,T11,T20,"CA-ANN Simulation Modeling Approach for Urban Spatial Dynamics with Future Projections, and Its Environmental Impacts on Karachi (Pakistan) Based on G"
+FT1918,T11,T20,Dynamic urban land surface monitoring in developing countries using remote sensing and machine learning: real-time investigational approach
+FT1923,T12,T11,Long-term monitoring and predictive modeling of mangrove ecosystem health using Sentinel-2 data in coastal regions of Pakistan (2015–2024)
+FT1940,T14 T20,T20,Impact of climate change on future flood susceptibility projections under shared socioeconomic pathway scenarios in South Asia using artificial intell
+FT1942,T14,T15,Exploring the combined effects of drought and drought-flood abrupt alternation on vegetation using interpretable machine learning model and r-vine cop
+FT1956,T14,T15,Water Resources Modeling and Prospective Evaluation in the Indus River Under Present and Prospective Climate Change
+FT1995,T14,T15,Assessment of Water Scarcity Across Pakistan Using Machine Learning Techniques and Novel Water Stress Indicators
+FT2004,T14,T17,Machine Learning and Deep Learning for Snowmelt Prediction: Long-Term Trends and Implications for Water Resource Management
+FT2033,T14,T17,Spatio-Temporal Estimation of Glacier Dynamics under Climate Change Scenarios Using Machine Learning Techniques
+FT2057,T15,T01,Air temperature prediction using different machine learning models
+FT2080,T15,T14,"Climatic variability impact on river flow modeling of Chitral and Gilgit stations, Pakistan"
+FT2111,T16,T11,Decadal Dynamics of Rangeland Cover Using Remote Sensing and Machine Learning Approach
+FT2113,T16,T18,A dynamically adaptive hybrid fuzzy–ANN–SVM architecture for agro-climatic yield forecasting under uncertainty
+FT2114,T16,T01,"Forecasting of Maximum Temperature Using ETS, ARIMA and Random Forest Models: A Case Study for Karachi, Pakistan"
+FT2116,T16,T01,Predicting Weather Disruptions for the ICC Champions Trophy 2025 in Pakistan Using Machine Learning and Data Analytics
+FT2126,T17,T20,An integrated multi-hazard assessment using machine learning in the complex terrains of Northern Pakistan
+FT2139,T17,T20,AI-Powered Flood Risk Assessment for Gilgit-Baltistan Using Multi-Source Satellite Data and Machine Learning
+FT2170,T18,T15,Linking Land Use Land Cover change to global groundwater storage
+FT2218,T18,T15,Image Fusion of Optical and Microwave Satellite Imagery to Develop Soil Moisture Maps
+FT2223,T18,T15,Spatio-temporal analysis of climate-driven drought dynamics in Pakistan using geo-spatial and machine learning approaches
+FT2275,T19,T01,Implementing a novel deep learning technique for rainfall forecasting via climatic variables: An approach via hierarchical clustering analysis
+FT2302,T19,T11,Land Use Land Cover Analysis of Forests of Pakistan—Case Studies of Chitral-Northern Mountainous Areas and Sindh-Southern Low Land
+FT2323,T19,T10,CHETNA-Brick Sector: Estimating GHG and Pollutant Emissions from Brick Kilns in India Using Sentinel-2 Imagery and Deep Learning
+FT2345,T20,T11,Analysis and simulation of land cover changes and their impacts on land surface temperature in a lower Himalayan region
+FT2347,T20,T11,Remote Sensing-Based Quantification of the Relationships between Land Use Land Cover Changes and Surface Temperature over the Lower Himalayan Region
+FT2359,T20,T11,Seasonal Dynamics in Land Surface Temperature in Response to Land Use Land Cover Changes Using Google Earth Engine
+FT2365,T20,T11,Monitoring and prediction of the LULC change dynamics using time series remote sensing data with Google Earth Engine
+FT2368,T20,T16,Time Series Analysis of Land Surface Temperature and Drivers of Urban Heat Island Effect Based on Remotely Sensed Data to Develop a Prediction Model
+FT2371,T20,T11,"Assessing the Impact of Land Use and Land Cover Change on Environmental Parameters in Khyber Pakhtunkhwa, Pakistan: A Comprehensive Study and Future P"
+FT2372,T20,T11,Advancing forest fire prediction: A multi-layer stacking ensemble model approach
+FT2380,T20,T16,Developing a Spatiotemporal Model to Forecast Land Surface Temperature: A Way Forward for Better Town Planning
+FT2382,T20,T11,"Impacts of tourism on LULC and LST dynamics in district Buner and Shangla, Pakistan"
+FT2406,T20,T11,"Influence of land use land cover on land surface temperature in the North Western, Pakistan: Observation and modelling"
+FT2410,T20,T15,"A Machine Learning-Based Spatial Risk Mapping for Sustainable Groundwater Management Under Fluoride Contamination: A Case Study of Mastung, Balochista"
+FT2411,T20,T11,Integrating Google Earth Engine and Machine Learning To Map LULC and LST Dynamics in the Arid Heartland of Pakistan
+FT2420,T20,T16,Deep learning-based prediction and analysis of urban heat island dynamics using multispectral indices and precipitation data
